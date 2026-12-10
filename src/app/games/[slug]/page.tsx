@@ -104,9 +104,17 @@ export async function generateMetadata({
     description: `${game.titleZh} Metacritic ${game.metacritic} / RAWG ${game.rawgRating.toFixed(
       2
     )} / Steam ${game.steamPositivePct}%${priceSnippet}。${game.editorialVerdict}`,
+    keywords: [
+      `${game.titleZh} 评分`,
+      `${game.titleZh} 值得买吗`,
+      `${game.titleZh} 史低`,
+      `${game.titleEn}`,
+      game.developer,
+      ...game.genresZhJson.slice(0, 3),
+    ],
     alternates: { canonical: `/games/${slug}` },
     openGraph: {
-      title: `${game.titleZh} — ${game.titleEn} | gamecharts.cc`,
+      title: `${game.titleZh} — ${game.titleEn} | 全球游戏排行榜 gamecharts`,
       description: game.editorialVerdict,
       images: [game.coverImage],
     },

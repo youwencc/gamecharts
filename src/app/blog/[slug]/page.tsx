@@ -34,6 +34,7 @@ export async function generateMetadata({
   return {
     title: data.post.titleZh,
     description: data.post.excerptZh,
+    keywords: [data.post.titleZh, data.post.category, "游戏专栏", "游戏深度内容"],
     alternates: { canonical: `/blog/${slug}` },
   };
 }

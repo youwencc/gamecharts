@@ -21,34 +21,16 @@ import {
 import { getScoreBadgeClasses } from "@/lib/constants";
 import { blogTitleLoc, cadenceLoc, chartTitleLoc, formatPriceLoc } from "@/lib/i18n";
 
+interface SearchEntry {
+  type: "game" | "chart";
+  title: string;
+  subtitle: string;
+  href: string;
+  haystack: string;
+}
+
 interface SearchResponse {
-  games: {
-    id: number;
-    slug: string;
-    titleZh: string;
-    titleEn: string;
-    coverImage: string;
-    metacritic: number;
-    genresZh: string[];
-    isNewRelease: boolean;
-    bestPrice: number | null;
-    discountPct: number;
-    isHistoricalLow: boolean;
-  }[];
-  charts: {
-    slug: string;
-    titleZh: string;
-    category: string;
-    filterValue: string | null;
-    updateCadence: string;
-    href: string;
-  }[];
-  posts: {
-    slug: string;
-    titleZh: string;
-    category: string;
-    publishedAt: string;
-  }[];
+  entries: SearchEntry[];
 }
 
 const NAV_ITEMS = [
@@ -94,8 +76,9 @@ export function SiteHeader() {
 
   const [query, setQuery] = useState("");
   const [searchOpen, setSearchOpen] = useState(false);
-  const [results, setResults] = useState<SearchResponse | null>(null);
+  const [results, setResults] = useState<SearchEntry[]>([]);
   const [searching, setSearching] = useState(false);
+  const searchIndexRef = useRef<SearchEntry[] | null>(null);
   const [toolsOpen, setToolsOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -129,26 +112,45 @@ export function SiteHeader() {
 
   useEffect(() => {
     if (!searchOpen) return;
-    const controller = new AbortController();
-    const timer = setTimeout(async () => {
+    const timer = setTimeout(() => {
       setSearching(true);
       try {
-        const res = await fetch(`/api/search?q=${encodeURIComponent(query.trim())}`, {
-          signal: controller.signal,
-        });
-        if (res.ok) {
-          setResults(await res.json());
+        const run = () => {
+          const index = searchIndexRef.current ?? [];
+          const q = query.trim().toLowerCase();
+          setResults(
+            q.length < 1
+              ? []
+              : index
+                  .map((e) => {
+                    let score = 0;
+                    if (e.title.toLowerCase().startsWith(q)) score += 100;
+                    if (e.title.toLowerCase().includes(q)) score += 60;
+                    if (e.haystack.includes(q)) score += 10;
+                    return { e, score };
+                  })
+                  .filter((r) => r.score > 0)
+                  .sort((a, b) => b.score - a.score)
+                  .slice(0, 8)
+                  .map((r) => r.e)
+          );
+        };
+        if (searchIndexRef.current) {
+          run();
+        } else {
+          fetch("/search-index.json")
+            .then((res) => (res.ok ? res.json() : { entries: [] }))
+            .then((data: SearchResponse) => {
+              searchIndexRef.current = data.entries ?? [];
+              run();
+            })
+            .catch(() => setResults([]));
         }
-      } catch {
-        // aborted
       } finally {
         setSearching(false);
       }
-    }, 160);
-    return () => {
-      clearTimeout(timer);
-      controller.abort();
-    };
+    }, 120);
+    return () => clearTimeout(timer);
   }, [query, searchOpen]);
 
   const handleSearchSubmit = (e: React.FormEvent) => {
@@ -295,110 +297,43 @@ export function SiteHeader() {
                       <span className="text-indigo-500">{isEn ? "Searching..." : "检索中..."}</span>
                     )}
                   </div>
-                  {results && results.games.length > 0 ? (
-                    <ul className="space-y-0.5">
-                      {results.games.map((g) => (
-                        <li key={g.id}>
-                          <Link
-                            href={`/games/${g.slug}`}
-                            onClick={() => setSearchOpen(false)}
-                            className="flex items-center gap-3 rounded-lg px-2.5 py-2 hover:bg-slate-50 transition-colors"
-                          >
-                            <img
-                              src={g.coverImage}
-                              alt={isEn ? g.titleEn : g.titleZh}
-                              className="h-10 w-16 rounded-md object-cover shrink-0 border border-slate-100"
-                            />
-                            <div className="min-w-0 flex-1">
-                              <div className="flex items-center gap-1.5">
-                                <span className="truncate text-sm font-semibold text-slate-900">
-                                  {isEn ? g.titleEn : g.titleZh}
-                                </span>
-                                {g.isNewRelease && (
-                                  <span className="rounded bg-indigo-50 px-1 py-0.5 text-[10px] font-semibold text-indigo-600 shrink-0">
-                                    {isEn ? "NEW" : "新游"}
-                                  </span>
+                  {query.trim() ? (
+                    results.length > 0 ? (
+                      <ul className="space-y-0.5">
+                        {results.map((r) => (
+                          <li key={r.href}>
+                            <Link
+                              href={r.href}
+                              onClick={() => setSearchOpen(false)}
+                              className="flex items-center gap-3 rounded-lg px-2.5 py-2 hover:bg-slate-50 transition-colors"
+                            >
+                              <span className="flex h-10 w-16 shrink-0 items-center justify-center rounded-md border border-slate-100 bg-indigo-50">
+                                {r.type === "game" ? (
+                                  <span className="text-lg leading-none">🎮</span>
+                                ) : (
+                                  <Trophy className="h-5 w-5 text-indigo-600" />
                                 )}
-                              </div>
-                              <div className="truncate text-xs text-slate-500">
-                                {isEn ? g.titleZh : `${g.titleEn} · ${g.genresZh.slice(0, 2).join("/")}`}
-                              </div>
-                            </div>
-                            <div className="flex flex-col items-end gap-1 shrink-0">
-                              <span
-                                className={`rounded px-1.5 py-0.5 text-[11px] font-bold tabular-nums ${getScoreBadgeClasses(
-                                  g.metacritic
-                                )}`}
-                              >
-                                {g.metacritic}
                               </span>
-                              {g.bestPrice !== null && (
-                                <span
-                                  className={`text-[11px] font-semibold tabular-nums ${
-                                    g.isHistoricalLow ? "text-rose-600" : "text-slate-600"
-                                  }`}
-                                >
-                                  {g.isHistoricalLow ? (isEn ? "LOW " : "史低 ") : ""}
-                                  {formatPriceLoc(g.bestPrice, locale)}
-                                </span>
-                              )}
-                            </div>
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  ) : (
-                    !searching && (
-                      <p className="px-3 py-4 text-center text-xs text-slate-500">
-                        {isEn
-                          ? `No games found for "${query}". Try another keyword.`
-                          : `未找到「${query}」相关游戏，试试英文原名或开发商关键词。`}
-                      </p>
+                              <div className="min-w-0 flex-1">
+                                <div className="truncate text-sm font-semibold text-slate-900">
+                                  {r.title}
+                                </div>
+                                <div className="truncate text-xs text-slate-500">{r.subtitle}</div>
+                              </div>
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    ) : (
+                      !searching && (
+                        <p className="px-3 py-4 text-center text-xs text-slate-500">
+                          {isEn
+                            ? `No results for "${query}". Try another keyword.`
+                            : `未找到「${query}」相关内容，试试英文原名或开发商关键词。`}
+                        </p>
+                      )
                     )
-                  )}
-
-                  {results && results.charts.length > 0 && (
-                    <div className="mt-2 border-t border-slate-100 pt-2">
-                      <div className="px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
-                        {isEn ? "Charts" : "相关榜单"}
-                      </div>
-                      {results.charts.map((c) => (
-                        <Link
-                          key={c.slug}
-                          href={c.href}
-                          onClick={() => setSearchOpen(false)}
-                          className="flex items-center justify-between rounded-lg px-2.5 py-2 text-sm hover:bg-slate-50"
-                        >
-                          <span className="flex items-center gap-2 font-medium text-slate-800 truncate">
-                            <Trophy className="h-3.5 w-3.5 text-indigo-600 shrink-0" />
-                            <span className="truncate">{chartTitleLoc(c, locale)}</span>
-                          </span>
-                          <span className="text-[11px] text-slate-400 shrink-0 ml-2">
-                            {cadenceLoc(c.updateCadence, locale)}
-                          </span>
-                        </Link>
-                      ))}
-                    </div>
-                  )}
-
-                  {results && results.posts.length > 0 && (
-                    <div className="mt-2 border-t border-slate-100 pt-2">
-                      <div className="px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
-                        {isEn ? "Editorial Articles" : "专栏文章"}
-                      </div>
-                      {results.posts.map((p) => (
-                        <Link
-                          key={p.slug}
-                          href={`/blog/${p.slug}`}
-                          onClick={() => setSearchOpen(false)}
-                          className="flex items-center gap-2 rounded-lg px-2.5 py-2 text-xs font-medium text-slate-700 hover:bg-slate-50"
-                        >
-                          <BookOpen className="h-3.5 w-3.5 text-slate-400 shrink-0" />
-                          <span className="truncate">{blogTitleLoc(p, locale)}</span>
-                        </Link>
-                      ))}
-                    </div>
-                  )}
+                  ) : null}
                 </div>
                 {query.trim() && (
                   <button

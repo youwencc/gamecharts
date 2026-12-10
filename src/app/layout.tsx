@@ -31,8 +31,8 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://gamecharts.cc"),
   title: {
-    default: "gamecharts.cc — 全球游戏排行榜 · 新游100 · 今日史低比价",
-    template: "%s | gamecharts.cc",
+    default: "全球游戏排行榜 gamecharts — Top 100 · 新游100 · 今日史低比价",
+    template: "%s | 全球游戏排行榜 gamecharts",
   },
   description:
     "以 RAWG 评分与 Steam 热度数据打底，辅以中文编辑原创点评的结构化全球游戏排行榜。涵盖全球 Top 100、近 90 天新游排行榜 100、Steam 在线榜、多商店今日史低比价与游戏对比工具。",
@@ -51,8 +51,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "zh_CN",
-    siteName: "gamecharts.cc",
-    title: "gamecharts.cc — 全球游戏排行榜 · 新游100 · 今日史低",
+    siteName: "全球游戏排行榜 gamecharts",
+    title: "全球游戏排行榜 gamecharts — Top 100 · 新游100 · 今日史低比价",
     description: "数据驱动、编辑策展的全球中文游戏排行榜与史低价格引擎。",
   },
 };

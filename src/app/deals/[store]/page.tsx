@@ -22,8 +22,9 @@ export async function generateMetadata({
   const info = STORES.find((s) => s.slug === store);
   if (!info) return { title: "Store Not Found" };
   return {
-    title: `${info.name} Deals & All-Time Lows`,
-    description: `${info.desc}`,
+    title: `${info.name} 史低折扣与最低价 | Deals & All-Time Lows`,
+    description: `${info.desc} 追踪 ${info.name} 全部收录游戏的实时价格与历史最低价。`,
+    keywords: [`${info.name} 史低`, `${info.name} 折扣`, `${info.name} 低价`, "游戏史低比价"],
     alternates: { canonical: `/deals/${store}` },
   };
 }

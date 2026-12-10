@@ -20,6 +20,7 @@ export async function generateMetadata({
   return {
     title: data.chart.titleZh,
     description: `${data.chart.subtitleZh} ${data.chart.geoQuoteZh}`,
+    keywords: [data.chart.titleZh, "游戏排行榜", "Top 100", "新游排行榜", "2026 游戏排名"],
     alternates: { canonical: `/charts/${slug}` },
   };
 }
