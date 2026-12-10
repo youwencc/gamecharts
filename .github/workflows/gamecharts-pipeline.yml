@@ -16,6 +16,9 @@ on:
       maxMeta:
         description: "Max metacritic for expand-catalog candidates (0 = no cap)"
         default: "0"
+      order:
+        description: "RAWG ordering: -metacritic (default) | -added (popularity) | -released"
+        default: "-"
 
 concurrency:
   group: weekly-refresh
@@ -52,11 +55,14 @@ jobs:
           IN_COUNT: ${{ github.event.inputs.expandCount }}
           IN_MIN: ${{ github.event.inputs.minMeta }}
           IN_MAX: ${{ github.event.inputs.maxMeta }}
+          IN_ORDER: ${{ github.event.inputs.order }}
         run: |
           if [ "$EVT" = "schedule" ]; then
             node tools/expand-catalog.mjs --count=10 --min-meta=88 --max-meta=94
           else
-            node tools/expand-catalog.mjs --count="$IN_COUNT" --min-meta="$IN_MIN" --max-meta="$IN_MAX"
+            EXTRA=""
+            if [ -n "$IN_ORDER" ] && [ "$IN_ORDER" != "-" ]; then EXTRA="$EXTRA --order=$IN_ORDER"; fi
+            node tools/expand-catalog.mjs --count="$IN_COUNT" --min-meta="$IN_MIN" --max-meta="$IN_MAX" $EXTRA
           fi
 
       - name: Commit data changes
