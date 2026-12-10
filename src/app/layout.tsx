@@ -55,6 +55,11 @@ export const metadata: Metadata = {
     title: "全球游戏排行榜 gamecharts — Top 100 · 新游100 · 今日史低比价",
     description: "数据驱动、编辑策展的全球中文游戏排行榜与史低价格引擎。",
   },
+  // Non-standard meta tags (name + arbitrary attribute) go through `other`.
+  // Impact.com affiliate verification requires value=, not content=.
+  other: {
+    "impact-site-verification": "6c325268-1a71-4d64-b155-434cffa7c33e",
+  },
 };
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
@@ -65,6 +70,10 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
       lang={locale === "en" ? "en" : "zh-CN"}
       className={`${inter.variable} ${notoSansSc.variable} ${jetbrainsMono.variable}`}
     >
+      <head>
+        {/* Impact.com affiliate site verification tag is injected via
+            metadata.other below (non-standard value attribute). */}
+      </head>
       <body className="min-h-screen bg-[#F8F9FA] text-slate-900 font-sans antialiased flex flex-col selection:bg-indigo-100 selection:text-indigo-900">
         <AppProvider initialLocale={locale}>
           <SiteHeader />
