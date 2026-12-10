@@ -181,7 +181,7 @@ export function ShareCardModal({
                 </div>
               </div>
                 <span className="text-[11px] font-bold tracking-tight text-indigo-300">
-                全球游戏排行榜 gamecharts
+                全球游戏排行榜 gamecharts.cc
                 </span>
             </div>
           </div>

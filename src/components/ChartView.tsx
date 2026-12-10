@@ -75,7 +75,7 @@ export function ChartView({
   const [sortBy, setSortBy] = useState<
     "rank" | "score" | "ccu" | "growth" | "price" | "discount"
   >("rank");
-  const [viewMode, setViewMode] = useState<"split" | "table">(isNew100 ? "split" : "table");
+  const [viewMode, setViewMode] = useState<"split" | "table">("table");
 
   const cTitle = chartTitleLoc(chart, locale);
   const cSubtitle = chartSubtitleLoc(chart, locale);
