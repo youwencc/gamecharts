@@ -1,0 +1,140 @@
+import type { BlogPost, Chart, Deal, Game } from "@/db/schema";
+import { chartHrefFromSlug, getPlatformFullLabel } from "./constants";
+
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://gamecharts.cc";
+
+export function buildWebsiteJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "gamecharts.cc",
+    alternateName: "全球游戏排行榜",
+    url: SITE_URL,
+    inLanguage: "zh-CN",
+    description:
+      "全球游戏排行榜——数据打底（RAWG/SteamAPI）+ 中文编辑点评 + 结构化可引用榜单与史低价格聚合。",
+    potentialAction: {
+      "@type": "SearchAction",
+      target: `${SITE_URL}/games?q={search_term_string}`,
+      "query-input": "required name=search_term_string",
+    },
+  };
+}
+
+export function buildChartItemListJsonLd(
+  chart: Chart,
+  entries: { rank: number; game: Game; bestDeal?: Deal | null }[]
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: chart.titleZh,
+    description: `${chart.subtitleZh} ${chart.methodologyZh}`,
+    url: `${SITE_URL}${chartHrefFromSlug(chart.slug)}`,
+    numberOfItems: entries.length,
+    itemListOrder: "https://schema.org/ItemListOrderAscending",
+    dateModified: chart.updatedAt.toISOString(),
+    itemListElement: entries.map((item) => ({
+      "@type": "ListItem",
+      position: item.rank,
+      url: `${SITE_URL}/games/${item.game.slug}`,
+      item: {
+        "@type": "VideoGame",
+        name: item.game.titleZh,
+        alternateName: item.game.titleEn,
+        image: `${SITE_URL}${item.game.coverImage}`,
+        datePublished: item.game.releaseDate,
+        genre: item.game.genresZhJson,
+        gamePlatform: item.game.platformsJson.map(getPlatformFullLabel),
+        aggregateRating: {
+          "@type": "AggregateRating",
+          ratingValue: item.game.rawgRating.toFixed(2),
+          bestRating: "5",
+          worstRating: "1",
+          ratingCount: Math.max(250, item.game.wishlistCount),
+        },
+        ...(item.bestDeal
+          ? {
+              offers: {
+                "@type": "Offer",
+                price: item.bestDeal.currentPrice,
+                priceCurrency: item.bestDeal.currency,
+                availability: item.game.isUpcoming
+                  ? "https://schema.org/PreOrder"
+                  : "https://schema.org/InStock",
+                seller: { "@type": "Organization", name: item.bestDeal.storeName },
+              },
+            }
+          : {}),
+      },
+    })),
+  };
+}
+
+export function buildVideoGameJsonLd(game: Game, gameDeals: Deal[]) {
+  const prices = gameDeals.map((d) => d.currentPrice).filter((p) => p >= 0);
+  const lowPrice = prices.length ? Math.min(...prices) : undefined;
+  const highPrice = prices.length ? Math.max(...gameDeals.map((d) => d.originalPrice)) : undefined;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    name: game.titleZh,
+    alternateName: game.titleEn,
+    url: `${SITE_URL}/games/${game.slug}`,
+    image: `${SITE_URL}${game.coverImage}`,
+    description: game.summaryZh,
+    datePublished: game.releaseDate,
+    inLanguage: "zh-CN",
+    genre: game.genresZhJson,
+    gamePlatform: game.platformsJson.map(getPlatformFullLabel),
+    author: { "@type": "Organization", name: game.developer },
+    publisher: { "@type": "Organization", name: game.publisher },
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: game.metacritic,
+      bestRating: 100,
+      worstRating: 0,
+      ratingCount: Math.max(420, game.wishlistCount * 2),
+    },
+    ...(lowPrice !== undefined
+      ? {
+          offers: {
+            "@type": "AggregateOffer",
+            lowPrice,
+            highPrice: highPrice ?? lowPrice,
+            priceCurrency: "CNY",
+            offerCount: gameDeals.length,
+            availability: game.isUpcoming
+              ? "https://schema.org/PreOrder"
+              : "https://schema.org/InStock",
+          },
+        }
+      : {}),
+  };
+}
+
+export function buildArticleJsonLd(post: BlogPost) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.titleZh,
+    description: post.excerptZh,
+    image: `${SITE_URL}${post.coverImage}`,
+    datePublished: `${post.publishedAt}T08:00:00+08:00`,
+    dateModified: `${post.publishedAt}T08:00:00+08:00`,
+    inLanguage: "zh-CN",
+    articleSection: post.category,
+    author: {
+      "@type": "Person",
+      name: post.authorName,
+      jobTitle: post.authorRole,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "gamecharts.cc",
+      url: SITE_URL,
+    },
+    abstract: post.geoSummaryZh,
+  };
+}

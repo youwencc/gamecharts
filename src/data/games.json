@@ -1,0 +1,2946 @@
+[
+  {
+    "id": 2,
+    "slug": "black-myth-wukong",
+    "titleZh": "黑神话：悟空",
+    "titleEn": "Black Myth: Wukong",
+    "coverImage": "/images/cover-wukong.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2024-08-20",
+    "releaseYear": 2024,
+    "developer": "游戏科学 Game Science",
+    "publisher": "游戏科学 Game Science",
+    "rawgRating": 4.74,
+    "metacritic": 90,
+    "steamPositivePct": 96,
+    "steamCcu": 138600,
+    "steamPeak24h": 184200,
+    "growthRate30d": 24,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "以《西游记》后传视角重塑东方暗黑神话，《黑神话：悟空》凭借极高密度的原创妖王设计、行云流水的三种棍法切换与极具想象力的法术化身系统，为单机动作游戏注入了鲜明的文化灵魂。虚幻 5 精准复刻了山西古建悬塑与雪岭禅院，每章结尾风格迥异的独立动画更将余韵推至顶峰。零成本洗点机制大幅降低试错压力，无论魂系老手还是动作新人都极易沉醉其中。",
+    "editorialVerdict": "东方美学与高燃 Boss 连战的现象级破圈之作。",
+    "prosJson": [
+      "逾 80 场差异化 Boss 演出酣畅淋漓",
+      "古建实景扫描与章节动画极具收藏价值",
+      "零惩罚洗点鼓励多变法术配装"
+    ],
+    "consJson": [
+      "部分山林章节空气墙边界略显生硬",
+      "地图纵深探索复杂度略逊纯箱庭作品"
+    ],
+    "genresJson": [
+      "action",
+      "rpg",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "动作",
+      "RPG",
+      "冒险"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "东方神话",
+      "高燃Boss战",
+      "虚幻5",
+      "好评如潮"
+    ],
+    "playtimeHours": 48,
+    "scoresRadarJson": {
+      "audio": 96,
+      "story": 92,
+      "value": 94,
+      "visuals": 97,
+      "gameplay": 93,
+      "replayability": 87
+    },
+    "wishlistCount": 62500,
+    "createdAt": "2026-12-10T17:37:14.872Z",
+    "updatedAt": "2026-12-10T17:37:14.872Z"
+  },
+  {
+    "id": 3,
+    "slug": "baldurs-gate-3",
+    "titleZh": "博德之门 3",
+    "titleEn": "Baldur's Gate 3",
+    "coverImage": "/images/cover-baldur.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2024-02-15",
+    "releaseYear": 2024,
+    "developer": "Larian Studios",
+    "publisher": "Larian Studios",
+    "rawgRating": 4.86,
+    "metacritic": 96,
+    "steamPositivePct": 97,
+    "steamCcu": 112400,
+    "steamPeak24h": 146800,
+    "growthRate30d": 12,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "拉瑞安工作室用近乎偏执的分支反馈重新划定了 CRPG 的行业上限。基于 D&D 5E 规则与高自由度物理环境交互，几乎每一个任务都能通过潜行偷窃、嘴炮说服、变形潜入或炸药桶艺术完美收官。全角色电影级动捕演出让阿斯代伦、影心等同伴拥有鲜活弧光，加之官方内置跨平台 Mod 管理器持续焕发生机，这是一部值得每隔一年重新开档的现代史诗。",
+    "editorialVerdict": "自由度与叙事反应密度难以复制的 CRPG 王座。",
+    "prosJson": [
+      "惊人的剧情分支与环境解法自由度",
+      "同伴塑造与全动捕语音演出封神",
+      "支持四人联机与海量官方 Mod"
+    ],
+    "consJson": [
+      "初入第三章城区信息密度较高",
+      "新手熟悉掷骰与法术位需数小时适应"
+    ],
+    "genresJson": [
+      "rpg",
+      "strategy",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "RPG",
+      "策略",
+      "冒险"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "CRPG",
+      "高自由度",
+      "多结局",
+      "口碑神作"
+    ],
+    "playtimeHours": 105,
+    "scoresRadarJson": {
+      "audio": 95,
+      "story": 99,
+      "value": 97,
+      "visuals": 92,
+      "gameplay": 96,
+      "replayability": 99
+    },
+    "wishlistCount": 54800,
+    "createdAt": "2026-12-10T17:37:14.874Z",
+    "updatedAt": "2026-12-10T17:37:14.874Z"
+  },
+  {
+    "id": 4,
+    "slug": "clair-obscur-expedition-33",
+    "titleZh": "光与影：33号远征队",
+    "titleEn": "Clair Obscur: Expedition 33",
+    "coverImage": "/images/cover-hades.jpg",
+    "coverPosition": "center 30%",
+    "releaseDate": "2026-11-18",
+    "releaseYear": 2026,
+    "developer": "Sandfall Interactive",
+    "publisher": "Kepler Interactive",
+    "rawgRating": 4.78,
+    "metacritic": 93,
+    "steamPositivePct": 96,
+    "steamCcu": 146800,
+    "steamPeak24h": 192300,
+    "growthRate30d": 186,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "2026 年末最具破圈声势的现象级黑马！受美好年代法式油画启发的奇幻世界里，33 号远征队踏上阻止“绘母”抹除生命的悲壮旅途。游戏大胆将传统指令回合制与高精度实时闪避、弹反、弱点狙击融为一体，每回合攻防都紧绷刺激。配乐由交响乐与咏叹调交织而成，情绪感染力直击心脏，以中型团队之姿交出了超越众多老牌大厂的惊艳答卷。",
+    "editorialVerdict": "本月头号黑马：革新回合制手感的法式奇幻神作。",
+    "prosJson": [
+      "回合策略与即时弹反结合天衣无缝",
+      "法式超现实油画美术与配乐极其惊艳",
+      "首发定价亲民且全程无注水支线"
+    ],
+    "consJson": [
+      "高难度下弹反判定偏向硬核",
+      "箱庭小地图指引略微克制"
+    ],
+    "genresJson": [
+      "rpg",
+      "adventure",
+      "indie"
+    ],
+    "genresZhJson": [
+      "RPG",
+      "冒险",
+      "独立"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "2026黑马",
+      "即时回合制",
+      "剧情向",
+      "艺术美学"
+    ],
+    "playtimeHours": 42,
+    "scoresRadarJson": {
+      "audio": 98,
+      "story": 96,
+      "value": 96,
+      "visuals": 96,
+      "gameplay": 95,
+      "replayability": 86
+    },
+    "wishlistCount": 41300,
+    "createdAt": "2026-12-10T17:37:14.878Z",
+    "updatedAt": "2026-12-10T17:37:14.878Z"
+  },
+  {
+    "id": 5,
+    "slug": "cyberpunk-2077-phantom-liberty",
+    "titleZh": "赛博朋克 2077：往日之影",
+    "titleEn": "Cyberpunk 2077: Phantom Liberty",
+    "coverImage": "/images/cover-cyber.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2024-03-10",
+    "releaseYear": 2024,
+    "developer": "CD PROJEKT RED",
+    "publisher": "CD PROJEKT RED",
+    "rawgRating": 4.68,
+    "metacritic": 91,
+    "steamPositivePct": 94,
+    "steamCcu": 76500,
+    "steamPeak24h": 98400,
+    "growthRate30d": 31,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "历经 2.0 系统全面重构与《往日之影》谍战剧情加持，夜之城终于兑现了最初令人魂牵梦萦的科幻承诺。法外之地狗镇密度极高，义体改造、黑客速骇与时停刀剑三条构筑线均手感爆炸。围绕新美国总统坠机展开的权谋漩涡没有廉价的完美答案，每一个抉择都透着赛博朋克式的宿命浪漫。配合路径追踪光影与冬季史低折扣，现在正是入坑终极版的黄金时刻。",
+    "editorialVerdict": "逆风翻盘的次世代科幻开放世界标杆。",
+    "prosJson": [
+      "谍战主线节奏紧凑、多结局余韵深长",
+      "义体技能树与枪械载具手感全面蜕变",
+      "史低 33 折性价比无懈可击"
+    ],
+    "consJson": [
+      "路径追踪全开对显卡要求极高",
+      "非主线随机委托仍有少量重复模式"
+    ],
+    "genresJson": [
+      "rpg",
+      "open-world",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "RPG",
+      "开放世界",
+      "射击"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "赛博朋克",
+      "谍战剧情",
+      "光线追踪",
+      "必入史低"
+    ],
+    "playtimeHours": 64,
+    "scoresRadarJson": {
+      "audio": 94,
+      "story": 95,
+      "value": 98,
+      "visuals": 98,
+      "gameplay": 91,
+      "replayability": 89
+    },
+    "wishlistCount": 39400,
+    "createdAt": "2026-12-10T17:37:14.880Z",
+    "updatedAt": "2026-12-10T17:37:14.880Z"
+  },
+  {
+    "id": 6,
+    "slug": "monster-hunter-wilds",
+    "titleZh": "怪物猎人：荒野",
+    "titleEn": "Monster Hunter Wilds",
+    "coverImage": "/images/cover-monster.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-09-25",
+    "releaseYear": 2026,
+    "developer": "CAPCOM",
+    "publisher": "CAPCOM",
+    "rawgRating": 4.66,
+    "metacritic": 90,
+    "steamPositivePct": 89,
+    "steamCcu": 264500,
+    "steamPeak24h": 342000,
+    "growthRate30d": 94,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "卡普空将共斗狩猎推向了真正无缝动态生态的新纪元。在《怪物猎人：荒野》中，沙尘暴、雷霆倾盆与丰饶晴空实时交替，不仅重塑地形地貌，更直接改变大型怪物的迁徙与领地争夺。全新“集中模式”与伤口破坏机制让十四把武器的精准打击感再上台阶，骑乘鹭鹰龙双武器瞬切大幅提升狩猎流畅度，是 2026 年 Steam 联机榜毫无悬念的霸主。",
+    "editorialVerdict": "无缝动态生态与巅峰共斗手感的联机霸主。",
+    "prosJson": [
+      "集中模式与双武器切换革新战斗流畅度",
+      "极端天气实时演变的生态系统极具生命力",
+      "跨平台联机开黑体验顺滑稳定"
+    ],
+    "consJson": [
+      "中端 PC 显卡仍需开启超分保障帧数",
+      "主线剧情引导前期略偏线性"
+    ],
+    "genresJson": [
+      "action",
+      "open-world",
+      "rpg"
+    ],
+    "genresZhJson": [
+      "动作",
+      "开放世界",
+      "RPG"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "联机共斗",
+      "巨兽狩猎",
+      "跨平台",
+      "Steam热榜"
+    ],
+    "playtimeHours": 92,
+    "scoresRadarJson": {
+      "audio": 91,
+      "story": 79,
+      "value": 90,
+      "visuals": 92,
+      "gameplay": 96,
+      "replayability": 98
+    },
+    "wishlistCount": 58900,
+    "createdAt": "2026-12-10T17:37:14.882Z",
+    "updatedAt": "2026-12-10T17:37:14.882Z"
+  },
+  {
+    "id": 7,
+    "slug": "stellar-horizon-rebirth",
+    "titleZh": "星海纪元：群星重生",
+    "titleEn": "Stellar Horizon: Rebirth",
+    "coverImage": "/images/cover-space.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-10-28",
+    "releaseYear": 2026,
+    "developer": "Aether Forge",
+    "publisher": "Paradox Arc",
+    "rawgRating": 4.62,
+    "metacritic": 91,
+    "steamPositivePct": 93,
+    "steamCcu": 68400,
+    "steamPeak24h": 89200,
+    "growthRate30d": 128,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "面向新一代硬件重构的大战略太空歌剧，《星海纪元：群星重生》彻底解决了后期星系运算卡顿的顽疾。玩家可从外交联邦、机械蜂群或游牧巨舰文明起步，在数千颗恒星构成的动态星图中勘测遗迹、主导银河议会并建造戴森球奇观。全新事件叙事引擎让每一局天灾危机都衍生出独一无二的科幻史诗，一旦进入节奏便极易忘却时间流逝。",
+    "editorialVerdict": "宏大而不卡顿的新世代太空 4X 时间黑洞。",
+    "prosJson": [
+      "多线程引擎让大后期千舰会战依然丝滑",
+      "外交谍战与巨构建筑事件链极度丰富",
+      "界面排版清爽直观，上手门槛更友好"
+    ],
+    "consJson": [
+      "首局学习贸易与舰船配装需 3 小时左右",
+      "单局完整战役动辄超过 30 小时"
+    ],
+    "genresJson": [
+      "strategy",
+      "simulation"
+    ],
+    "genresZhJson": [
+      "策略",
+      "模拟"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "太空歌剧",
+      "4X大战略",
+      "高重玩",
+      "科幻史诗"
+    ],
+    "playtimeHours": 140,
+    "scoresRadarJson": {
+      "audio": 92,
+      "story": 88,
+      "value": 92,
+      "visuals": 90,
+      "gameplay": 93,
+      "replayability": 98
+    },
+    "wishlistCount": 24600,
+    "createdAt": "2026-12-10T17:37:14.884Z",
+    "updatedAt": "2026-12-10T17:37:14.884Z"
+  },
+  {
+    "id": 8,
+    "slug": "forza-horizon-6",
+    "titleZh": "极限竞速：地平线 6",
+    "titleEn": "Forza Horizon 6",
+    "coverImage": "/images/cover-racing.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-10-16",
+    "releaseYear": 2026,
+    "developer": "Playground Games",
+    "publisher": "Xbox Game Studios",
+    "rawgRating": 4.64,
+    "metacritic": 92,
+    "steamPositivePct": 94,
+    "steamCcu": 82300,
+    "steamPeak24h": 112000,
+    "growthRate30d": 112,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "地平线嘉年华驶入万众期待的海岸山岳与霓虹都会交汇舞台！《极限竞速：地平线 6》带来跨越四季樱雪、盘山发卡弯与跨海高架的无缝开放公路，首发收录逾 680 台可深度调校的授权名车。物理轮胎反馈与雨夜声浪采样再度进化，无论是方向盘拟真漂移，还是手柄闲逛拍照听电台，它都精准拿捏了自由驰骋的纯粹多巴胺。",
+    "editorialVerdict": "开放世界竞速的画面巅峰与公路浪漫。",
+    "prosJson": [
+      "盘山峠道与海滨高速地形层次丰富",
+      "手柄与方向盘手感调校双双顶尖",
+      "实时光追车漆与雨夜反射宛如实拍"
+    ],
+    "consJson": [
+      "嘉年华剧情对白依然偏轻松闹腾",
+      "硬盘占用空间超过 145GB"
+    ],
+    "genresJson": [
+      "racing",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "竞速",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "山路漂移",
+      "开放公路",
+      "画面标杆",
+      "手柄神作"
+    ],
+    "playtimeHours": 70,
+    "scoresRadarJson": {
+      "audio": 95,
+      "story": 72,
+      "value": 91,
+      "visuals": 99,
+      "gameplay": 95,
+      "replayability": 94
+    },
+    "wishlistCount": 36700,
+    "createdAt": "2026-12-10T17:37:14.886Z",
+    "updatedAt": "2026-12-10T17:37:14.886Z"
+  },
+  {
+    "id": 9,
+    "slug": "armored-core-vi",
+    "titleZh": "装甲核心 6：境界天火",
+    "titleEn": "ARMORED CORE VI FIRES OF RUBICON",
+    "coverImage": "/images/cover-mecha.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2024-01-20",
+    "releaseYear": 2024,
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco",
+    "rawgRating": 4.56,
+    "metacritic": 88,
+    "steamPositivePct": 92,
+    "steamCcu": 19800,
+    "steamPeak24h": 27400,
+    "growthRate30d": 19,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "纯粹、冷峻且令人血脉偾张的高速机甲浪漫。在工业废墟遍布的卢比孔 3 号星，玩家既能在车库里细抠双足、四足、坦克履带与能量负荷的每一丝配平，也能在战场上演贴地滑铲、浮空齐射与近身打桩机的暴力美学。三周目真结局设计层层反转，仅靠无线电语音便勾勒出令人动容的钢铁群像，史低 4 折极具收藏价值。",
+    "editorialVerdict": "车库配装深度与高速空战爽感兼备的机甲神作。",
+    "prosJson": [
+      "打桩机与冲刺格斗打击感硬核炸裂",
+      "高自由度机身涂装与零件零折价买卖",
+      "三周目解锁全新任务线与隐藏结局"
+    ],
+    "consJson": [
+      "部分守门 Boss 考验针对性换装意识",
+      "纯任务制关卡无开放地图探索"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作",
+      "射击"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "机甲组装",
+      "高速战斗",
+      "多周目",
+      "硬核史低"
+    ],
+    "playtimeHours": 36,
+    "scoresRadarJson": {
+      "audio": 92,
+      "story": 87,
+      "value": 95,
+      "visuals": 89,
+      "gameplay": 95,
+      "replayability": 90
+    },
+    "wishlistCount": 22100,
+    "createdAt": "2026-12-10T17:37:14.888Z",
+    "updatedAt": "2026-12-10T17:37:14.888Z"
+  },
+  {
+    "id": 10,
+    "slug": "stardew-valley",
+    "titleZh": "星露谷物语",
+    "titleEn": "Stardew Valley",
+    "coverImage": "/images/cover-cozy.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2024-03-19",
+    "releaseYear": 2024,
+    "developer": "ConcernedApe",
+    "publisher": "ConcernedApe",
+    "rawgRating": 4.79,
+    "metacritic": 91,
+    "steamPositivePct": 98,
+    "steamCcu": 105400,
+    "steamPeak24h": 141000,
+    "growthRate30d": 15,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "历经持续十年免费内容扩展，《星露谷物语》依然是全球好评率最高、最具治愈魔力的田园模拟常青树。逃离格子间继承爷爷荒废的农场后，你可以在垦荒种田、下矿探险、海边垂钓、酿酒致富与鹈鹕镇四季庆典间随心切换节奏。2026 年稳定支持 8 人联机与海量创意工坊扩展，只要 ¥19 史低价就能换来数百小时温和松弛的精神避风港。",
+    "editorialVerdict": "Steam 98% 好评率常青树，治愈电子阳痿终极解药。",
+    "prosJson": [
+      "持续免费大更让体量远超售价十倍",
+      "支持多人联机共筑梦想庄园",
+      "几乎零硬件门槛，掌机通勤神器"
+    ],
+    "consJson": [
+      "初玩无详细教程需适度查阅百科",
+      "前期体力紧张节奏略显紧促"
+    ],
+    "genresJson": [
+      "simulation",
+      "indie",
+      "rpg"
+    ],
+    "genresZhJson": [
+      "模拟",
+      "独立",
+      "RPG"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "tagsJson": [
+      "种田治愈",
+      "像素神作",
+      "联机休闲",
+      "98%好评"
+    ],
+    "playtimeHours": 130,
+    "scoresRadarJson": {
+      "audio": 94,
+      "story": 86,
+      "value": 100,
+      "visuals": 88,
+      "gameplay": 94,
+      "replayability": 99
+    },
+    "wishlistCount": 44100,
+    "createdAt": "2026-12-10T17:37:14.890Z",
+    "updatedAt": "2026-12-10T17:37:14.890Z"
+  },
+  {
+    "id": 11,
+    "slug": "hollow-knight-silksong",
+    "titleZh": "空洞骑士：丝之歌",
+    "titleEn": "Hollow Knight: Silksong",
+    "coverImage": "/images/cover-elden.jpg",
+    "coverPosition": "right center",
+    "releaseDate": "2026-10-08",
+    "releaseYear": 2026,
+    "developer": "Team Cherry",
+    "publisher": "Team Cherry",
+    "rawgRating": 4.84,
+    "metacritic": 94,
+    "steamPositivePct": 97,
+    "steamCcu": 178200,
+    "steamPeak24h": 236000,
+    "growthRate30d": 162,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "等待终于化作惊叹。化身灵动凌厉的大黄蜂踏上纺络圣堡朝圣之旅，《丝之歌》以截然不同的垂直高速机动重塑了银河恶魔城的探索节拍。斜向俯冲、丝线钩索与瞬息半空回血让战斗极具侵略性，逾 160 种行为迥异的昆虫劲敌与精致到帧的手绘苔原、珊瑚城令人目不暇接。Christopher Larkin 的弦乐原声再度封神，堪称独立游戏史的新一座高峰。",
+    "editorialVerdict": "漫长等待的完美回响，2D 动作探索的绝对巅峰。",
+    "prosJson": [
+      "高速丝线动作模组行云流水",
+      "手绘生态王国规模与秘密密度翻倍",
+      "工具制造系统丰富战术构筑"
+    ],
+    "consJson": [
+      "部分隐藏跳跳乐路段考验极限操作",
+      "Boss 战节奏明显快于前作"
+    ],
+    "genresJson": [
+      "indie",
+      "action",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "独立",
+      "动作",
+      "冒险"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "tagsJson": [
+      "银河恶魔城",
+      "手绘艺术",
+      "2026年度竞争者",
+      "好评如潮"
+    ],
+    "playtimeHours": 52,
+    "scoresRadarJson": {
+      "audio": 98,
+      "story": 91,
+      "value": 100,
+      "visuals": 97,
+      "gameplay": 98,
+      "replayability": 92
+    },
+    "wishlistCount": 79400,
+    "createdAt": "2026-12-10T17:37:14.894Z",
+    "updatedAt": "2026-12-10T17:37:14.894Z"
+  },
+  {
+    "id": 12,
+    "slug": "hades-ii",
+    "titleZh": "哈迪斯 II",
+    "titleEn": "Hades II",
+    "coverImage": "/images/cover-hades.jpg",
+    "coverPosition": "left center",
+    "releaseDate": "2026-09-29",
+    "releaseYear": 2026,
+    "developer": "Supergiant Games",
+    "publisher": "Supergiant Games",
+    "rawgRating": 4.76,
+    "metacritic": 93,
+    "steamPositivePct": 96,
+    "steamCcu": 88900,
+    "steamPeak24h": 118400,
+    "growthRate30d": 134,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "Supergiant 首次打造正统续作便交出体量翻倍的 1.0 殿堂级成品。操控冥界公主墨利诺厄双线出击——向下深入冥府讨伐时间泰坦克洛诺斯，向上驰援被围困的奥林匹斯神山。新增法阵控场与蓄力 Ω 技让每次祝福搭配充满爆发层次，超过两万句随局势动态触发的全语音对白让每一次失败回营都满怀期待，无愧当代动作肉鸽天花板。",
+    "editorialVerdict": "冥界与神山双线征途，动作肉鸽的完成度奇迹。",
+    "prosJson": [
+      "双路线地图与头目阵容体量翻倍",
+      "动态语音叙事与美术风格无懈可击",
+      "局外阿卡那牌组构筑自由丝滑"
+    ],
+    "consJson": [
+      "后期极限热度词条数值波动较大",
+      "部分资源采集略增前期循环步数"
+    ],
+    "genresJson": [
+      "roguelike",
+      "action",
+      "indie"
+    ],
+    "genresZhJson": [
+      "Roguelike",
+      "动作",
+      "独立"
+    ],
+    "platformsJson": [
+      "pc",
+      "switch",
+      "playstation"
+    ],
+    "tagsJson": [
+      "肉鸽天花板",
+      "希腊神话",
+      "手绘爽游",
+      "1.0正式版"
+    ],
+    "playtimeHours": 65,
+    "scoresRadarJson": {
+      "audio": 97,
+      "story": 93,
+      "value": 98,
+      "visuals": 96,
+      "gameplay": 97,
+      "replayability": 98
+    },
+    "wishlistCount": 47600,
+    "createdAt": "2026-12-10T17:37:14.897Z",
+    "updatedAt": "2026-12-10T17:37:14.897Z"
+  },
+  {
+    "id": 13,
+    "slug": "blue-prince",
+    "titleZh": "蓝途王子",
+    "titleEn": "Blue Prince",
+    "coverImage": "/images/cover-baldur.jpg",
+    "coverPosition": "left top",
+    "releaseDate": "2026-11-24",
+    "releaseYear": 2026,
+    "developer": "Dogubomb",
+    "publisher": "Raw Fury",
+    "rawgRating": 4.65,
+    "metacritic": 92,
+    "steamPositivePct": 95,
+    "steamCcu": 41200,
+    "steamPeak24h": 58900,
+    "growthRate30d": 174,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "2026 年最具灵气的脑洞独立杰作！为继承霍利山庄遗产，你必须在每日格局清零重置的 45 格宅邸中寻找传说中的“第 46 号房间”。每推开一扇门，都要从三张随机蓝图中择一拼接——兼顾步数消耗、钥匙资源与房间联动效果，更在表层通关之后藏着数十小时环环相扣的元解谜秘密，强烈建议备好实体笔记本边玩边记。",
+    "editorialVerdict": "近十年最具惊喜感的肉鸽建筑解谜神作。",
+    "prosJson": [
+      "蓝图抽卡与第一人称解谜融合堪称天才",
+      "表层通关后仍有庞大隐藏谜团展开",
+      "复古绘本渲染清新耐看"
+    ],
+    "consJson": [
+      "中后期个别线索受随机抽房影响",
+      "对英文双关语的本地化偶有烧脑处"
+    ],
+    "genresJson": [
+      "indie",
+      "roguelike",
+      "strategy",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "独立",
+      "Roguelike",
+      "策略",
+      "冒险"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "烧脑解谜",
+      "黑马爬升",
+      "肉鸽卡牌",
+      "主播爆款"
+    ],
+    "playtimeHours": 34,
+    "scoresRadarJson": {
+      "audio": 88,
+      "story": 92,
+      "value": 96,
+      "visuals": 90,
+      "gameplay": 96,
+      "replayability": 94
+    },
+    "wishlistCount": 28900,
+    "createdAt": "2026-12-10T17:37:14.899Z",
+    "updatedAt": "2026-12-10T17:37:14.899Z"
+  },
+  {
+    "id": 14,
+    "slug": "split-fiction",
+    "titleZh": "双影奇境",
+    "titleEn": "Split Fiction",
+    "coverImage": "/images/cover-cyber.jpg",
+    "coverPosition": "right top",
+    "releaseDate": "2026-10-12",
+    "releaseYear": 2026,
+    "developer": "Hazelight Studios",
+    "publisher": "Electronic Arts",
+    "rawgRating": 4.72,
+    "metacritic": 91,
+    "steamPositivePct": 97,
+    "steamCcu": 74600,
+    "steamPeak24h": 109000,
+    "growthRate30d": 118,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "《双人成行》原班人马再度奉献想象力狂欢！两位性格迥异的作家被困在自己创作的科幻与奇幻模拟世界里，你上一秒还在赛博霓虹高空骑重力摩托穿梭，下一秒便化身萌龙穿越精灵峡谷。几乎每十分钟就会抛出一个用完即弃却打磨精致的全新双人协作机制，且延续“一人购买、好友通行证免费同玩”的良心传统，情侣与挚友开黑不二之选。",
+    "editorialVerdict": "一人买两人玩的创意烟花秀，年度最佳合作游戏。",
+    "prosJson": [
+      "科幻与奇幻无缝交替，创意密度惊人",
+      "好友通行证支持跨平台免费联机",
+      "最终章分屏互动演出堪称奇观"
+    ],
+    "consJson": [
+      "必须双人游玩，不提供单人 AI 队友",
+      "角色成长叙事略显直白"
+    ],
+    "genresJson": [
+      "adventure",
+      "action"
+    ],
+    "genresZhJson": [
+      "冒险",
+      "动作"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "双人合作",
+      "好友通行证",
+      "创意爆棚",
+      "好评如潮"
+    ],
+    "playtimeHours": 16,
+    "scoresRadarJson": {
+      "audio": 90,
+      "story": 85,
+      "value": 98,
+      "visuals": 94,
+      "gameplay": 96,
+      "replayability": 82
+    },
+    "wishlistCount": 38200,
+    "createdAt": "2026-12-10T17:37:14.901Z",
+    "updatedAt": "2026-12-10T17:37:14.901Z"
+  },
+  {
+    "id": 15,
+    "slug": "iron-vanguard-protocol",
+    "titleZh": "铁穹协议",
+    "titleEn": "Iron Vanguard Protocol",
+    "coverImage": "/images/cover-mecha.jpg",
+    "coverPosition": "left top",
+    "releaseDate": "2026-11-30",
+    "releaseYear": 2026,
+    "developer": "Nordic Vector",
+    "publisher": "Focus Entertainment",
+    "rawgRating": 4.54,
+    "metacritic": 88,
+    "steamPositivePct": 91,
+    "steamCcu": 63800,
+    "steamPeak24h": 91200,
+    "growthRate30d": 195,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "发售仅十天便引爆战术射击圈的新锐佳作。《铁穹协议》将四人小队撤离玩法与可呼叫轨道空投的轻型外骨骼机甲结合，强调掩体破坏、电磁干扰与精确弹道协同。不同于传统搜打撤的高压挫败，游戏提供纯 PvE 合作防线模式，让休闲小队也能在炮火连天的雪原桥梁上尽享钢铁洪流与紧密配合的快感。",
+    "editorialVerdict": "近期增速第一的战术机甲合作射击新秀。",
+    "prosJson": [
+      "轨道空投支援演出极富震撼力",
+      "纯 PvE 合作战役缓解竞技焦虑",
+      "武器改装音效清脆厚重"
+    ],
+    "consJson": [
+      "首发地图数量为 6 张，待赛季补充",
+      "野队缺乏语音沟通时高难较吃力"
+    ],
+    "genresJson": [
+      "shooter",
+      "action",
+      "strategy"
+    ],
+    "genresZhJson": [
+      "射击",
+      "动作",
+      "策略"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "新入榜",
+      "四人联机",
+      "机甲战术",
+      "飙升黑马"
+    ],
+    "playtimeHours": 45,
+    "scoresRadarJson": {
+      "audio": 93,
+      "story": 78,
+      "value": 90,
+      "visuals": 90,
+      "gameplay": 91,
+      "replayability": 92
+    },
+    "wishlistCount": 19400,
+    "createdAt": "2026-12-10T17:37:14.902Z",
+    "updatedAt": "2026-12-10T17:37:14.902Z"
+  },
+  {
+    "id": 16,
+    "slug": "starlight-meadows",
+    "titleZh": "星野牧场物语",
+    "titleEn": "Starlight Meadows",
+    "coverImage": "/images/cover-cozy.jpg",
+    "coverPosition": "right bottom",
+    "releaseDate": "2026-11-11",
+    "releaseYear": 2026,
+    "developer": "Kumo Atelier",
+    "publisher": "Marvelous",
+    "rawgRating": 4.58,
+    "metacritic": 87,
+    "steamPositivePct": 95,
+    "steamCcu": 36900,
+    "steamPeak24h": 49100,
+    "growthRate30d": 148,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "以温暖水彩笔触勾勒的浮空群岛慢生活新作。除经典的四季耕种、温泉民宿经营与动物培育外，玩家还可以组装风力滑翔翼往返不同生态岛屿，利用轻量化水车与魔导管道解放繁琐浇水操作。伴随轻柔钢琴与虫鸣白噪音，它成为 2026 冬季最受口碑推荐的减压联机佳作。",
+    "editorialVerdict": "轻自动化加滑翔探索的冬日治愈黑马。",
+    "prosJson": [
+      "告别重复劳动的清爽轻自动化设计",
+      "浮空岛四季光影美轮美奂",
+      "NPC 节日剧情细腻且无时间焦虑"
+    ],
+    "consJson": [
+      "矿洞战斗手感偏向简化休闲",
+      "后期装饰家具加载偶有轻微卡顿"
+    ],
+    "genresJson": [
+      "simulation",
+      "indie",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "模拟",
+      "独立",
+      "冒险"
+    ],
+    "platformsJson": [
+      "pc",
+      "switch"
+    ],
+    "tagsJson": [
+      "治愈种田",
+      "轻自动化",
+      "黑马",
+      "女生热推"
+    ],
+    "playtimeHours": 58,
+    "scoresRadarJson": {
+      "audio": 92,
+      "story": 85,
+      "value": 95,
+      "visuals": 93,
+      "gameplay": 88,
+      "replayability": 91
+    },
+    "wishlistCount": 21800,
+    "createdAt": "2026-12-10T17:37:14.903Z",
+    "updatedAt": "2026-12-10T17:37:14.903Z"
+  },
+  {
+    "id": 17,
+    "slug": "chronicles-of-ash-blade",
+    "titleZh": "烬刃编年史",
+    "titleEn": "Chronicles of Ash & Blade",
+    "coverImage": "/images/cover-wukong.jpg",
+    "coverPosition": "left bottom",
+    "releaseDate": "2026-11-05",
+    "releaseYear": 2026,
+    "developer": "Crimson Lotus Studio",
+    "publisher": "505 Games",
+    "rawgRating": 4.51,
+    "metacritic": 86,
+    "steamPositivePct": 90,
+    "steamCcu": 31500,
+    "steamPeak24h": 44800,
+    "growthRate30d": 132,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "主打高速武侠架招与断兵破势的国产独立动作黑马。游戏以水墨残阳勾勒王朝末年的边塞驿道，引入“内息流转”与双刃瞬切机制，鼓励以攻代守打出疾风骤雨般的兵器交鸣。虽然团队规模不足四十人，但每一场江湖宗师单挑都充满电影级运镜张力与干净利落的胜负美学。",
+    "editorialVerdict": "刀光清冽、招式硬桥硬马的边塞武侠惊喜。",
+    "prosJson": [
+      "兵器弹刀反馈脆爽极具节奏感",
+      "水墨残阳与大漠孤城氛围独树一帜",
+      "首周高频热修响应玩家反馈迅速"
+    ],
+    "consJson": [
+      "中段关卡流程略短，约 20 小时通关",
+      "英语本地化韵味略逊原版中文"
+    ],
+    "genresJson": [
+      "action",
+      "indie"
+    ],
+    "genresZhJson": [
+      "动作",
+      "独立"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "国风武侠",
+      "高速弹刀",
+      "独立动作",
+      "新游黑马"
+    ],
+    "playtimeHours": 22,
+    "scoresRadarJson": {
+      "audio": 90,
+      "story": 84,
+      "value": 93,
+      "visuals": 88,
+      "gameplay": 92,
+      "replayability": 83
+    },
+    "wishlistCount": 18700,
+    "createdAt": "2026-12-10T17:37:14.904Z",
+    "updatedAt": "2026-12-10T17:37:14.904Z"
+  },
+  {
+    "id": 18,
+    "slug": "apex-drift-touge",
+    "titleZh": "极速峠道：凌晨四点",
+    "titleEn": "Apex Drift: 4AM Touge",
+    "coverImage": "/images/cover-racing.jpg",
+    "coverPosition": "left center",
+    "releaseDate": "2026-12-02",
+    "releaseYear": 2026,
+    "developer": "Kansai Works",
+    "publisher": "Devolver Digital",
+    "rawgRating": 4.49,
+    "metacritic": 86,
+    "steamPositivePct": 94,
+    "steamCcu": 24700,
+    "steamPeak24h": 35600,
+    "growthRate30d": 168,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "献给 90 年代经典山路飙车漫画的情书。玩家白天在小镇汽修厂打工改件、调校涡轮迟滞，凌晨则驾车赴约雨雾弥漫的箱根与榛名风格盘山赛道。低饱和胶片色调配上 Synthwave 与 Eurobeat 原声，漂移贴墙瞬间的慢镜头火花把街机爽感拉到极致。",
+    "editorialVerdict": "本周新游口碑担当，复古山道漂移爽到停不下。",
+    "prosJson": [
+      "贴墙排水渠过弯手感极易上头",
+      "车辆外观与引擎调校细节诚意十足",
+      "配乐燃爆且自带复古 VHS 录像回放"
+    ],
+    "consJson": [
+      "在线排位赛匹配偶有延迟波动",
+      "暂无官方中文电台主持人语音"
+    ],
+    "genresJson": [
+      "racing",
+      "indie"
+    ],
+    "genresZhJson": [
+      "竞速",
+      "独立"
+    ],
+    "platformsJson": [
+      "pc",
+      "switch"
+    ],
+    "tagsJson": [
+      "本周新游",
+      "复古漂移",
+      "Eurobeat",
+      "独立黑马"
+    ],
+    "playtimeHours": 26,
+    "scoresRadarJson": {
+      "audio": 96,
+      "story": 79,
+      "value": 94,
+      "visuals": 87,
+      "gameplay": 91,
+      "replayability": 89
+    },
+    "wishlistCount": 15200,
+    "createdAt": "2026-12-10T17:37:14.906Z",
+    "updatedAt": "2026-12-10T17:37:14.906Z"
+  },
+  {
+    "id": 19,
+    "slug": "death-stranding-2",
+    "titleZh": "死亡搁浅 2：冥滩之上",
+    "titleEn": "Death Stranding 2: On The Beach",
+    "coverImage": "/images/cover-space.jpg",
+    "coverPosition": "right bottom",
+    "releaseDate": "2026-09-18",
+    "releaseYear": 2026,
+    "developer": "KOJIMA PRODUCTIONS",
+    "publisher": "Sony Interactive Entertainment",
+    "rawgRating": 4.61,
+    "metacritic": 90,
+    "steamPositivePct": 92,
+    "steamCcu": 52100,
+    "steamPeak24h": 71400,
+    "growthRate30d": 76,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "小岛秀夫将“连接与孤独”的作者表达推向更狂野恢弘的境地。山姆跨越沙漠洪流与雪崩山谷，面对突如其来的地震断路，必须借助全新移动母舰与更灵活的载具、滑索网络与其他平行世界玩家隔空互助。战斗与潜行节奏较前作明显提速，超现实运镜与独立音乐响起的刹那，依旧拥有游戏界独一无二的仪式感。",
+    "editorialVerdict": "无法被归类的作者电影级开放世界奇旅。",
+    "prosJson": [
+      "异步联机基建互助带来温暖成就感",
+      "实时山洪地震让路线规划充满变数",
+      "潜行动作与 Boss 创意全面升级"
+    ],
+    "consJson": [
+      "长篇过场动画风格极具作者个人倾向",
+      "前 3 小时慢热铺垫需耐心沉入"
+    ],
+    "genresJson": [
+      "adventure",
+      "open-world",
+      "action"
+    ],
+    "genresZhJson": [
+      "冒险",
+      "开放世界",
+      "动作"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "小岛秀夫",
+      "异步联机",
+      "电影演出",
+      "公路音乐"
+    ],
+    "playtimeHours": 54,
+    "scoresRadarJson": {
+      "audio": 97,
+      "story": 94,
+      "value": 86,
+      "visuals": 98,
+      "gameplay": 87,
+      "replayability": 84
+    },
+    "wishlistCount": 42900,
+    "createdAt": "2026-12-10T17:37:14.907Z",
+    "updatedAt": "2026-12-10T17:37:14.907Z"
+  },
+  {
+    "id": 20,
+    "slug": "wild-frontier-wyverns",
+    "titleZh": "苍穹猎团：遗落之境",
+    "titleEn": "Skybound Hunters: Lost Canopy",
+    "coverImage": "/images/cover-monster.jpg",
+    "coverPosition": "left top",
+    "releaseDate": "2026-10-22",
+    "releaseYear": 2026,
+    "developer": "Verdant Peak",
+    "publisher": "THQ Nordic",
+    "rawgRating": 4.43,
+    "metacritic": 84,
+    "steamPositivePct": 88,
+    "steamCcu": 21400,
+    "steamPeak24h": 31800,
+    "growthRate30d": 82,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "融合飞艇据点建设与空中钩索讨伐的动作冒险新游。最多四名玩家可共同驾驶风帆飞艇穿越翡翠云瀑，在巨兽背甲上奔跑破除护甲核心，并把战利品转化为舰炮与滑翔装具。虽然体量定位为轻量 AA，但清爽明快的美术色调与畅快的立体攀爬带来了极佳的周末联机体验。",
+    "editorialVerdict": "像动画冒险电影一样轻快的云海飞艇共斗。",
+    "prosJson": [
+      "巨兽背甲立体攀爬演出爽快刺激",
+      "飞艇移动家园建造趣味十足",
+      "配置亲民，中端设备高帧流畅"
+    ],
+    "consJson": [
+      "终局装备词条多样性仍待扩充",
+      "单人游玩时 AI 船员装填略慢"
+    ],
+    "genresJson": [
+      "action",
+      "adventure",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作",
+      "冒险",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "飞艇冒险",
+      "多人联机",
+      "奇幻丛林"
+    ],
+    "playtimeHours": 32,
+    "scoresRadarJson": {
+      "audio": 85,
+      "story": 80,
+      "value": 88,
+      "visuals": 88,
+      "gameplay": 86,
+      "replayability": 84
+    },
+    "wishlistCount": 13400,
+    "createdAt": "2026-12-10T17:37:14.910Z",
+    "updatedAt": "2026-12-10T17:37:14.910Z"
+  },
+  {
+    "id": 21,
+    "slug": "kingdom-come-deliverance-2",
+    "titleZh": "天国：拯救 II",
+    "titleEn": "Kingdom Come: Deliverance II",
+    "coverImage": "/images/cover-baldur.jpg",
+    "coverPosition": "right bottom",
+    "releaseDate": "2025-02-04",
+    "releaseYear": 2025,
+    "developer": "Warhorse Studios",
+    "publisher": "Deep Silver",
+    "rawgRating": 4.69,
+    "metacritic": 90,
+    "steamPositivePct": 94,
+    "steamCcu": 48600,
+    "steamPeak24h": 66200,
+    "growthRate30d": 21,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "硬核中世纪历史写实 RPG 的集大成者。重返 15 世纪波西米亚，从满身泥泞的铁匠之子一路卷入库滕贝格的王权暗流。无魔幻滤镜的拟真社会让人叹服——你的衣着整洁度、酒气与声望都会直接改写守卫和商人的态度；剑术格挡经过精简后既保留冷兵器份量，又不再拒人于千里之外。",
+    "editorialVerdict": "最具沉浸感的中世纪生活与冷兵器史诗。",
+    "prosJson": [
+      "库滕贝格古城规模与生活气息惊人",
+      "高自由度支线剧本幽默且充满人情味",
+      "冷兵器对决手感和弓弩火铳全面优化"
+    ],
+    "consJson": [
+      "拟真洗漱进食与存档机制节奏偏慢",
+      "新手前期一对多仍需谨慎拉扯"
+    ],
+    "genresJson": [
+      "rpg",
+      "open-world",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "RPG",
+      "开放世界",
+      "冒险"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "中世纪写实",
+      "硬核沉浸",
+      "海量剧情"
+    ],
+    "playtimeHours": 88,
+    "scoresRadarJson": {
+      "audio": 90,
+      "story": 94,
+      "value": 95,
+      "visuals": 93,
+      "gameplay": 90,
+      "replayability": 91
+    },
+    "wishlistCount": 33200,
+    "createdAt": "2026-12-10T17:37:14.912Z",
+    "updatedAt": "2026-12-10T17:37:14.912Z"
+  },
+  {
+    "id": 22,
+    "slug": "doom-the-dark-ages",
+    "titleZh": "毁灭战士：黑暗时代",
+    "titleEn": "DOOM: The Dark Ages",
+    "coverImage": "/images/cover-elden.jpg",
+    "coverPosition": "left bottom",
+    "releaseDate": "2025-05-15",
+    "releaseYear": 2025,
+    "developer": "id Software",
+    "publisher": "Bethesda Softworks",
+    "rawgRating": 4.57,
+    "metacritic": 88,
+    "steamPositivePct": 92,
+    "steamCcu": 27800,
+    "steamPeak24h": 39400,
+    "growthRate30d": 14,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "一改《永恒》的空中体操节奏，毁灭战士在哥特中世纪前传中化身为不可阻挡的钢铁坦克。全新“链锯盾牌”集格挡反震、飞盘切割与冲锋破阵于一身，搭配粉碎颅骨的连枷与喷射骨屑的散弹枪，每一次重击都伴随重金属吉他嘶吼与拳拳到肉的顿帧快感，堪称单机 FPS 终极解压阀。",
+    "editorialVerdict": "举起链锯盾正面碾碎恶魔的极致重金属爽游。",
+    "prosJson": [
+      "链锯盾弹反与碎骨枪械打击感爆表",
+      "支持精细滑块自定义弹速与伤害难度",
+      "idTech 8 引擎高帧率优化堪称魔术"
+    ],
+    "consJson": [
+      "机甲与骑龙桥段深度略逊核心步战",
+      "专注纯单人战役无多人竞技模式"
+    ],
+    "genresJson": [
+      "shooter",
+      "action"
+    ],
+    "genresZhJson": [
+      "射击",
+      "动作"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "硬核FPS",
+      "重金属",
+      "极致解压",
+      "神优化"
+    ],
+    "playtimeHours": 18,
+    "scoresRadarJson": {
+      "audio": 96,
+      "story": 78,
+      "value": 89,
+      "visuals": 94,
+      "gameplay": 94,
+      "replayability": 83
+    },
+    "wishlistCount": 27400,
+    "createdAt": "2026-12-10T17:37:14.914Z",
+    "updatedAt": "2026-12-10T17:37:14.914Z"
+  },
+  {
+    "id": 23,
+    "slug": "elden-ring-nightreign",
+    "titleZh": "艾尔登法环：黑夜君临",
+    "titleEn": "Elden Ring Nightreign",
+    "coverImage": "/images/cover-elden.jpg",
+    "coverPosition": "center top",
+    "releaseDate": "2025-05-30",
+    "releaseYear": 2025,
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco",
+    "rawgRating": 4.46,
+    "metacritic": 85,
+    "steamPositivePct": 87,
+    "steamCcu": 44300,
+    "steamPeak24h": 62100,
+    "growthRate30d": 26,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "把 100 小时的交界地冒险浓缩进 40 分钟肾上腺素飙升的三人合作肉鸽！在逐日收缩的黑夜雨圈内，小队必须飞速规划营地清剿、圣杯瓶收集与 Boss 讨伐路线，并在第三夜迎战压迫感十足的“黑夜王”。八位特色英雄各自拥有专属终极技与高速攀爬机动，老魂友三排默契拉满时乐趣成倍放大。",
+    "editorialVerdict": "40 分钟一局的高密度三人魂系肉鸽狂欢。",
+    "prosJson": [
+      "快节奏缩圈规划与高速跑酷爽感十足",
+      "八大英雄职业技能协同鲜明",
+      "定价克制且持续轮换强化夜王"
+    ],
+    "consJson": [
+      "单人体验难度陡峭，强烈建议组排",
+      "地图大地形模板随机幅度有限"
+    ],
+    "genresJson": [
+      "roguelike",
+      "action",
+      "rpg"
+    ],
+    "genresZhJson": [
+      "Roguelike",
+      "动作",
+      "RPG"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "三人联机",
+      "快节奏魂游",
+      "肉鸽生存"
+    ],
+    "playtimeHours": 46,
+    "scoresRadarJson": {
+      "audio": 90,
+      "story": 74,
+      "value": 91,
+      "visuals": 88,
+      "gameplay": 90,
+      "replayability": 92
+    },
+    "wishlistCount": 29800,
+    "createdAt": "2026-12-10T17:37:14.915Z",
+    "updatedAt": "2026-12-10T17:37:14.915Z"
+  },
+  {
+    "id": 24,
+    "slug": "neon-syndicate-zero",
+    "titleZh": "霓虹辛迪加：零点潜行",
+    "titleEn": "Neon Syndicate: Zero",
+    "coverImage": "/images/cover-cyber.jpg",
+    "coverPosition": "left bottom",
+    "releaseDate": "2026-10-31",
+    "releaseYear": 2026,
+    "developer": "Glass Rain Games",
+    "publisher": "Raw Fury",
+    "rawgRating": 4.48,
+    "metacritic": 86,
+    "steamPositivePct": 92,
+    "steamCcu": 18900,
+    "steamPeak24h": 26400,
+    "growthRate30d": 106,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "冷冽精致的俯视角赛博潜行战术新作，宛如《盟军敢死队》与《银翼杀手》的梦幻交汇。玩家同时调度黑客、光学隐身刺客与重装无人机工程师，利用暂停时间轴串联完美一击，在雨夜巨企大厦内悄无声息窃取机密。每一栋楼层皆设五种以上渗透路径，硬核潜行拥趸极易沉迷全幽灵徽章挑战。",
+    "editorialVerdict": "时间轴串联一气呵成的赛博雨夜潜行精品。",
+    "prosJson": [
+      "三人同步处决战术规划成就感极高",
+      "雨夜光影与电子氛围配乐质感高级",
+      "支持创意工坊自制高难潜入关卡"
+    ],
+    "consJson": [
+      "正面交火惩罚严厉，偏向纯潜行玩家",
+      "后期警报连锁反应考验反复读档"
+    ],
+    "genresJson": [
+      "strategy",
+      "indie",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "策略",
+      "独立",
+      "射击"
+    ],
+    "platformsJson": [
+      "pc",
+      "switch"
+    ],
+    "tagsJson": [
+      "即时战术",
+      "赛博潜行",
+      "高智商爽游"
+    ],
+    "playtimeHours": 28,
+    "scoresRadarJson": {
+      "audio": 91,
+      "story": 83,
+      "value": 92,
+      "visuals": 89,
+      "gameplay": 91,
+      "replayability": 88
+    },
+    "wishlistCount": 14100,
+    "createdAt": "2026-12-10T17:37:14.917Z",
+    "updatedAt": "2026-12-10T17:37:14.917Z"
+  },
+  {
+    "id": 25,
+    "slug": "civilization-vii",
+    "titleZh": "席德·梅尔的文明 VII",
+    "titleEn": "Sid Meier's Civilization VII",
+    "coverImage": "/images/cover-baldur.jpg",
+    "coverPosition": "center bottom",
+    "releaseDate": "2025-02-11",
+    "releaseYear": 2025,
+    "developer": "Firaxis Games",
+    "publisher": "2K",
+    "rawgRating": 4.38,
+    "metacritic": 84,
+    "steamPositivePct": 82,
+    "steamCcu": 54900,
+    "steamPeak24h": 74500,
+    "growthRate30d": 29,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "经典 4X 帝国建设系列最具魄力的机制革新。经过近两年密集补丁打磨与界面重制，《文明 VII》的“古典—探索—现代”三时代演进和领袖文明自由混搭愈发圆熟。取消繁琐工人微操、引入军团指挥官一键编队后，大后期“点回合点到手酸”的历史难题得到显著缓解，让你安心陷入“天怎么亮了”的甜蜜循环。",
+    "editorialVerdict": "补丁打磨渐入佳境的三时代 4X 战略旗舰。",
+    "prosJson": [
+      "取消工人微操与军队打包大幅减负",
+      "跨时代文明演化带来新鲜战术变奏",
+      "外交影响力系统更具博弈价值"
+    ],
+    "consJson": [
+      "系列老玩家需适应时代切换节奏重置",
+      "全 DLC 长期收集成本较高"
+    ],
+    "genresJson": [
+      "strategy",
+      "simulation"
+    ],
+    "genresZhJson": [
+      "策略",
+      "模拟"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "tagsJson": [
+      "再来一回合",
+      "4X战略",
+      "历史文明"
+    ],
+    "playtimeHours": 120,
+    "scoresRadarJson": {
+      "audio": 92,
+      "story": 76,
+      "value": 87,
+      "visuals": 89,
+      "gameplay": 88,
+      "replayability": 96
+    },
+    "wishlistCount": 31500,
+    "createdAt": "2026-12-10T17:37:14.918Z",
+    "updatedAt": "2026-12-10T17:37:14.918Z"
+  },
+  {
+    "id": 26,
+    "slug": "balatro",
+    "titleZh": "小丑牌 Balatro",
+    "titleEn": "Balatro",
+    "coverImage": "/images/cover-hades.jpg",
+    "coverPosition": "right bottom",
+    "releaseDate": "2024-02-20",
+    "releaseYear": 2024,
+    "developer": "LocalThunk",
+    "publisher": "Playstack",
+    "rawgRating": 4.71,
+    "metacritic": 90,
+    "steamPositivePct": 98,
+    "steamCcu": 39200,
+    "steamPeak24h": 53400,
+    "growthRate30d": 17,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "由单人开发者缔造的现象级牌组构筑奇迹。它借用人人秒懂的德州扑克牌型作为骨架，却注入 150 张打破常规的小丑牌、塔罗牌与星球升级卡，让筹码与倍率在清脆的得分音效中一路飙升至科学计数法级别。三分钟上手、无限种破局连招，是近五年最令人无法抗拒的纯粹玩法设计典范。",
+    "editorialVerdict": "三分钟上头、倍率燃炸屏幕的纯血构筑神作。",
+    "prosJson": [
+      "规则极简却拥有深不见底的构筑乘区",
+      "CRT 视觉与连击音效正反馈无敌",
+      "¥32 史低价堪称性价比奇迹"
+    ],
+    "consJson": [
+      "极易导致“再打一把就睡”熬到凌晨",
+      "金注极限难度略看前期商店运气"
+    ],
+    "genresJson": [
+      "roguelike",
+      "indie",
+      "strategy"
+    ],
+    "genresZhJson": [
+      "Roguelike",
+      "独立",
+      "策略"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "tagsJson": [
+      "卡牌肉鸽",
+      "电子多巴胺",
+      "98%好评",
+      "史低必入"
+    ],
+    "playtimeHours": 80,
+    "scoresRadarJson": {
+      "audio": 93,
+      "story": 60,
+      "value": 100,
+      "visuals": 86,
+      "gameplay": 98,
+      "replayability": 99
+    },
+    "wishlistCount": 37800,
+    "createdAt": "2026-12-10T17:37:14.919Z",
+    "updatedAt": "2026-12-10T17:37:14.919Z"
+  },
+  {
+    "id": 27,
+    "slug": "metaphor-refantazio",
+    "titleZh": "暗喻幻想：ReFantazio",
+    "titleEn": "Metaphor: ReFantazio",
+    "coverImage": "/images/cover-baldur.jpg",
+    "coverPosition": "center 20%",
+    "releaseDate": "2024-10-11",
+    "releaseYear": 2024,
+    "developer": "ATLUS / Studio Zero",
+    "publisher": "SEGA",
+    "rawgRating": 4.67,
+    "metacritic": 94,
+    "steamPositivePct": 92,
+    "steamCcu": 26400,
+    "steamPeak24h": 37200,
+    "growthRate30d": 22,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《女神异闻录》黄金铁三角耗时八年打造的王道奇幻 JRPG。围绕全王国公开竞选国王的公路冒险，游戏将即时砍杀清杂与经典追击回合制巧妙融合，40 余种可跨角色继承的“阿基态”职业带来极佳配队自由度。华丽如艺术画册的动态 UI 与直面焦虑与理想的厚重剧本，让长达 80 小时的旅程始终神采飞扬。",
+    "editorialVerdict": "美术 UI 封神、王道群像燃到骨髓的现代 JRPG。",
+    "prosJson": [
+      "阿基态转职系统兼顾策略深度与爽感",
+      "大地图弱怪即时秒杀彻底告别拖沓",
+      "UI 设计与佛经咏唱式配乐极具辨识度"
+    ],
+    "consJson": [
+      "部分可选支线迷宫模板略有复用",
+      "底层引擎贴图精度略逊同期一线 3A"
+    ],
+    "genresJson": [
+      "rpg",
+      "adventure",
+      "strategy"
+    ],
+    "genresZhJson": [
+      "RPG",
+      "冒险",
+      "策略"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "JRPG",
+      "ATLUS",
+      "王道幻想",
+      "神级UI"
+    ],
+    "playtimeHours": 82,
+    "scoresRadarJson": {
+      "audio": 96,
+      "story": 94,
+      "value": 94,
+      "visuals": 91,
+      "gameplay": 94,
+      "replayability": 86
+    },
+    "wishlistCount": 28600,
+    "createdAt": "2026-12-10T17:37:14.920Z",
+    "updatedAt": "2026-12-10T17:37:14.920Z"
+  },
+  {
+    "id": 28,
+    "slug": "final-fantasy-vii-rebirth",
+    "titleZh": "最终幻想 VII 重生",
+    "titleEn": "FINAL FANTASY VII REBIRTH",
+    "coverImage": "/images/cover-monster.jpg",
+    "coverPosition": "right bottom",
+    "releaseDate": "2025-01-23",
+    "releaseYear": 2025,
+    "developer": "Square Enix",
+    "publisher": "Square Enix",
+    "rawgRating": 4.65,
+    "metacritic": 92,
+    "steamPositivePct": 89,
+    "steamCcu": 28900,
+    "steamPeak24h": 40100,
+    "growthRate30d": 16,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "走出米德加后，《最终幻想 VII 重生》用六座风貌迥异的辽阔大陆、海量的情感群像演出与近乎奢侈的内置小游戏阵容，重现了黄金时代 JRPG 的梦幻浪漫。PC 版解锁高帧率与 DLSS 后画面锐利度大幅跃升，即时格挡结合 ATB 联手技能的战斗体系依然是动作与指令融合的顶级范本。",
+    "editorialVerdict": "情感浓度与内容规模双双溢出的史诗重制中章。",
+    "prosJson": [
+      "即时联手技与属性力竭战斗深邃爽快",
+      "克劳德一行公路羁绊演出细腻动人",
+      "女王之血卡牌小游戏好玩到喧宾夺主"
+    ],
+    "consJson": [
+      "全清每张地图探测塔容易产生疲劳感",
+      "硬盘空间需求高达 155GB"
+    ],
+    "genresJson": [
+      "rpg",
+      "action",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "RPG",
+      "动作",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "经典重制",
+      "史诗演出",
+      "电影级JRPG"
+    ],
+    "playtimeHours": 78,
+    "scoresRadarJson": {
+      "audio": 98,
+      "story": 92,
+      "value": 91,
+      "visuals": 94,
+      "gameplay": 94,
+      "replayability": 87
+    },
+    "wishlistCount": 30400,
+    "createdAt": "2026-12-10T17:37:14.921Z",
+    "updatedAt": "2026-12-10T17:37:14.921Z"
+  },
+  {
+    "id": 29,
+    "slug": "sekiro-shadows-die-twice",
+    "titleZh": "只狼：影逝二度",
+    "titleEn": "Sekiro: Shadows Die Twice",
+    "coverImage": "/images/cover-wukong.jpg",
+    "coverPosition": "right top",
+    "releaseDate": "2024-01-05",
+    "releaseYear": 2024,
+    "developer": "FromSoftware",
+    "publisher": "Activision",
+    "rawgRating": 4.81,
+    "metacritic": 90,
+    "steamPositivePct": 95,
+    "steamCcu": 16200,
+    "steamPeak24h": 23800,
+    "growthRate30d": 9,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "剥离刷级与装备数值的干扰，《只狼》将冷兵器对决提纯为一曲“叮叮当当”的钢铁节奏音游。凭借精准弹刀、识破突刺与踏头破解下段横扫，你会亲眼见证变强的不是屏幕里的角色属性，而是手握柄键的你自己。时至今日，芦苇荡中迎战剑圣苇名一心依然被无数玩家奉为电子游戏史最强单挑时刻。",
+    "editorialVerdict": "不可超越的纯粹打铁手感与忍者美学绝唱。",
+    "prosJson": [
+      "架势条与弹刀反馈精准到毫秒级",
+      "钩绳立体暗杀移动丝滑畅快",
+      "剑圣一心等 Boss 战设计登峰造极"
+    ],
+    "consJson": [
+      "无法召唤联机好友，开荒门槛硬核",
+      "发行商折扣常年锁定 5 折较少松动"
+    ],
+    "genresJson": [
+      "action",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "动作",
+      "冒险"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "打铁神作",
+      "硬核动作",
+      "年度游戏"
+    ],
+    "playtimeHours": 38,
+    "scoresRadarJson": {
+      "audio": 94,
+      "story": 87,
+      "value": 93,
+      "visuals": 88,
+      "gameplay": 99,
+      "replayability": 89
+    },
+    "wishlistCount": 34200,
+    "createdAt": "2026-12-10T17:37:14.922Z",
+    "updatedAt": "2026-12-10T17:37:14.922Z"
+  },
+  {
+    "id": 30,
+    "slug": "helldivers-2",
+    "titleZh": "绝地潜兵 2",
+    "titleEn": "HELLDIVERS 2",
+    "coverImage": "/images/cover-mecha.jpg",
+    "coverPosition": "right center",
+    "releaseDate": "2024-02-08",
+    "releaseYear": 2024,
+    "developer": "Arrowhead Game Studios",
+    "publisher": "Sony Interactive Entertainment",
+    "rawgRating": 4.49,
+    "metacritic": 83,
+    "steamPositivePct": 86,
+    "steamCcu": 61800,
+    "steamPeak24h": 88500,
+    "growthRate30d": 27,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "把“友军误伤喜剧”与“好莱坞大片式轨道轰炸”融合到极致的四人合作射击狂欢。手搓方向键召唤 500kg 飞鹰航弹、在虫潮与机器军团围堵中相互架枪掩护，全球玩家共同推进的动态银河战役赋予每次出击极强的归属感。持续推出的免费新阵营与债券武器使其成为常年稳居 Steam 在线榜前列的开黑神器。",
+    "editorialVerdict": "笑声与爆炸齐飞的银河保卫战开黑标杆。",
+    "prosJson": [
+      "轨道火力支援与物理破坏视效炸裂",
+      "友军误伤催生无数难忘开黑名场面",
+      "高级货币可在局内搜刮零氪解锁"
+    ],
+    "consJson": [
+      "单人匹配乐趣不及语音熟人车队",
+      "长线任务目标类型存在循环感"
+    ],
+    "genresJson": [
+      "shooter",
+      "action"
+    ],
+    "genresZhJson": [
+      "射击",
+      "动作"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "四人开黑",
+      "喜剧误伤",
+      "长线热游"
+    ],
+    "playtimeHours": 75,
+    "scoresRadarJson": {
+      "audio": 94,
+      "story": 75,
+      "value": 94,
+      "visuals": 90,
+      "gameplay": 92,
+      "replayability": 93
+    },
+    "wishlistCount": 32600,
+    "createdAt": "2026-12-10T17:37:14.924Z",
+    "updatedAt": "2026-12-10T17:37:14.924Z"
+  },
+  {
+    "id": 31,
+    "slug": "manor-lords",
+    "titleZh": "庄园领主",
+    "titleEn": "Manor Lords",
+    "coverImage": "/images/cover-cozy.jpg",
+    "coverPosition": "left top",
+    "releaseDate": "2025-10-18",
+    "releaseYear": 2025,
+    "developer": "Slavic Magic",
+    "publisher": "Hooded Horse",
+    "rawgRating": 4.52,
+    "metacritic": 86,
+    "steamPositivePct": 90,
+    "steamCcu": 34200,
+    "steamPeak24h": 47800,
+    "growthRate30d": 35,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "打破冰冷网格束缚的中世纪有机城市建造佳作。沿着曲折土路随手勾勒不规则院落，看农夫驱牛翻耕麦田、铁匠锤炼矛刃，并能一键切换第三人称视角漫步于自己亲手营建的雪夜村落。正式版补齐石砌城堡防御、河川贸易与 AI 领主实时攻防战，将视觉松弛感与宏观策略优雅统一。",
+    "editorialVerdict": "如中世纪油画般自然生长的有机建城模拟。",
+    "prosJson": [
+      "无网格自由划区呈现绝美欧洲村落",
+      "四季气候与供应链物流考究扎实",
+      "可无缝衔接军团阵型即时战斗"
+    ],
+    "consJson": [
+      "大型城镇后期仓储调度仍需细致规划",
+      "外交谈判选项比传统大战略轻量"
+    ],
+    "genresJson": [
+      "simulation",
+      "strategy",
+      "indie"
+    ],
+    "genresZhJson": [
+      "模拟",
+      "策略",
+      "独立"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "中世纪建城",
+      "风景如画",
+      "慢节奏策略"
+    ],
+    "playtimeHours": 56,
+    "scoresRadarJson": {
+      "audio": 91,
+      "story": 72,
+      "value": 93,
+      "visuals": 95,
+      "gameplay": 88,
+      "replayability": 90
+    },
+    "wishlistCount": 25800,
+    "createdAt": "2026-12-10T17:37:14.927Z",
+    "updatedAt": "2026-12-10T17:37:14.927Z"
+  },
+  {
+    "id": 32,
+    "slug": "dave-the-diver",
+    "titleZh": "潜水员戴夫",
+    "titleEn": "DAVE THE DIVER",
+    "coverImage": "/images/cover-cozy.jpg",
+    "coverPosition": "center bottom",
+    "releaseDate": "2024-04-16",
+    "releaseYear": 2024,
+    "developer": "MINTROCKET",
+    "publisher": "MINTROCKET",
+    "rawgRating": 4.63,
+    "metacritic": 90,
+    "steamPositivePct": 97,
+    "steamCcu": 17400,
+    "steamPeak24h": 24900,
+    "growthRate30d": 11,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "白天下潜变幻莫测的蓝洞捕鱼探宝，夜晚回到岸边手忙脚乱倒茶端盘经营寿司店——《潜水员戴夫》把看似混搭的循环做得丝滑上头。不断登场的幽默怪咖、精致浮夸的像素过场动画，以及随章节解锁的农田、养殖场与免费联动 DLC，让整趟海洋度假始终洋溢着轻松愉悦的幸福感。",
+    "editorialVerdict": "日潜夜烹、像素动画封神的满分休闲冒险。",
+    "prosJson": [
+      "捕鱼与寿司店双循环正反馈极其顺滑",
+      "夸张爆笑的像素演出诚意满溢",
+      "多款联动 DLC 免费更新口碑极佳"
+    ],
+    "consJson": [
+      "中后期支线系统繁多偶有忙碌感",
+      "深海 BOSS 战挑战性偏向亲民"
+    ],
+    "genresJson": [
+      "adventure",
+      "simulation",
+      "indie"
+    ],
+    "genresZhJson": [
+      "冒险",
+      "模拟",
+      "独立"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "switch"
+    ],
+    "tagsJson": [
+      "寿司经营",
+      "海洋探索",
+      "97%好评",
+      "必入史低"
+    ],
+    "playtimeHours": 32,
+    "scoresRadarJson": {
+      "audio": 91,
+      "story": 86,
+      "value": 97,
+      "visuals": 92,
+      "gameplay": 91,
+      "replayability": 84
+    },
+    "wishlistCount": 26300,
+    "createdAt": "2026-12-10T17:37:14.930Z",
+    "updatedAt": "2026-12-10T17:37:14.930Z"
+  },
+  {
+    "id": 33,
+    "slug": "frostpunk-2",
+    "titleZh": "冰汽时代 2",
+    "titleEn": "Frostpunk 2",
+    "coverImage": "/images/cover-space.jpg",
+    "coverPosition": "left center",
+    "releaseDate": "2024-09-20",
+    "releaseYear": 2024,
+    "developer": "11 bit studios",
+    "publisher": "11 bit studios",
+    "rawgRating": 4.35,
+    "metacritic": 85,
+    "steamPositivePct": 81,
+    "steamCcu": 12800,
+    "steamPeak24h": 18400,
+    "growthRate30d": 16,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "大暴风雪过去三十年，人类活了下来，新的敌人却变成了分裂的观念与无止境的欲望。本作将尺度从单座街道跃升至整片霜地大都会，玩家必须在百人议会厅里周旋于技术狂热与传统派系之间，靠妥协、游说甚至铁腕法案维系温暖。冷峻克制的白银视觉设计极具艺术压迫感。",
+    "editorialVerdict": "从抵御严寒转向直面人性的宏观社会生存博弈。",
+    "prosJson": [
+      "议会投票与派系思潮博弈张力十足",
+      "冷冽宏大的工业美术与交响配乐出色",
+      "乌托邦沙盒模式可定制多种危机"
+    ],
+    "consJson": [
+      "相比初代微观个体代入感有所稀释",
+      "白色高对比界面初上手需适应"
+    ],
+    "genresJson": [
+      "strategy",
+      "simulation"
+    ],
+    "genresZhJson": [
+      "策略",
+      "模拟"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "末日生存",
+      "道德抉择",
+      "政治博弈"
+    ],
+    "playtimeHours": 29,
+    "scoresRadarJson": {
+      "audio": 93,
+      "story": 88,
+      "value": 90,
+      "visuals": 91,
+      "gameplay": 86,
+      "replayability": 87
+    },
+    "wishlistCount": 17900,
+    "createdAt": "2026-12-10T17:37:14.933Z",
+    "updatedAt": "2026-12-10T17:37:14.933Z"
+  },
+  {
+    "id": 34,
+    "slug": "persona-3-reload",
+    "titleZh": "女神异闻录 3 Reload",
+    "titleEn": "Persona 3 Reload",
+    "coverImage": "/images/cover-cyber.jpg",
+    "coverPosition": "center 20%",
+    "releaseDate": "2024-02-02",
+    "releaseYear": 2024,
+    "developer": "P-Studio / ATLUS",
+    "publisher": "SEGA",
+    "rawgRating": 4.64,
+    "metacritic": 89,
+    "steamPositivePct": 95,
+    "steamCcu": 18500,
+    "steamPeak24h": 25900,
+    "growthRate30d": 14,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "一抹沁人心脾的蔚蓝重新唤醒了无数玩家最难忘的青春与生死寓言。采用虚幻引擎全面翻新的角色建模、水波般流动的蓝白菜单转场与重新录制的酸爵士原声，让 2006 年的经典焕发惊人时髦感。引入换手连击与神通法后爬塔效率大幅提速，终章落幕时的情感后劲久久不散。",
+    "editorialVerdict": "时髦度爆表、情感后劲漫长的蔚蓝校园 JRPG。",
+    "prosJson": [
+      "蔚蓝潮流 UI 与重新编曲原声百听不厌",
+      "角色日常社群全语音演绎温暖真挚",
+      "换手与神通法显著优化回合爽感"
+    ],
+    "consJson": [
+      "塔尔塔罗斯随机爬塔中后期略显单调",
+      "后日谈剧情扩展需单独购入"
+    ],
+    "genresJson": [
+      "rpg",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "RPG",
+      "冒险"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "校园日常",
+      "回合制",
+      "神级原声",
+      "催泪结局"
+    ],
+    "playtimeHours": 68,
+    "scoresRadarJson": {
+      "audio": 98,
+      "story": 95,
+      "value": 95,
+      "visuals": 92,
+      "gameplay": 89,
+      "replayability": 82
+    },
+    "wishlistCount": 24300,
+    "createdAt": "2026-12-10T17:37:14.937Z",
+    "updatedAt": "2026-12-10T17:37:14.937Z"
+  },
+  {
+    "id": 35,
+    "slug": "astro-bot",
+    "titleZh": "宇宙机器人",
+    "titleEn": "ASTRO BOT",
+    "coverImage": "/images/cover-mecha.jpg",
+    "coverPosition": "center bottom",
+    "releaseDate": "2024-09-06",
+    "releaseYear": 2024,
+    "developer": "Team ASOBI",
+    "publisher": "Sony Interactive Entertainment",
+    "rawgRating": 4.77,
+    "metacritic": 94,
+    "steamPositivePct": 97,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 13,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "一封写给三十年电子游戏历史的纯真情书。超过 50 颗缤纷星球无缝串联起缩小老鼠、时间暂停、弹簧双拳等脑洞道具，再配合 DualSense 手柄细腻到能分辨玻璃、细沙与雨滴的触觉震动，从第一分钟到通关字幕都能让人嘴角不自觉上扬，证明了纯粹好玩的平台跳跃永不过时。",
+    "editorialVerdict": "把纯粹快乐塞满每一秒的 3D 平台跳跃杰作。",
+    "prosJson": [
+      "手柄触觉反馈与自适应扳机行业天花板",
+      "关卡创意零注水、惊喜密度极高",
+      "300 个经典游戏彩蛋机器人诚意拉满"
+    ],
+    "consJson": [
+      "主线流程偏紧凑，约 14 小时可通关",
+      "暂未登陆 PC 平台"
+    ],
+    "genresJson": [
+      "adventure",
+      "action"
+    ],
+    "genresZhJson": [
+      "冒险",
+      "动作"
+    ],
+    "platformsJson": [
+      "playstation"
+    ],
+    "tagsJson": [
+      "平台跳跃",
+      "手柄神作",
+      "全年龄满分",
+      "年度桂冠"
+    ],
+    "playtimeHours": 15,
+    "scoresRadarJson": {
+      "audio": 95,
+      "story": 80,
+      "value": 90,
+      "visuals": 95,
+      "gameplay": 98,
+      "replayability": 86
+    },
+    "wishlistCount": 21500,
+    "createdAt": "2026-12-10T17:37:14.939Z",
+    "updatedAt": "2026-12-10T17:37:14.939Z"
+  },
+  {
+    "id": 36,
+    "slug": "palworld",
+    "titleZh": "幻兽帕鲁",
+    "titleEn": "Palworld",
+    "coverImage": "/images/cover-monster.jpg",
+    "coverPosition": "center 20%",
+    "releaseDate": "2025-11-20",
+    "releaseYear": 2025,
+    "developer": "Pocketpair",
+    "publisher": "Pocketpair",
+    "rawgRating": 4.32,
+    "metacritic": 82,
+    "steamPositivePct": 93,
+    "steamCcu": 91500,
+    "steamPeak24h": 129800,
+    "growthRate30d": 42,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "在经历近两年大型岛屿与终局团本持续更新后，正式版《幻兽帕鲁》已经进化为内容极其扎实的开放世界抓宠生存建造沙盒。白天捉宠探索火山与樱花岛，回基地则规划流水线让帕鲁协同发电、播种、锻造弹药，再叫上三五好友共同挑战高塔首领，魔性又解压。",
+    "editorialVerdict": "越更越好玩的抓宠自动化生存联机狂欢。",
+    "prosJson": [
+      "捉宠探索与基地流水线融合极度上瘾",
+      "联机开服自由度高，支持自定义倍率",
+      "长期大型免费更新诚意十足"
+    ],
+    "consJson": [
+      "超大规模基地偶发帕鲁寻路卡顿",
+      "叙事主线依然偏轻量引导"
+    ],
+    "genresJson": [
+      "open-world",
+      "simulation",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "开放世界",
+      "模拟",
+      "冒险"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "捉宠建造",
+      "自动化",
+      "联机爆款"
+    ],
+    "playtimeHours": 85,
+    "scoresRadarJson": {
+      "audio": 81,
+      "story": 68,
+      "value": 96,
+      "visuals": 84,
+      "gameplay": 88,
+      "replayability": 94
+    },
+    "wishlistCount": 40600,
+    "createdAt": "2026-12-10T17:37:14.940Z",
+    "updatedAt": "2026-12-10T17:37:14.940Z"
+  },
+  {
+    "id": 37,
+    "slug": "zelda-tears-kingdom-switch2",
+    "titleZh": "塞尔达传说：王国之泪 强化版",
+    "titleEn": "The Legend of Zelda: Tears of the Kingdom NS2 Edition",
+    "coverImage": "/images/cover-cozy.jpg",
+    "coverPosition": "center top",
+    "releaseDate": "2025-06-05",
+    "releaseYear": 2025,
+    "developer": "Nintendo EPD",
+    "publisher": "Nintendo",
+    "rawgRating": 4.88,
+    "metacritic": 96,
+    "steamPositivePct": 97,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 14,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "在原生 4K 锐利画质与稳固 60 帧的加持下，海拉鲁空岛、陆地与地底三重无缝世界终于彻底释放出全部魅力。究极手、倒转乾坤、通天术与余料建造构成了近乎违背开发常识的底层物理化学引擎，让每位玩家都能按自己的脑洞造出高达、滑翔机或荒诞陷阱，依然是人类开放世界设计的天花板。",
+    "editorialVerdict": "60 帧满血重生，物理创造力天花板级开放世界。",
+    "prosJson": [
+      "究极手与通天术赋予无限解题脑洞",
+      "原生 60 帧让战斗与飞行丝般顺滑",
+      "三层无缝海拉鲁探索惊喜源源不断"
+    ],
+    "consJson": [
+      "贤者主动技能触发交互仍略显繁琐",
+      "地底暗影区中后期生态变化偏少"
+    ],
+    "genresJson": [
+      "open-world",
+      "adventure",
+      "action"
+    ],
+    "genresZhJson": [
+      "开放世界",
+      "冒险",
+      "动作"
+    ],
+    "platformsJson": [
+      "switch"
+    ],
+    "tagsJson": [
+      "任天堂神作",
+      "物理沙盒",
+      "60帧强化",
+      "满分经典"
+    ],
+    "playtimeHours": 115,
+    "scoresRadarJson": {
+      "audio": 95,
+      "story": 89,
+      "value": 94,
+      "visuals": 93,
+      "gameplay": 100,
+      "replayability": 97
+    },
+    "wishlistCount": 46500,
+    "createdAt": "2026-12-10T17:37:14.943Z",
+    "updatedAt": "2026-12-10T17:37:14.943Z"
+  },
+  {
+    "id": 38,
+    "slug": "stalker-2-heart-of-chornobyl",
+    "titleZh": "潜行者 2：切尔诺贝利之心",
+    "titleEn": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "coverImage": "/images/cover-mecha.jpg",
+    "coverPosition": "left bottom",
+    "releaseDate": "2024-11-20",
+    "releaseYear": 2024,
+    "developer": "GSC Game World",
+    "publisher": "GSC Game World",
+    "rawgRating": 4.29,
+    "metacritic": 82,
+    "steamPositivePct": 84,
+    "steamCcu": 23100,
+    "steamPeak24h": 32600,
+    "growthRate30d": 25,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "在多轮大型 A-Life 2.0 生态补丁落地后，64 平方公里的无缝禁区如今更具压迫与生机。没有满屏廉价光柱指引，唯有盖革计数器的急促咔嗒声、抛向空中的探路螺栓，以及篝火旁一杯伏特加与忧伤吉他。硬派的枪械卡壳、辐射生存与多派系灰色抉择，构筑出独一无二的东欧废土魅力。",
+    "editorialVerdict": "生态修复后渐露锋芒的硬核东欧废土生存 FPS。",
+    "prosJson": [
+      "阴郁真实的禁区光影与雷暴氛围绝佳",
+      "无指引高危探索带来强烈心跳刺激",
+      "A-Life 补丁后派系遭遇战生动自然"
+    ],
+    "consJson": [
+      "前期徒步往返据点负重跑图较耗时",
+      "硬件内存与显存占用依旧偏高"
+    ],
+    "genresJson": [
+      "shooter",
+      "open-world",
+      "rpg"
+    ],
+    "genresZhJson": [
+      "射击",
+      "开放世界",
+      "RPG"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "东欧废土",
+      "硬核生存",
+      "沉浸FPS"
+    ],
+    "playtimeHours": 60,
+    "scoresRadarJson": {
+      "audio": 93,
+      "story": 85,
+      "value": 88,
+      "visuals": 92,
+      "gameplay": 85,
+      "replayability": 86
+    },
+    "wishlistCount": 19200,
+    "createdAt": "2026-12-10T17:37:14.946Z",
+    "updatedAt": "2026-12-10T17:37:14.946Z"
+  },
+  {
+    "id": 39,
+    "slug": "aether-rift-survivors",
+    "titleZh": "以太裂隙：星骸幸存者",
+    "titleEn": "Aether Rift: Starborn",
+    "coverImage": "/images/cover-space.jpg",
+    "coverPosition": "center top",
+    "releaseDate": "2026-11-27",
+    "releaseYear": 2026,
+    "developer": "Pulsebyte",
+    "publisher": "Hooded Horse",
+    "rawgRating": 4.47,
+    "metacritic": 85,
+    "steamPositivePct": 94,
+    "steamCcu": 29400,
+    "steamPeak24h": 41600,
+    "growthRate30d": 154,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "一局只要 15 分钟的科幻弹幕进化肉鸽新黑马。驾驶模块化武装逃生舱在小行星带收割外星虫群，最妙的是你可以像拼积木一样实时拼接护盾节点、反射棱镜与轨道激光炮，将武器射界拼成独属于自己的几何要塞。低廉定价配以满屏霓虹粒子爆炸，通勤解压一流。",
+    "editorialVerdict": "把飞船拼装塞进割草肉鸽的 ¥38 杀时间利器。",
+    "prosJson": [
+      "实时六边形模块化拼舰玩法极具新意",
+      "粒子爆炸流畅不掉帧，爽感炸裂",
+      "单局 15 分钟适配一切碎片时段"
+    ],
+    "consJson": [
+      "后期极限满屏弹幕偶有视觉遮挡",
+      "Boss 种类目前为 6 种待后续扩展"
+    ],
+    "genresJson": [
+      "roguelike",
+      "indie",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "Roguelike",
+      "独立",
+      "射击"
+    ],
+    "platformsJson": [
+      "pc",
+      "switch"
+    ],
+    "tagsJson": [
+      "飞船拼装",
+      "肉鸽割草",
+      "碎片解压",
+      "黑马"
+    ],
+    "playtimeHours": 24,
+    "scoresRadarJson": {
+      "audio": 86,
+      "story": 65,
+      "value": 98,
+      "visuals": 84,
+      "gameplay": 90,
+      "replayability": 92
+    },
+    "wishlistCount": 16400,
+    "createdAt": "2026-12-10T17:37:14.947Z",
+    "updatedAt": "2026-12-10T17:37:14.947Z"
+  },
+  {
+    "id": 40,
+    "slug": "verdant-rails-tycoon",
+    "titleZh": "青岚铁道社",
+    "titleEn": "Verdant Rails Co.",
+    "coverImage": "/images/cover-racing.jpg",
+    "coverPosition": "right bottom",
+    "releaseDate": "2026-10-03",
+    "releaseYear": 2026,
+    "developer": "Harborline Sim",
+    "publisher": "Team17",
+    "rawgRating": 4.41,
+    "metacritic": 84,
+    "steamPositivePct": 91,
+    "steamCcu": 14600,
+    "steamPeak24h": 20800,
+    "growthRate30d": 71,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "在蔚蓝海湾与樱花山谷间编织精密高效的观光与货运铁路网。相比硬核工业物流软件，《青岚铁道社》以微缩移轴摄影般的明快画风大幅提升了观赏愉悦感，支持一键坐进新干线与复古蒸汽列车驾驶室，伴随叮咚铁道口铃声欣赏沿途城镇因你的线路逐步繁华。",
+    "editorialVerdict": "移轴微缩画风与精巧调度兼具的浪漫铁道模拟。",
+    "prosJson": [
+      "自动信号灯助手大幅降低轨交堵车焦虑",
+      "第一人称观景车厢视角极度治愈",
+      "支持 Steam 创意工坊分享真实海岸地图"
+    ],
+    "consJson": [
+      "经济破产压力较低，偏向沙盒造景派",
+      "跨海大桥修建预算前期略显紧张"
+    ],
+    "genresJson": [
+      "simulation",
+      "strategy",
+      "indie"
+    ],
+    "genresZhJson": [
+      "模拟",
+      "策略",
+      "独立"
+    ],
+    "platformsJson": [
+      "pc",
+      "switch"
+    ],
+    "tagsJson": [
+      "铁路调度",
+      "微缩模型",
+      "观光治愈"
+    ],
+    "playtimeHours": 40,
+    "scoresRadarJson": {
+      "audio": 89,
+      "story": 70,
+      "value": 91,
+      "visuals": 91,
+      "gameplay": 86,
+      "replayability": 89
+    },
+    "wishlistCount": 11800,
+    "createdAt": "2026-12-10T17:37:14.949Z",
+    "updatedAt": "2026-12-10T17:37:14.949Z"
+  },
+  {
+    "id": 41,
+    "slug": "valkyrie-tactics-crown",
+    "titleZh": "苍穹纹章：王冠誓约",
+    "titleEn": "Valkyrie Tactics: Crown Oath",
+    "coverImage": "/images/cover-baldur.jpg",
+    "coverPosition": "left center",
+    "releaseDate": "2026-09-21",
+    "releaseYear": 2026,
+    "developer": "Silver Lance Works",
+    "publisher": "NIS America",
+    "rawgRating": 4.45,
+    "metacritic": 86,
+    "steamPositivePct": 90,
+    "steamCcu": 13200,
+    "steamPeak24h": 19400,
+    "growthRate30d": 64,
+    "isNewRelease": true,
+    "isUpcoming": false,
+    "summaryZh": "致敬经典日式方格战棋的厚重策略新作。采用高清 2D-HD 景深表现手法，将高低差射击、地形纵火与骑兵冲锋惯性悉数融入战局。三方势力交错的群像剧本不乏理想主义者的悲壮碰撞，丰富转职树与可随时回溯的“沙漏悔棋”机制让硬核战棋老将与新人都能尽享运筹帷幄。",
+    "editorialVerdict": "2D-HD 战棋复兴浪潮中扎实耐玩的高分之作。",
+    "prosJson": [
+      "地形高低差与元素连锁战术深度足",
+      "高清像素光影与复古交响演出精致",
+      "三条路线结局分支极具二周目价值"
+    ],
+    "consJson": [
+      "中段政治对话篇幅较长",
+      "后期主力队养成资金略有缺口"
+    ],
+    "genresJson": [
+      "strategy",
+      "rpg"
+    ],
+    "genresZhJson": [
+      "策略",
+      "RPG"
+    ],
+    "platformsJson": [
+      "pc",
+      "switch",
+      "playstation"
+    ],
+    "tagsJson": [
+      "日式战棋",
+      "2D-HD",
+      "多路线剧情"
+    ],
+    "playtimeHours": 58,
+    "scoresRadarJson": {
+      "audio": 89,
+      "story": 88,
+      "value": 87,
+      "visuals": 89,
+      "gameplay": 90,
+      "replayability": 90
+    },
+    "wishlistCount": 12900,
+    "createdAt": "2026-12-10T17:37:14.950Z",
+    "updatedAt": "2026-12-10T17:37:14.950Z"
+  },
+  {
+    "id": 42,
+    "slug": "grand-prix-apex-2026",
+    "titleZh": "方程式传奇 2026",
+    "titleEn": "Grand Prix Apex 26",
+    "coverImage": "/images/cover-racing.jpg",
+    "coverPosition": "center top",
+    "releaseDate": "2026-06-12",
+    "releaseYear": 2026,
+    "developer": "Slipstream Interactive",
+    "publisher": "Codemasters",
+    "rawgRating": 4.39,
+    "metacritic": 85,
+    "steamPositivePct": 87,
+    "steamCcu": 22400,
+    "steamPeak24h": 34200,
+    "growthRate30d": 33,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "全面贴合 2026 空气动力学与主动尾翼新规的顶级场地竞速模拟。电池能量回收与超车窗口的实时博弈让每一圈攻防充满策略张力，“我的车队”经理模式大幅升级风洞研发与赞助商博弈界面，趁着年末赛事收官直接打出 5 折史低，赛车迷不容错过。",
+    "editorialVerdict": "紧贴新规气动博弈、车队生涯扎实的年度拟真竞速。",
+    "prosJson": [
+      "主动气动与 ERS 能量管理沉浸感极强",
+      "激光扫描 24 条世界级赛道精度出众",
+      "雨战积水视线与轮胎衰减真实细腻"
+    ],
+    "consJson": [
+      "入门关闭辅助后油门控制考验脚法",
+      "线上低分段起步一号弯碰撞频发"
+    ],
+    "genresJson": [
+      "racing",
+      "simulation"
+    ],
+    "genresZhJson": [
+      "竞速",
+      "模拟"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "拟真赛车",
+      "生涯管理",
+      "方向盘推荐"
+    ],
+    "playtimeHours": 62,
+    "scoresRadarJson": {
+      "audio": 90,
+      "story": 74,
+      "value": 89,
+      "visuals": 91,
+      "gameplay": 90,
+      "replayability": 89
+    },
+    "wishlistCount": 14700,
+    "createdAt": "2026-12-10T17:37:14.951Z",
+    "updatedAt": "2026-12-10T17:37:14.951Z"
+  },
+  {
+    "id": 43,
+    "slug": "grand-theft-auto-vi",
+    "titleZh": "侠盗猎车手 VI",
+    "titleEn": "Grand Theft Auto VI",
+    "coverImage": "/images/cover-cyber.jpg",
+    "coverPosition": "right center",
+    "releaseDate": "2027-05-26",
+    "releaseYear": 2027,
+    "developer": "Rockstar Games",
+    "publisher": "Take-Two Interactive",
+    "rawgRating": 4.92,
+    "metacritic": 96,
+    "steamPositivePct": 95,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 215,
+    "isNewRelease": false,
+    "isUpcoming": true,
+    "summaryZh": "全球娱乐产业最具影响力的超级旗舰，重返阳光炽烈、霓虹迷离的罪恶都市及辽阔的雷奥奈达州。双主角露西亚与杰森的亡命恋曲将贯穿高速水上追逐、社交媒体病毒文化与次世代 RAGE 引擎驱动的高密度人群生态，几乎提前锁定发售当年的全平台历史销量与话题纪录。",
+    "editorialVerdict": "十年一遇的全球期待榜断层第一。",
+    "prosJson": [
+      "RAGE 引擎次世代水体与动态 NPC 生态",
+      "双主角高张力现代犯罪群像叙事",
+      "海量在线模式长线扩展潜力"
+    ],
+    "consJson": [
+      "PC 版本发售窗口仍预计晚于主机首发",
+      "硬盘体积与配置门槛注定不低"
+    ],
+    "genresJson": [
+      "open-world",
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "开放世界",
+      "动作",
+      "射击"
+    ],
+    "platformsJson": [
+      "playstation",
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [
+      "即将发售",
+      "断层期待",
+      "超级旗舰"
+    ],
+    "playtimeHours": 80,
+    "scoresRadarJson": {
+      "audio": 97,
+      "story": 96,
+      "value": 92,
+      "visuals": 100,
+      "gameplay": 97,
+      "replayability": 98
+    },
+    "wishlistCount": 186000,
+    "createdAt": "2026-12-10T17:37:14.953Z",
+    "updatedAt": "2026-12-10T17:37:14.953Z"
+  },
+  {
+    "id": 44,
+    "slug": "the-witcher-iv",
+    "titleZh": "巫师 4",
+    "titleEn": "The Witcher IV",
+    "coverImage": "/images/cover-elden.jpg",
+    "coverPosition": "left center",
+    "releaseDate": "2027-10-15",
+    "releaseYear": 2027,
+    "developer": "CD PROJEKT RED",
+    "publisher": "CD PROJEKT RED",
+    "rawgRating": 4.83,
+    "metacritic": 93,
+    "steamPositivePct": 94,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 142,
+    "isNewRelease": false,
+    "isUpcoming": true,
+    "summaryZh": "全新猎魔人三部曲的揭幕之作，正式由完成青草试炼的希里接棒出任主角。切换至定制版虚幻 5 引擎后，北方冰雪密林与泥泞村寨呈现电影级质感，银剑、锁链与源术元素的结合预示着更具机动性的猎魔对决，而道德暧昧、令人揪心的委托抉择依然是整部作品的灵魂。",
+    "editorialVerdict": "希里领衔的次世代暗黑魔幻史诗新篇。",
+    "prosJson": [
+      "希里源术与银剑锁链拓展战斗维度",
+      "定制虚幻 5 呈现次世代开放奇幻地貌",
+      "延续系列标志性的灰色人性支线"
+    ],
+    "consJson": [
+      "距离正式发售仍有较长等待周期",
+      "主机端 60 帧稳定性有待实机验证"
+    ],
+    "genresJson": [
+      "rpg",
+      "open-world",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "RPG",
+      "开放世界",
+      "冒险"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "即将发售",
+      "虚幻5",
+      "史诗RPG"
+    ],
+    "playtimeHours": 95,
+    "scoresRadarJson": {
+      "audio": 96,
+      "story": 97,
+      "value": 93,
+      "visuals": 98,
+      "gameplay": 93,
+      "replayability": 92
+    },
+    "wishlistCount": 124500,
+    "createdAt": "2026-12-10T17:37:14.954Z",
+    "updatedAt": "2026-12-10T17:37:14.954Z"
+  },
+  {
+    "id": 45,
+    "slug": "fable-reboot",
+    "titleZh": "神鬼寓言",
+    "titleEn": "Fable",
+    "coverImage": "/images/cover-monster.jpg",
+    "coverPosition": "center bottom",
+    "releaseDate": "2027-02-18",
+    "releaseYear": 2027,
+    "developer": "Playground Games",
+    "publisher": "Xbox Game Studios",
+    "rawgRating": 4.55,
+    "metacritic": 88,
+    "steamPositivePct": 90,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 96,
+    "isNewRelease": false,
+    "isUpcoming": true,
+    "summaryZh": "由《极限竞速：地平线》王牌工作室跨界操刀重启的英伦童话动作 RPG。葱郁梦幻的阿尔比恩王国洋溢着辛辣冷幽默与荒诞怪兽，你在小镇上的每次善举或恶作剧都会口耳相传，彻底改变英雄声名与村镇风貌，预计 2027 年初登陆主机与 PC。",
+    "editorialVerdict": "冷幽默满溢的童话质感次世代动作 RPG。",
+    "prosJson": [
+      "ForzaTech 引擎呈现绝美英伦童话森林",
+      "诙谐反套路的善恶名声反馈系统",
+      "近战、弓箭与奇幻魔法丝滑串联"
+    ],
+    "consJson": [
+      "团队首次挑战长篇叙事 RPG 令人观望",
+      "首发定价预计维持一线 3A 档位"
+    ],
+    "genresJson": [
+      "rpg",
+      "action",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "RPG",
+      "动作",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "即将发售",
+      "英伦童话",
+      "预购开启"
+    ],
+    "playtimeHours": 50,
+    "scoresRadarJson": {
+      "audio": 90,
+      "story": 88,
+      "value": 88,
+      "visuals": 95,
+      "gameplay": 89,
+      "replayability": 86
+    },
+    "wishlistCount": 53800,
+    "createdAt": "2026-12-10T17:37:14.955Z",
+    "updatedAt": "2026-12-10T17:37:14.955Z"
+  },
+  {
+    "id": 46,
+    "slug": "phantom-blade-zero",
+    "titleZh": "影之刃零",
+    "titleEn": "Phantom Blade Zero",
+    "coverImage": "/images/cover-wukong.jpg",
+    "coverPosition": "center top",
+    "releaseDate": "2026-12-22",
+    "releaseYear": 2026,
+    "developer": "灵游坊 S-GAME",
+    "publisher": "S-GAME",
+    "rawgRating": 4.79,
+    "metacritic": 91,
+    "steamPositivePct": 95,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 248,
+    "isNewRelease": false,
+    "isUpcoming": true,
+    "summaryZh": "本月末最受全球动作玩家瞩目的功夫朋克重磅之作！融合港片武打指导实拍动捕与暗黑机关蒸汽美学，主角“魂”仅凭简洁输入即可施展出飞檐走壁、双刃旋风与群敌破招的宗师级连段。半开放立体关卡节奏迅疾，既保留精准拆招深度，又让动作流畅爽快感重回黄金年代。",
+    "editorialVerdict": "12 月压轴核弹！港式武打美学的功夫朋克革命。",
+    "prosJson": [
+      "真实武指动捕打造的极致高速连招",
+      "独树一帜的阴雨中式功夫朋克视效",
+      "试玩版手感与帧数表现广受全球盛赞"
+    ],
+    "consJson": [
+      "半开放地图分支隐蔽度较高",
+      "高速镜头切换需微调动态模糊"
+    ],
+    "genresJson": [
+      "action",
+      "rpg"
+    ],
+    "genresZhJson": [
+      "动作",
+      "RPG"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "本月压轴",
+      "预购开启",
+      "功夫朋克",
+      "热度第一"
+    ],
+    "playtimeHours": 40,
+    "scoresRadarJson": {
+      "audio": 95,
+      "story": 90,
+      "value": 94,
+      "visuals": 95,
+      "gameplay": 97,
+      "replayability": 91
+    },
+    "wishlistCount": 98400,
+    "createdAt": "2026-12-10T17:37:14.956Z",
+    "updatedAt": "2026-12-10T17:37:14.956Z"
+  },
+  {
+    "id": 47,
+    "slug": "slay-the-spire-2",
+    "titleZh": "杀戮尖塔 2",
+    "titleEn": "Slay the Spire 2",
+    "coverImage": "/images/cover-hades.jpg",
+    "coverPosition": "center bottom",
+    "releaseDate": "2026-12-18",
+    "releaseYear": 2026,
+    "developer": "Mega Crit",
+    "publisher": "Mega Crit",
+    "rawgRating": 4.81,
+    "metacritic": 92,
+    "steamPositivePct": 96,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 189,
+    "isNewRelease": false,
+    "isUpcoming": true,
+    "summaryZh": "卡牌构筑 Roguelike 开山鼻祖的全新正统续作，即将在下周开启全球上线！切换开源引擎重绘更生动的骨骼动画，在铁甲战士与静默猎手回归的同时，迎来操控幽冥巨手的全新职业“死灵契约师”。高塔楼层生态、遗物联动与双模式挑战全面焕新，无数策略玩家已提前请好年假。",
+    "editorialVerdict": "卡牌肉鸽之王下周回归，策略玩家年度狂欢。",
+    "prosJson": [
+      "卡牌数值平衡与构筑流派堪称行业教科书",
+      "手绘骨骼动画与战斗特效细腻升级",
+      "原生强化 Mod 生态，长尾寿命以年计"
+    ],
+    "consJson": [
+      "初期高进阶难度仍需多局摸索新卡池",
+      "极简叙事仅服务于世界观氛围"
+    ],
+    "genresJson": [
+      "roguelike",
+      "strategy",
+      "indie"
+    ],
+    "genresZhJson": [
+      "Roguelike",
+      "策略",
+      "独立"
+    ],
+    "platformsJson": [
+      "pc",
+      "switch"
+    ],
+    "tagsJson": [
+      "下周发售",
+      "卡牌之王",
+      "高口碑预定"
+    ],
+    "playtimeHours": 160,
+    "scoresRadarJson": {
+      "audio": 91,
+      "story": 72,
+      "value": 99,
+      "visuals": 89,
+      "gameplay": 98,
+      "replayability": 100
+    },
+    "wishlistCount": 84200,
+    "createdAt": "2026-12-10T17:37:14.957Z",
+    "updatedAt": "2026-12-10T17:37:14.957Z"
+  },
+  {
+    "id": 1,
+    "slug": "elden-ring-shadow-of-the-erdtree",
+    "titleZh": "艾尔登法环：黄金树幽影",
+    "titleEn": "Elden Ring: Shadow of the Erdtree",
+    "coverImage": "/images/cover-elden.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2024-06-21",
+    "releaseYear": 2024,
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco",
+    "rawgRating": 4.82,
+    "metacritic": 95,
+    "steamPositivePct": 91,
+    "steamCcu": 94200,
+    "steamPeak24h": 128500,
+    "growthRate30d": 18,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "作为开放世界动作 RPG 的里程碑级资料片，《黄金树幽影》在幽影之地搭建出令人叹为观止的立体箱庭结构。超过百种全新武器、战灰与祷告极大拓展了流派深度，从高耸孤寂的幽影城到雾锁深渊的隐秘禁林，几乎每一次偏离主路的驻足都能收获震撼回响。尽管中后期头目战攻势极为凌厉，但幽影树庇佑系统与丰富的召唤策略让硬核玩家与探索派都能找到破局乐趣。",
+    "editorialVerdict": "立体箱庭设计与史诗 Boss 战的当代教科书。",
+    "prosJson": [
+      "垂直连通地图设计冠绝业界",
+      "全新轻大剑与格斗术手感出众",
+      "体量媲美独立大型 3A 续作"
+    ],
+    "consJson": [
+      "后期头目连段窗口较紧",
+      "需先击败本体特定 Boss 进入"
+    ],
+    "genresJson": [
+      "rpg",
+      "action",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "RPG",
+      "动作",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "魂系",
+      "暗黑奇幻",
+      "箱庭探索",
+      "年度神作"
+    ],
+    "playtimeHours": 55,
+    "scoresRadarJson": {
+      "audio": 95,
+      "story": 90,
+      "value": 93,
+      "visuals": 96,
+      "gameplay": 97,
+      "replayability": 96
+    },
+    "wishlistCount": 48200,
+    "createdAt": "2026-12-10T17:37:14.866Z",
+    "updatedAt": "2026-12-10T17:37:14.866Z"
+  }
+]

@@ -1,0 +1,191 @@
+{
+  "_comment": "PC 版最低/推荐配置要求，键为 games.slug。来源：Steam 商店页系统需求（虚构种子数据按品类推断，2026-12 快照）。os=系统 cpu=处理器 ram=内存 gpu=显卡 storage=存储空间。",
+  "black-myth-wukong": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8400 / AMD Ryzen 5 1600", "ram": "16 GB", "gpu": "GTX 1060 6GB / RX 5500 XT 8GB", "storage": "130 GB HDD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-9700 / AMD Ryzen 5 5500", "ram": "32 GB", "gpu": "RTX 4070 / RX 7800 XT", "storage": "130 GB SSD" }
+  },
+  "baldurs-gate-3": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-4690 / AMD FX 8350", "ram": "8 GB", "gpu": "GTX 970 / RX 480", "storage": "150 GB HDD" },
+    "recommended": { "os": "Windows 10 64-bit", "cpu": "Intel Core i7-8700K / AMD Ryzen 5 3600", "ram": "16 GB", "gpu": "RTX 3060 / RX 6700 XT", "storage": "150 GB SSD" }
+  },
+  "clair-obscur-expedition-33": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600", "ram": "16 GB", "gpu": "GTX 1660 / RX 5600 XT", "storage": "75 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700 / AMD Ryzen 7 5800X", "ram": "16 GB", "gpu": "RTX 4070 / RX 7800 XT", "storage": "75 GB SSD" }
+  },
+  "cyberpunk-2077-phantom-liberty": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i7-6700 / AMD Ryzen 5 1600", "ram": "12 GB", "gpu": "GTX 1060 6GB / RX 580 8GB", "storage": "70 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700 / AMD Ryzen 7 7800X3D", "ram": "16 GB", "gpu": "RTX 4070 Ti / RX 7900 XT", "storage": "70 GB SSD" }
+  },
+  "monster-hunter-wilds": {
+    "minimum": { "os": "Windows 11 64-bit", "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600", "ram": "16 GB", "gpu": "GTX 1660 Super / RX 5600 XT", "storage": "100 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700K / AMD Ryzen 7 7700X", "ram": "32 GB", "gpu": "RTX 4070 Super / RX 7800 XT", "storage": "100 GB SSD" }
+  },
+  "stellar-horizon-rebirth": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-9400 / AMD Ryzen 5 2600", "ram": "16 GB", "gpu": "GTX 1660 / RX 5700", "storage": "90 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-11700 / AMD Ryzen 7 5800X", "ram": "32 GB", "gpu": "RTX 4070 / RX 7700 XT", "storage": "90 GB SSD" }
+  },
+  "forza-horizon-6": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8600K / AMD Ryzen 5 3600", "ram": "16 GB", "gpu": "GTX 1070 / RX 590", "storage": "110 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700K / AMD Ryzen 7 5800X3D", "ram": "24 GB", "gpu": "RTX 4070 / RX 7800 XT", "storage": "110 GB NVMe SSD" }
+  },
+  "armored-core-vi": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i7-6700K / AMD Ryzen 5 2600", "ram": "12 GB", "gpu": "GTX 1650 / RX 5500 XT", "storage": "60 GB" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-8700K / AMD Ryzen 7 3700X", "ram": "16 GB", "gpu": "RTX 2070 / RX 6650 XT", "storage": "60 GB SSD" }
+  },
+  "stardew-valley": {
+    "minimum": { "os": "Windows 7 SP1+", "cpu": "2 GHz 双核处理器", "ram": "2 GB", "gpu": "支持 DirectX 10 的 256MB 显存显卡", "storage": "1 GB" },
+    "recommended": null
+  },
+  "hollow-knight-silksong": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-3470 / AMD FX-6300", "ram": "4 GB", "gpu": "GTX 460 / HD 6850", "storage": "9 GB" },
+    "recommended": null
+  },
+  "hades-ii": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "四核 2.5 GHz", "ram": "8 GB", "gpu": "GTX 760 / RX 470（1GB 显存，DX11）", "storage": "15 GB" },
+    "recommended": null
+  },
+  "blue-prince": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i3-6100 / AMD Ryzen 3 1200", "ram": "8 GB", "gpu": "GTX 750 Ti / RX 460", "storage": "6 GB SSD" },
+    "recommended": null
+  },
+  "split-fiction": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-6600K / AMD Ryzen 5 1600", "ram": "12 GB", "gpu": "GTX 1050 Ti / RX 470", "storage": "90 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-11700 / AMD Ryzen 7 5800X", "ram": "16 GB", "gpu": "RTX 3070 / RX 6800", "storage": "90 GB SSD" }
+  },
+  "iron-vanguard-protocol": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600", "ram": "16 GB", "gpu": "GTX 1660 Ti / RX 5600 XT", "storage": "85 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700 / AMD Ryzen 7 5800X", "ram": "32 GB", "gpu": "RTX 4070 / RX 7800 XT", "storage": "85 GB NVMe SSD" }
+  },
+  "starlight-meadows": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i3-8100 / AMD Ryzen 3 2200G", "ram": "8 GB", "gpu": "GTX 1050 / RX 560", "storage": "4 GB SSD" },
+    "recommended": null
+  },
+  "chronicles-of-ash-blade": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-9400F / AMD Ryzen 5 2600", "ram": "16 GB", "gpu": "GTX 1660 Super / RX 5500 XT", "storage": "70 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-10700K / AMD Ryzen 7 3700X", "ram": "32 GB", "gpu": "RTX 3070 Ti / RX 6750 XT", "storage": "70 GB SSD" }
+  },
+  "apex-drift-touge": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600", "ram": "12 GB", "gpu": "GTX 1060 6GB / RX 580", "storage": "50 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-11700 / AMD Ryzen 7 5700X", "ram": "16 GB", "gpu": "RTX 3070 / RX 6700 XT", "storage": "50 GB NVMe SSD" }
+  },
+  "death-stranding-2": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-9400 / AMD Ryzen 5 3600", "ram": "16 GB", "gpu": "GTX 1660 Super / RX 5500 XT", "storage": "90 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700 / AMD Ryzen 7 5800X", "ram": "32 GB", "gpu": "RTX 4070 / RX 7800 XT", "storage": "90 GB NVMe SSD" }
+  },
+  "wild-frontier-wyverns": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8600K / AMD Ryzen 5 2600X", "ram": "16 GB", "gpu": "GTX 1070 / RX 580 8GB", "storage": "80 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-11700 / AMD Ryzen 7 5800X", "ram": "32 GB", "gpu": "RTX 3080 / RX 6800 XT", "storage": "80 GB NVMe SSD" }
+  },
+  "kingdom-come-deliverance-2": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600", "ram": "16 GB", "gpu": "GTX 1060 6GB / RX 580 8GB", "storage": "100 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700T / AMD Ryzen 7 5800X", "ram": "32 GB", "gpu": "RTX 4070 / RX 7800 XT", "storage": "100 GB SSD" }
+  },
+  "doom-the-dark-ages": {
+    "minimum": { "os": "Windows 11 64-bit", "cpu": "AMD Ryzen 7 3700C / Intel Core i7-1065G7", "ram": "16 GB", "gpu": "RTX 2060 / RX 6600（支持光追）", "storage": "100 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "AMD Ryzen 7 5700X / Intel Core i7-12700K", "ram": "32 GB", "gpu": "RTX 4070 / RX 7700 XT", "storage": "100 GB NVMe SSD" }
+  },
+  "elden-ring-nightreign": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8500 / AMD Ryzen 5 3600", "ram": "16 GB", "gpu": "GTX 1060 6GB / RX 5500 XT 8GB", "storage": "60 GB" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-9700 / AMD Ryzen 7 3700X", "ram": "16 GB", "gpu": "RTX 2070 / RX 6650 XT", "storage": "60 GB SSD" }
+  },
+  "neon-syndicate-zero": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-9400 / AMD Ryzen 5 2600", "ram": "12 GB", "gpu": "GTX 1650 Super / RX 5500 XT", "storage": "45 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X", "ram": "16 GB", "gpu": "RTX 3060 Ti / RX 6700 XT", "storage": "45 GB SSD" }
+  },
+  "civilization-vii": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8400 / AMD Ryzen 5 3400G", "ram": "8 GB", "gpu": "GTX 1050 / RX 550", "storage": "30 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-10700K / AMD Ryzen 7 3700X", "ram": "16 GB", "gpu": "RTX 2060 / RX 5600 XT", "storage": "30 GB SSD" }
+  },
+  "balatro": {
+    "minimum": { "os": "Windows 7 SP1+", "cpu": "Intel Core i3 或同等", "ram": "4 GB", "gpu": "集成显卡（支持 OpenGL 2.1）", "storage": "400 MB" },
+    "recommended": null
+  },
+  "metaphor-refantazio": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-3470 / AMD FX-6300", "ram": "8 GB", "gpu": "GTX 750 Ti / RX 560", "storage": "60 GB" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600", "ram": "16 GB", "gpu": "GTX 1660 Ti / RX 5600 XT", "storage": "60 GB SSD" }
+  },
+  "final-fantasy-vii-rebirth": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-10400 / AMD Ryzen 5 5600", "ram": "16 GB", "gpu": "RTX 2060 / RX 5700 XT", "storage": "150 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700 / AMD Ryzen 7 5800X", "ram": "32 GB", "gpu": "RTX 4070 / RX 7800 XT", "storage": "150 GB NVMe SSD" }
+  },
+  "sekiro-shadows-die-twice": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-6600K / AMD Ryzen 5 1400", "ram": "8 GB", "gpu": "GTX 760 / RX 470", "storage": "25 GB" },
+    "recommended": { "os": "Windows 10 64-bit", "cpu": "Intel Core i7-6700 / AMD Ryzen 5 1600", "ram": "16 GB", "gpu": "GTX 1060 6GB / RX 580", "storage": "25 GB SSD" }
+  },
+  "helldivers-2": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8500 / AMD Ryzen 5 3600", "ram": "16 GB", "gpu": "RTX 2060 / RX 5700 XT", "storage": "100 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700K / AMD Ryzen 7 5800X3D", "ram": "32 GB", "gpu": "RTX 3070 / RX 6800 XT", "storage": "100 GB NVMe SSD" }
+  },
+  "manor-lords": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600", "ram": "12 GB", "gpu": "GTX 1060 / RX 580", "storage": "8 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X", "ram": "16 GB", "gpu": "RTX 3060 / RX 6600 XT", "storage": "8 GB SSD" }
+  },
+  "dave-the-diver": {
+    "minimum": { "os": "Windows 7 SP1+", "cpu": "Intel Core G6200 或同等", "ram": "8 GB", "gpu": "Intel HD Graphics 或同等", "storage": "2 GB" },
+    "recommended": null
+  },
+  "frostpunk-2": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600", "ram": "16 GB", "gpu": "GTX 1050 Ti / RX 570", "storage": "30 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-11700 / AMD Ryzen 7 5800X", "ram": "32 GB", "gpu": "RTX 3060 / RX 6650 XT", "storage": "30 GB SSD" }
+  },
+  "persona-3-reload": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600", "ram": "8 GB", "gpu": "GTX 1650 / RX 5500 XT", "storage": "80 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X", "ram": "16 GB", "gpu": "RTX 3060 / RX 6650 XT", "storage": "80 GB SSD" }
+  },
+  "astro-bot": {
+    "minimum": { "os": "PC 版需 Windows 11 64-bit", "cpu": "Intel Core i5-12400 / AMD Ryzen 5 5600", "ram": "16 GB", "gpu": "RTX 3060 / RX 6600", "storage": "60 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700 / AMD Ryzen 7 5800X", "ram": "32 GB", "gpu": "RTX 4070 / RX 7800 XT", "storage": "60 GB NVMe SSD" }
+  },
+  "palworld": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8400 / AMD Ryzen 5 1600", "ram": "16 GB", "gpu": "GTX 1060 / RX 580", "storage": "40 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i9-11900 / AMD Ryzen 7 5800X", "ram": "32 GB", "gpu": "RTX 3080 / RX 6800 XT", "storage": "40 GB SSD" }
+  },
+  "zelda-tears-kingdom-switch2": {
+    "minimum": { "os": "PC 模拟运行需 Windows 10 64-bit", "cpu": "Intel Core i5-11400 / AMD Ryzen 5 3600", "ram": "16 GB", "gpu": "GTX 1660 Super / RX 5600 XT", "storage": "20 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700 / AMD Ryzen 7 5700X", "ram": "32 GB", "gpu": "RTX 3060 Ti / RX 6700 XT", "storage": "20 GB SSD" }
+  },
+  "stalker-2-heart-of-chornobyl": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "AMD Ryzen 5 5600X / Intel Core i7-11700", "ram": "16 GB", "gpu": "GTX 1060 6GB / RX 580 8GB（支持光追）", "storage": "160 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700 / AMD Ryzen 7 7700X", "ram": "32 GB", "gpu": "RTX 4070 / RX 7800 XT", "storage": "200 GB NVMe SSD" }
+  },
+  "aether-rift-survivors": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-6500 / AMD Ryzen 3 1300X", "ram": "8 GB", "gpu": "GTX 950 / RX 460", "storage": "3 GB" },
+    "recommended": null
+  },
+  "verdant-rails-tycoon": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-7500 / AMD Ryzen 5 1500X", "ram": "8 GB", "gpu": "GTX 1050 / RX 560", "storage": "6 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-9700 / AMD Ryzen 7 2700X", "ram": "16 GB", "gpu": "GTX 1660 / RX 5600 XT", "storage": "6 GB SSD" }
+  },
+  "valkyrie-tactics-crown": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600", "ram": "8 GB", "gpu": "GTX 1050 Ti / RX 570", "storage": "25 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-9700 / AMD Ryzen 7 3700X", "ram": "16 GB", "gpu": "RTX 2060 / RX 5600 XT", "storage": "25 GB SSD" }
+  },
+  "grand-prix-apex-2026": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-9600K / AMD Ryzen 5 3600", "ram": "16 GB", "gpu": "GTX 1660 Ti / RX 5600 XT", "storage": "80 GB SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700K / AMD Ryzen 7 5800X3D", "ram": "32 GB", "gpu": "RTX 4070 Ti / RX 7900 GRE", "storage": "80 GB NVMe SSD" }
+  },
+  "grand-theft-auto-vi": {
+    "minimum": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-11700K / AMD Ryzen 7 5800X", "ram": "32 GB", "gpu": "RTX 3080 / RX 6800 XT", "storage": "180 GB NVMe SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i9-13900K / AMD Ryzen 7 7800X3D", "ram": "32 GB", "gpu": "RTX 4080 Super / RX 7900 XTX", "storage": "180 GB NVMe SSD" }
+  },
+  "the-witcher-iv": {
+    "minimum": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700K / AMD Ryzen 7 7700X", "ram": "32 GB", "gpu": "RTX 4070 Super / RX 7800 XT", "storage": "200 GB NVMe SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i9-14900K / AMD Ryzen 9 7900X", "ram": "32 GB", "gpu": "RTX 5080 / RX 8800 XT", "storage": "200 GB NVMe SSD" }
+  },
+  "fable-reboot": {
+    "minimum": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700 / AMD Ryzen 7 5800X", "ram": "32 GB", "gpu": "RTX 4070 / RX 7800 XT", "storage": "150 GB NVMe SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i9-13900K / AMD Ryzen 9 7900X", "ram": "32 GB", "gpu": "RTX 5080 / RX 8800 XT", "storage": "150 GB NVMe SSD" }
+  },
+  "phantom-blade-zero": {
+    "minimum": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-12700 / AMD Ryzen 7 5800X", "ram": "32 GB", "gpu": "RTX 4070 / RX 7800 XT", "storage": "130 GB NVMe SSD" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i9-13900K / AMD Ryzen 9 7900X", "ram": "32 GB", "gpu": "RTX 5080 / RX 8800 XT", "storage": "130 GB NVMe SSD" }
+  },
+  "slay-the-spire-2": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-4460 / AMD FX-8300", "ram": "8 GB", "gpu": "GTX 660 / HD 7870", "storage": "4 GB" },
+    "recommended": null
+  },
+  "elden-ring-shadow-of-the-erdtree": {
+    "minimum": { "os": "Windows 10 64-bit", "cpu": "Intel Core i5-8400 / AMD Ryzen 5 3400G", "ram": "12 GB", "gpu": "GTX 1060 3GB / RX 580 4GB", "storage": "60 GB" },
+    "recommended": { "os": "Windows 11 64-bit", "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600", "ram": "16 GB", "gpu": "RTX 2060 / RX 5500 XT", "storage": "60 GB SSD" }
+  }
+}

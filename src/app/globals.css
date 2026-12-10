@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: #F8F9FA;
+  --color-surface: #FFFFFF;
+  --color-brand: #4F46E5;
+  --color-brand-hover: #4338CA;
+  --color-deal: #E11D48;
+  --color-deal-hover: #BE123C;
+  --color-up: #059669;
+  --color-down: #DC2626;
+  --font-sans: var(--font-inter), var(--font-noto-sc), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes spinSlot {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+.animate-slot {
+  animation: spinSlot 0.35s linear infinite;
+}

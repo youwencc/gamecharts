@@ -1,0 +1,35 @@
+name: weekly-refresh
+
+on:
+  schedule:
+    - cron: "0 3 * * 1" # Every Monday 03:00 UTC (11:00 Beijing)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Refresh RAWG data and covers
+        env:
+          RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
+        run: npm run refresh-data
+
+      - name: Commit data changes
+        run: |
+          git config user.name "data-bot"
+          git config user.email "bot@gamecharts.cc"
+          git add -A src/data public/images/covers
+          git diff --cached --quiet || git commit -m "chore(data): weekly RAWG refresh"
+          git push

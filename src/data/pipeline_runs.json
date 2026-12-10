@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "source": "IsThereAnyDeal",
+    "status": "success",
+    "recordsUpdated": 112,
+    "summaryZh": "每日史低比价抓取完成，更新 6 大授权商店报价，新发现 7 款历史最低价。",
+    "ranAt": "2026-12-10T06:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "source": "RAWG + SteamSpy",
+    "status": "success",
+    "recordsUpdated": 47,
+    "summaryZh": "同步 RAWG 评分、Steam 当前同时在线（CCU）、24h 峰值及 30 天热度增速。",
+    "ranAt": "2026-12-10T05:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "source": "Chart Recalc",
+    "status": "success",
+    "recordsUpdated": 22,
+    "summaryZh": "每周一全站榜单重算完成：New 100 90天窗口校准，《光与影：33号远征队》升至 #1。",
+    "ranAt": "2026-12-09T01:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "source": "Sitemap Ping",
+    "status": "success",
+    "recordsUpdated": 148,
+    "summaryZh": "动态生成 sitemap.xml 与 ItemList/VideoGame JSON-LD，已推送索引更新信号。",
+    "ranAt": "2026-12-09T01:05:00.000Z"
+  }
+]
