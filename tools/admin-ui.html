@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>gamecharts 数据管理台</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font: 14px/1.5 system-ui, "Microsoft YaHei", sans-serif; margin: 0; background: #f1f5f9; color: #0f172a; }
+  header { background: #1e293b; color: #fff; padding: 10px 20px; display: flex; align-items: center; gap: 16px; }
+  header h1 { font-size: 16px; margin: 0; }
+  header .sp { flex: 1; }
+  header button { background: #4f46e5; color: #fff; border: 0; border-radius: 6px; padding: 6px 14px; cursor: pointer; }
+  main { max-width: 1200px; margin: 16px auto; padding: 0 16px; }
+  .tabs { display: flex; gap: 4px; margin-bottom: 12px; }
+  .tabs button { border: 1px solid #cbd5e1; background: #fff; padding: 7px 16px; border-radius: 8px 8px 0 0; cursor: pointer; }
+  .tabs button.on { background: #4f46e5; color: #fff; border-color: #4f46e5; }
+  .panel { background: #fff; border: 1px solid #e2e8f0; border-radius: 0 8px 8px 8px; padding: 16px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: 12px; color: #64748b; border-bottom: 2px solid #e2e8f0; padding: 6px 8px; }
+  td { border-bottom: 1px solid #f1f5f9; padding: 6px 8px; vertical-align: middle; }
+  tr:hover td { background: #f8fafc; }
+  .cover { width: 44px; height: 60px; object-fit: cover; border-radius: 4px; background: #e2e8f0; }
+  .cover.miss { display: flex; align-items: center; justify-content: center; font-size: 10px; color: #b91c1c; }
+  .btn { border: 1px solid #cbd5e1; background: #fff; border-radius: 6px; padding: 4px 10px; cursor: pointer; font-size: 12px; }
+  .btn.pri { background: #4f46e5; color: #fff; border-color: #4f46e5; }
+  .btn.danger { background: #fee2e2; color: #b91c1c; border-color: #fecaca; }
+  input, select { border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 8px; font: inherit; }
+  .search { width: 240px; }
+  dialog { border: 0; border-radius: 12px; padding: 0; max-width: 640px; width: 92vw; }
+  dialog::backdrop { background: rgba(15,23,42,.45); }
+  .dlg-body { padding: 20px; }
+  .dlg-body h3 { margin: 0 0 12px; }
+  .grid { display: grid; grid-template-columns: 130px 1fr; gap: 8px 12px; align-items: center; }
+  .grid label { font-size: 12px; color: #475569; }
+  .grid input, .grid select { width: 100%; }
+  .dlg-foot { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 20px; border-top: 1px solid #e2e8f0; }
+  .toast { position: fixed; right: 20px; bottom: 20px; background: #0f172a; color: #fff; padding: 10px 16px; border-radius: 8px; display: none; }
+  .drag-over td { background: #eef2ff !important; }
+  .hint { font-size: 12px; color: #64748b; margin: 6px 0 12px; }
+  .aff-box { border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; margin-bottom: 16px; }
+  .aff-box h4 { margin: 0 0 8px; }
+  .aff-row { display: flex; gap: 8px; align-items: center; margin-bottom: 6px; flex-wrap: wrap; }
+  .aff-row input { flex: 1; min-width: 260px; }
+  .tag { font-size: 11px; padding: 1px 8px; border-radius: 99px; background: #eef2ff; color: #4f46e5; }
+  .rankcell { cursor: grab; }
+  .rankcell:active { cursor: grabbing; }
+</style>
+</head>
+<body>
+<header>
+  <h1>gamecharts 数据管理台</h1>
+  <span class="sp"></span>
+  <span id="build-status" style="font-size:12px;opacity:.8"></span>
+  <button id="rebuild-btn" title="校验数据并重新生成 out/">重新构建站点</button>
+</header>
+<main>
+  <div class="tabs">
+    <button data-tab="games" class="on">游戏管理</button>
+    <button data-tab="deals">折扣 / 佣金链接</button>
+    <button data-tab="charts">榜单排序</button>
+    <button data-tab="affiliate">联盟参数</button>
+  </div>
+
+  <div class="panel" id="panel-games">
+    <div style="margin-bottom:10px">
+      <input id="game-search" class="search" placeholder="搜索游戏（中文名/英文名/ID）"/>
+    </div>
+    <table id="games-table"><thead>
+      <tr><th>封面</th><th>ID</th><th>中文名</th><th>英文名</th><th>MC</th><th>RAWG</th><th>标记</th><th></th></tr>
+    </thead><tbody></tbody></table>
+  </div>
+
+  <div class="panel" id="panel-deals" style="display:none">
+    <div style="margin-bottom:10px;display:flex;gap:8px;align-items:center">
+      <select id="deal-store"></select>
+      <input id="deal-search" class="search" placeholder="搜索游戏"/>
+    </div>
+    <table id="deals-table"><thead>
+      <tr><th>商店</th><th>游戏</th><th>原价</th><th>现价</th><th>折扣%</th><th>史低</th><th>到期</th><th></th></tr>
+    </thead><tbody></tbody></table>
+  </div>
+
+  <div class="panel" id="panel-charts" style="display:none">
+    <div style="margin-bottom:10px">
+      <select id="chart-select"></select>
+      <span class="hint" style="display:inline">拖动行调整顺序，保存后写入 rank/趋势/历史</span>
+    </div>
+    <table id="chart-table"><thead>
+      <tr><th style="width:46px">#</th><th>封面</th><th>游戏</th><th>综合分</th><th>趋势</th><th>排位点评</th><th style="width:70px">保存</th></tr>
+    </thead><tbody></tbody></table>
+  </div>
+
+  <div class="panel" id="panel-affiliate" style="display:none">
+    <div class="aff-box">
+      <h4>按商店批量追加联盟追踪参数 <span class="tag">预留接口</span></h4>
+      <p class="hint">商店入驻联盟计划后，把参数模板（如 <code>utm_source=gamecharts</code> 或 Impact/Awin 的 <code>?irgwc=1…</code> 完整串）填在下面，一次应用到该商店全部 175 条中的对应链接。已应用的不会重复追加。参数模板会保存在 tools/affiliate-config.json 以便复用。</p>
+      <div class="aff-row">
+        <select id="aff-store"></select>
+        <input id="aff-append" placeholder="append 参数，如 utm_source=gamecharts&utm_medium=affiliate"/>
+        <button class="btn pri" id="aff-apply">应用到全部该商店链接</button>
+      </div>
+      <div id="aff-result" class="hint"></div>
+    </div>
+    <table id="aff-table"><thead>
+      <tr><th>商店</th><th>数量</th><th>已保存模板</th><th>示例链接</th></tr>
+    </thead><tbody></tbody></table>
+  </div>
+</main>
+
+<dialog id="edit-dlg"><div class="dlg-body">
+  <h3 id="dlg-title">编辑</h3>
+  <div class="grid" id="dlg-grid"></div>
+</div>
+<div class="dlg-foot">
+  <button class="btn" onclick="document.getElementById('edit-dlg').close()">取消</button>
+  <button class="btn pri" id="dlg-save">保存</button>
+</div></dialog>
+
+<div class="toast" id="toast"></div>
+<script>
+const $ = (s) => document.querySelector(s);
+const state = { games: [], charts: [], deals: [], chartEntries: [], affiliateConfig: { appends: {} } };
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.style.display = "block"; setTimeout(() => (t.style.display = "none"), 2600); }
+async function api(path, body) {
+  const res = await fetch(path, body ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : undefined);
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || res.status);
+  return data;
+}
+
+async function load() {
+  Object.assign(state, await api("/api/data"));
+  renderGames(); renderDeals(); renderCharts(); renderAffiliate();
+}
+function coverCell(g) {
+  if (!g.coverImage) return '<div class="cover miss">无</div>';
+  return `<img class="cover" loading="lazy" src="${esc(g.coverImage)}" onerror="this.outerHTML='<div class=\\'cover miss\\'>缺</div>'"/>`;
+}
+
+function renderGames() {
+  const q = ($("#game-search").value || "").trim().toLowerCase();
+  const rows = state.games.filter((g) => !q || String(g.id).includes(q) || g.titleZh.toLowerCase().includes(q) || g.titleEn.toLowerCase().includes(q));
+  $("#games-table tbody").innerHTML = rows.map((g) => `<tr>
+    <td>${coverCell(g)}</td><td>${g.id}</td>
+    <td><a href="/games/${esc(g.slug)}" target="_blank" rel="noopener">${esc(g.titleZh)}</a></td>
+    <td>${esc(g.titleEn)}</td><td>${g.metacritic ?? "-"}</td><td>${g.rawgRating ?? "-"}</td>
+    <td>${g.isNewRelease ? ' <span class="tag">新游</span>' : ""}${g.isUpcoming ? ' <span class="tag">未发售</span>' : ""}</td>
+    <td><button class="btn" onclick="openGame(${g.id})">编辑</button></td>
+  </tr>`).join("");
+}
+window.openGame = async (id) => {
+  const g = await api("/api/game/" + id);
+  openDlg(`编辑游戏 #${id}`, [
+    ["titleZh", "中文名", "text"], ["titleEn", "英文名", "text"],
+    ["coverImage", "封面路径", "text"], ["coverPosition", "封面焦点", "text"],
+    ["developer", "开发商", "text"], ["publisher", "发行商", "text"],
+    ["releaseDate", "发售日", "text"], ["summaryZh", "中文摘要", "text"],
+    ["editorialVerdict", "编辑总评", "text"], ["prosJson", "优点(逗号分隔)", "text"],
+    ["consJson", "缺点(逗号分隔)", "text"],
+    ["rawgRating", "RAWG 分", "number"], ["metacritic", "MC 分", "number"],
+    ["steamPositivePct", "Steam 好评%", "number"],
+    ["isNewRelease", "新游", "checkbox"], ["isUpcoming", "未发售", "checkbox"],
+  ], g, async (payload) => {
+    if (Array.isArray(payload.prosJson)) payload.prosJson = payload.prosJson.filter(Boolean);
+    if (Array.isArray(payload.consJson)) payload.consJson = payload.consJson.filter(Boolean);
+    await api("/api/game/" + id, payload);
+    toast("已保存，重新构建后生效");
+    load();
+  });
+};
+
+function renderDeals() {
+  const store = $("#deal-store").value || "all";
+  const q = ($("#deal-search").value || "").trim().toLowerCase();
+  const nameById = new Map(state.games.map((g) => [g.id, g]));
+  const rows = state.deals.filter((d) => (store === "all" || d.storeSlug === store) && (!q || (nameById.get(d.gameId)?.titleZh || "").toLowerCase().includes(q) || (nameById.get(d.gameId)?.titleEn || "").toLowerCase().includes(q)));
+  $("#deals-table tbody").innerHTML = rows.map((d) => {
+    const g = nameById.get(d.gameId) || {};
+    return `<tr>
+      <td>${esc(d.storeName)}</td>
+      <td>${esc(g.titleZh || d.gameId)}</td>
+      <td>${d.originalPrice ?? "-"}</td><td><b>${d.currentPrice ?? "-"}</b></td>
+      <td>${d.discountPct ?? 0}%</td>
+      <td>${d.isHistoricalLow ? '<span class="tag">史低</span>' : "-"}</td>
+      <td>${esc(d.expiresAt || "-")}</td>
+      <td><button class="btn" onclick="openDeal(${d.id})">编辑</button></td>
+    </tr>`;
+  }).join("");
+}
+window.openDeal = async (id) => {
+  const d = state.deals.find((x) => x.id === id);
+  openDlg(`编辑折扣 #${id}`, [
+    ["currentPrice", "现价", "number"], ["discountPct", "折扣%", "number"],
+    ["isHistoricalLow", "是否史低", "checkbox"], ["historicalLowPrice", "史低价", "number"],
+    ["affiliateUrl", "联盟/跳转链接", "text"], ["regionNote", "区域备注", "text"],
+    ["drm", "DRM", "text"], ["expiresAt", "到期日", "text"],
+  ], d, async (payload) => {
+    await api("/api/deal/" + id, payload);
+    toast("已保存，重新构建后生效");
+    load();
+  });
+};
+
+let chartOrder = [];
+function renderCharts() {
+  $("#chart-select").innerHTML = '<option value="">选择榜单…</option>' +
+    state.charts.map((c) => `<option value="${c.id}">${esc(c.titleZh)}</option>`).join("");
+}
+async function loadChartEntries() {
+  const chartId = Number($("#chart-select").value);
+  if (!chartId) { $("#chart-table tbody").innerHTML = ""; return; }
+  const gmap = new Map(state.games.map((g) => [g.id, g]));
+  const entries = state.chartEntries.filter((e) => e.chartId === chartId).sort((a, b) => a.rank - b.rank);
+  chartOrder = entries.map((e) => e.id);
+  $("#chart-table tbody").innerHTML = entries.map((e, i) => {
+    const g = gmap.get(e.gameId) || {};
+    const delta = e.rankDelta;
+    const trend = e.isNewEntry ? '<span class="tag">NEW</span>' : delta > 0 ? '<span style="color:#059669">↑' + delta + "</span>" : delta < 0 ? '<span style="color:#dc2626">↓' + (-delta) + "</span>" : '<span style="color:#94a3b8">−</span>';
+    return `<tr draggable="true" data-idx="${i}">
+      <td class="rankcell">${e.rank}</td>
+      <td>${coverCell(g)}</td>
+      <td>${esc(g.titleZh || e.gameId)}</td>
+      <td><input data-f="score" data-id="${e.id}" value="${e.compositeScore}" style="width:70px"/></td>
+      <td>${trend}</td>
+      <td><input data-f="note" data-id="${e.id}" value="${esc(e.rankNoteZh || "")}" style="width:280px"/></td>
+      <td><button class="btn pri" onclick="saveEntries()">保存</button></td>
+    </tr>`;
+  }).join("");
+  bindDrag();
+}
+window.saveEntries = async () => {
+  const chartId = Number($("#chart-select").value);
+  for (const el of document.querySelectorAll("#chart-table [data-f]")) {
+    const id = Number(el.dataset.id);
+    const entry = state.chartEntries.find((e) => e.id === id);
+    if (!entry) continue;
+    const val = el.dataset.f === "score" ? el.value : el.value;
+    await api("/api/entry/" + id, el.dataset.f === "score" ? { compositeScore: Number(val) } : { rankNoteZh: val });
+    if (el.dataset.f === "score") entry.compositeScore = Number(val); else entry.rankNoteZh = val;
+  }
+  await api(`/api/chart/${chartId}/reorder`, { entryIds: chartOrder });
+  toast("榜单顺序与内容已保存");
+  load().then(() => { $("#chart-select").value = chartId; loadChartEntries(); });
+};
+function bindDrag() {
+  let dragIdx = null;
+  document.querySelectorAll("#chart-table tbody tr").forEach((tr) => {
+    tr.addEventListener("dragstart", () => (dragIdx = Number(tr.dataset.idx)));
+    tr.addEventListener("dragover", (ev) => { ev.preventDefault(); tr.classList.add("drag-over"); });
+    tr.addEventListener("dragleave", () => tr.classList.remove("drag-over"));
+    tr.addEventListener("drop", (ev) => {
+      ev.preventDefault(); tr.classList.remove("drag-over");
+      const to = Number(tr.dataset.idx);
+      if (dragIdx === null || dragIdx === to) return;
+      const [moved] = chartOrder.splice(dragIdx, 1);
+      chartOrder.splice(to, 0, moved);
+      loadChartEntriesReorder();
+    });
+  });
+}
+function loadChartEntriesReorder() {
+  const gmap = new Map(state.games.map((g) => [g.id, g]));
+  const chartId = Number($("#chart-select").value);
+  const byId = new Map(state.chartEntries.filter((e) => e.chartId === chartId).map((e) => [e.id, e]));
+  document.querySelectorAll("#chart-table tbody tr").forEach((tr, i) => {
+    const e = byId.get(chartOrder[i]); const g = gmap.get(e.gameId) || {};
+    tr.dataset.idx = i;
+    tr.querySelector(".rankcell").textContent = i + 1;
+    tr.children[2].textContent = g.titleZh || e.gameId;
+  });
+}
+
+function renderAffiliate() {
+  const counts = {};
+  state.deals.forEach((d) => (counts[d.storeSlug] = (counts[d.storeSlug] || 0) + 1));
+  const opts = Object.entries(counts).map(([s, n]) => `<option value="${s}">${s} (${n})</option>`).join("");
+  $("#aff-store").innerHTML = opts;
+  $("#deal-store").innerHTML = '<option value="all">全部商店</option>' + opts;
+  const appends = state.affiliateConfig?.appends || {};
+  $("#aff-table tbody").innerHTML = Object.entries(counts).map(([s, n]) => {
+    const sample = state.deals.find((d) => d.storeSlug === s);
+    return `<tr><td>${s}</td><td>${n}</td><td>${esc(appends[s] || "-")}</td><td style="max-width:340px;overflow:hidden;text-overflow:ellipsis"><a href="${esc(sample.affiliateUrl)}" target="_blank" rel="noopener">${esc(sample.affiliateUrl)}</a></td></tr>`;
+  }).join("");
+}
+$("#aff-apply").onclick = async () => {
+  const storeSlug = $("#aff-store").value, append = $("#aff-append").value.trim();
+  if (!append) return toast("先填参数模板");
+  const r = await api("/api/affiliate/apply", { storeSlug, append });
+  $("#aff-result").textContent = `已为 ${r.updated} 条 ${r.storeSlug} 链接追加参数（重复应用会自动跳过）`;
+  toast("应用完成");
+  load();
+};
+
+$("#rebuild-btn").onclick = async () => {
+  const btn = $("#rebuild-btn"); btn.disabled = true;
+  $("#build-status").textContent = "构建中…约 1 分钟";
+  try {
+    const r = await api("/api/rebuild", {});
+    $("#build-status").textContent = r.ok ? "构建成功 ✓" : "构建失败 ✗";
+    toast(r.ok ? "out/ 已重新生成" : "构建失败，看服务端控制台");
+  } catch (e) { toast("构建请求失败: " + e.message); }
+  btn.disabled = false;
+};
+
+const DLG_FIELDS = {
+  text: (v) => String(v ?? ""), number: (v) => Number(v ?? 0),
+  checkbox: (v, el) => (el.checked ? true : v),
+};
+function openDlg(title, fields, row, onSave) {
+  const grid = $("#dlg-grid");
+  $("#dlg-title").textContent = title;
+  grid.innerHTML = fields.map(([key, label, type]) => {
+    const v = row[key];
+    if (type === "checkbox") return `<label></label><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" data-k="${key}" ${v ? "checked" : ""}/> ${esc(label)}</label>`;
+    if (key === "prosJson" || key === "consJson") return `<label>${esc(label)}</label><input data-k="${key}" value="${esc(Array.isArray(v) ? v.join(", ") : "")}"/>`;
+    return `<label>${esc(label)}</label><input data-k="${key}" data-t="${type}" value="${esc(v ?? "")}"/>`;
+  }).join("");
+  const dlg = document.getElementById("edit-dlg");
+  $("#dlg-save").onclick = async () => {
+    const payload = {};
+    grid.querySelectorAll("[data-k]").forEach((el) => {
+      const key = el.dataset.k;
+      if (el.type === "checkbox") payload[key] = el.checked;
+      else if (key === "prosJson" || key === "consJson") payload[key] = el.value.split(/[,，]/).map((s) => s.trim()).filter(Boolean);
+      else payload[key] = el.dataset.t === "number" ? Number(el.value) : el.value;
+    });
+    try { await onSave(payload); dlg.close(); } catch (e) { toast("保存失败: " + e.message); }
+  };
+  dlg.showModal();
+}
+
+document.querySelectorAll(".tabs button").forEach((b) => {
+  b.onclick = () => {
+    document.querySelectorAll(".tabs button").forEach((x) => x.classList.remove("on"));
+    b.classList.add("on");
+    document.querySelectorAll(".panel").forEach((p) => (p.style.display = "none"));
+    document.getElementById("panel-" + b.dataset.tab).style.display = "block";
+  };
+});
+$("#game-search").oninput = renderGames;
+$("#deal-search").oninput = renderDeals;
+$("#deal-store").onchange = renderDeals;
+$("#chart-select").onchange = loadChartEntries;
+load();
+</script>
+</body>
+</html>

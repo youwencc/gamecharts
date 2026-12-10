@@ -5,6 +5,10 @@ on:
     - cron: "0 3 * * 1" # Every Monday 03:00 UTC (11:00 Beijing)
   workflow_dispatch: {}
 
+concurrency:
+  group: weekly-refresh
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
@@ -32,4 +36,5 @@ jobs:
           git config user.email "bot@gamecharts.cc"
           git add -A src/data public/images/covers
           git diff --cached --quiet || git commit -m "chore(data): weekly RAWG refresh"
+          git pull --rebase origin master
           git push

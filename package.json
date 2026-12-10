@@ -8,7 +8,8 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "refresh-data": "node tools/refresh-data.mjs",
-    "expand-catalog": "node tools/expand-catalog.mjs"
+    "expand-catalog": "node tools/expand-catalog.mjs",
+    "admin": "node tools/admin.mjs"
   },
   "dependencies": {
     "@types/bcryptjs": "^2.4.6",
