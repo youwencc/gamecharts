@@ -92,11 +92,31 @@ export function buildVideoGameJsonLd(game: Game, gameDeals: Deal[]) {
     publisher: { "@type": "Organization", name: game.publisher },
     aggregateRating: {
       "@type": "AggregateRating",
-      ratingValue: game.metacritic,
-      bestRating: 100,
-      worstRating: 0,
+      ratingValue: game.rawgRating,
+      bestRating: 5,
+      worstRating: 1,
       ratingCount: Math.max(420, game.wishlistCount * 2),
     },
+    ...(game.metacritic
+      ? {
+          additionalProperty: [
+            {
+              "@type": "PropertyValue",
+              name: "metacriticScore",
+              value: game.metacritic,
+            },
+            ...(game.steamPositivePct
+              ? [
+                  {
+                    "@type": "PropertyValue",
+                    name: "steamPositivePercent",
+                    value: game.steamPositivePct,
+                  },
+                ]
+              : []),
+          ],
+        }
+      : {}),
     ...(lowPrice !== undefined
       ? {
           offers: {
