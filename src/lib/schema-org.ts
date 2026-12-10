@@ -7,8 +7,8 @@ export function buildWebsiteJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "gamecharts.cc",
-    alternateName: "全球游戏排行榜",
+    name: "全球游戏排行榜 gamecharts",
+      alternateName: "gamecharts.cc",
     url: SITE_URL,
     inLanguage: "zh-CN",
     description:
@@ -130,11 +130,11 @@ export function buildArticleJsonLd(post: BlogPost) {
       name: post.authorName,
       jobTitle: post.authorRole,
     },
-    publisher: {
-      "@type": "Organization",
-      name: "gamecharts.cc",
-      url: SITE_URL,
-    },
+      publisher: {
+        "@type": "Organization",
+        name: "全球游戏排行榜 gamecharts",
+        url: SITE_URL,
+      },
     abstract: post.geoSummaryZh,
   };
 }

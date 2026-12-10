@@ -19,7 +19,7 @@ export function BrandLogo({ compact = false }: { compact?: boolean }) {
       </svg>
       {!compact && (
         <span className="text-[17px] font-extrabold tracking-tight text-slate-900">
-          gamecharts<span className="text-indigo-600">.cc</span>
+          全球游戏排行榜 <span className="text-indigo-600">gamecharts</span>
         </span>
       )}
     </span>
