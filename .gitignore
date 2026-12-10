@@ -39,3 +39,6 @@ desktop.ini
 .env.*.local
 # 内部文档不公开
 docs/
+/site-plan.md
+/competitors.md
+/README.md
