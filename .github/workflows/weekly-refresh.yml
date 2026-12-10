@@ -1,5 +1,7 @@
 name: weekly-refresh
 
+# Manual dispatch supported: expandCount / minMeta / maxMeta inputs.
+# (Touching this comment forces GitHub to re-parse triggers.)
 on:
   schedule:
     - cron: "0 3 * * 1" # Every Monday 03:00 UTC (11:00 Beijing)
