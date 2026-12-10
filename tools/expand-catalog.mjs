@@ -7,6 +7,7 @@
 // Options:
 //   --count=N       how many new games to add this run (default 100)
 //   --min-meta=N    skip candidates whose metacritic (real or score-mapped) < N
+//   --max-meta=N    skip candidates whose metacritic (real or score-mapped) > N
 //   --order=KEY     RAWG list ordering: -metacritic (default) | -added | -released
 //   --dry-run       preview only, writes nothing
 //   --selftest      build one synthetic row offline and diff keys vs games.json
@@ -44,8 +45,9 @@ const numArg = (name, dflt) => {
   const a = args.find((x) => x.startsWith(`--${name}=`));
   return a ? Number(a.slice(name.length + 3)) : dflt;
 };
-const COUNT = Math.max(1, numArg("count", 100));
-const MIN_META = numArg("min-meta", 0);
+  const COUNT = Math.max(1, numArg("count", 100));
+  const MIN_META = numArg("min-meta", 0);
+  const MAX_META = numArg("max-meta", 0);
 const ORDER = args.find((x) => x.startsWith("--order="))?.slice(8) || "-metacritic";
 const API_KEY = process.env.RAWG_API_KEY || "";
 
@@ -260,8 +262,9 @@ async function main() {
           `https://api.rawg.io/api/games/${hit.id}?key=${API_KEY}`
         );
         await sleep(350);
-        const meta = detail.metacritic ?? Math.round((detail.rating || 0) * 20);
-        if (MIN_META && meta < MIN_META) continue;
+          const meta = detail.metacritic ?? Math.round((detail.rating || 0) * 20);
+          if (MIN_META && meta < MIN_META) continue;
+          if (MAX_META && meta > MAX_META) continue;
 
         const row = buildRow(detail, games, ts);
         const label = `${row.slug} (${detail.name})`;
