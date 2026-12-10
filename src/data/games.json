@@ -2942,5 +2942,579 @@
     "wishlistCount": 48200,
     "createdAt": "2026-12-10T17:37:14.866Z",
     "updatedAt": "2026-12-10T17:37:14.866Z"
+  },
+  {
+    "id": 48,
+    "slug": "the-legend-of-zelda-ocarina-of-time",
+    "titleZh": "The Legend of Zelda: Ocarina of Time (1998)",
+    "titleEn": "The Legend of Zelda: Ocarina of Time (1998)",
+    "coverImage": "/images/covers/the-legend-of-zelda-ocarina-of-time.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "1998-11-21",
+    "releaseYear": 1998,
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "rawgRating": 4.37,
+    "metacritic": 99,
+    "steamPositivePct": 87,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《The Legend of Zelda: Ocarina of Time (1998)》于 1998-11-21 发售，动作冒险、叙事冒险、角色扮演 RPG品类作品。RAWG 玩家评分 4.37/5（1926 人收藏，895 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.37/5，Metacritic 99。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.37/5（895 条评分）",
+      "Metacritic 媒体均分 99",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure",
+      "rpg"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险",
+      "角色扮演 RPG"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 99,
+      "visuals": 97,
+      "story": 95,
+      "replayability": 96,
+      "audio": 97,
+      "value": 98
+    },
+    "wishlistCount": 1926,
+    "createdAt": "2026-12-10T18:51:13.873Z",
+    "updatedAt": "2026-12-10T18:51:13.873Z"
+  },
+  {
+    "id": 49,
+    "slug": "soulcalibur-1998",
+    "titleZh": "Soulcalibur (1998)",
+    "titleEn": "Soulcalibur (1998)",
+    "coverImage": "/images/covers/black-myth-wukong.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "1998-07-30",
+    "releaseYear": 1998,
+    "developer": "未知",
+    "publisher": "Bandai Namco Entertainment",
+    "rawgRating": 0,
+    "metacritic": 98,
+    "steamPositivePct": 0,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Soulcalibur (1998)》于 1998-07-30 发售，动作冒险品类作品。RAWG 玩家评分 0/5（2 人收藏），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 0/5，Metacritic 98。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 0/5（0 条评分）",
+      "Metacritic 媒体均分 98",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action"
+    ],
+    "genresZhJson": [
+      "动作冒险"
+    ],
+    "platformsJson": [
+      "xbox"
+    ],
+    "tagsJson": [],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 98,
+      "visuals": 96,
+      "story": 94,
+      "replayability": 95,
+      "audio": 96,
+      "value": 97
+    },
+    "wishlistCount": 2,
+    "createdAt": "2026-12-10T18:51:13.873Z",
+    "updatedAt": "2026-12-10T18:51:13.873Z"
+  },
+  {
+    "id": 50,
+    "slug": "soulcalibur",
+    "titleZh": "Soulcalibur",
+    "titleEn": "Soulcalibur",
+    "coverImage": "/images/covers/soulcalibur.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "1998-07-30",
+    "releaseYear": 1998,
+    "developer": "BANDAI NAMCO Entertainment America",
+    "publisher": "Bandai Namco Entertainment",
+    "rawgRating": 4.39,
+    "metacritic": 98,
+    "steamPositivePct": 88,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Soulcalibur》于 1998-07-30 发售，动作冒险品类作品。RAWG 玩家评分 4.39/5（303 人收藏，84 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.39/5，Metacritic 98。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.39/5（84 条评分）",
+      "Metacritic 媒体均分 98",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action"
+    ],
+    "genresZhJson": [
+      "动作冒险"
+    ],
+    "platformsJson": [
+      "xbox"
+    ],
+    "tagsJson": [
+      "2 players"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 98,
+      "visuals": 96,
+      "story": 94,
+      "replayability": 95,
+      "audio": 96,
+      "value": 97
+    },
+    "wishlistCount": 303,
+    "createdAt": "2026-12-10T18:51:13.873Z",
+    "updatedAt": "2026-12-10T18:51:13.873Z"
+  },
+  {
+    "id": 51,
+    "slug": "metroid-prime",
+    "titleZh": "Metroid Prime",
+    "titleEn": "Metroid Prime",
+    "coverImage": "/images/covers/metroid-prime.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2002-11-17",
+    "releaseYear": 2002,
+    "developer": "Retro Studios",
+    "publisher": "Nintendo",
+    "rawgRating": 4.35,
+    "metacritic": 97,
+    "steamPositivePct": 87,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Metroid Prime》于 2002-11-17 发售，动作冒险、射击战术、叙事冒险品类作品。RAWG 玩家评分 4.35/5（659 人收藏，261 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.35/5，Metacritic 97。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.35/5（261 条评分）",
+      "Metacritic 媒体均分 97",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "叙事冒险"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 97,
+      "visuals": 95,
+      "story": 93,
+      "replayability": 94,
+      "audio": 95,
+      "value": 96
+    },
+    "wishlistCount": 659,
+    "createdAt": "2026-12-10T18:51:13.873Z",
+    "updatedAt": "2026-12-10T18:51:13.873Z"
+  },
+  {
+    "id": 52,
+    "slug": "perfect-dark",
+    "titleZh": "Perfect Dark",
+    "titleEn": "Perfect Dark",
+    "coverImage": "/images/covers/perfect-dark.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2000-05-22",
+    "releaseYear": 2000,
+    "developer": "Rare",
+    "publisher": "Microsoft Studios",
+    "rawgRating": 3.98,
+    "metacritic": 97,
+    "steamPositivePct": 80,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Perfect Dark》于 2000-05-22 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 3.98/5（1048 人收藏，175 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.98/5，Metacritic 97。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.98/5（175 条评分）",
+      "Metacritic 媒体均分 97",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "xbox"
+    ],
+    "tagsJson": [
+      "exclusive"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 97,
+      "visuals": 95,
+      "story": 93,
+      "replayability": 94,
+      "audio": 95,
+      "value": 96
+    },
+    "wishlistCount": 1048,
+    "createdAt": "2026-12-10T18:51:13.873Z",
+    "updatedAt": "2026-12-10T18:51:13.873Z"
+  },
+  {
+    "id": 53,
+    "slug": "super-mario-odyssey",
+    "titleZh": "Super Mario Odyssey",
+    "titleEn": "Super Mario Odyssey",
+    "coverImage": "/images/covers/super-mario-odyssey.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2017-10-27",
+    "releaseYear": 2017,
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "rawgRating": 4.42,
+    "metacritic": 97,
+    "steamPositivePct": 88,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Super Mario Odyssey》于 2017-10-27 发售，动作冒险品类作品。RAWG 玩家评分 4.42/5（3944 人收藏，1948 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.42/5，Metacritic 97。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.42/5（1948 条评分）",
+      "Metacritic 媒体均分 97",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action"
+    ],
+    "genresZhJson": [
+      "动作冒险"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Local Multiplayer",
+      "exclusive",
+      "Family Friendly",
+      "Cute",
+      "true exclusive",
+      "3D Platformer",
+      "Cult Classic"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 97,
+      "visuals": 95,
+      "story": 93,
+      "replayability": 94,
+      "audio": 95,
+      "value": 96
+    },
+    "wishlistCount": 3944,
+    "createdAt": "2026-12-10T18:51:13.873Z",
+    "updatedAt": "2026-12-10T18:51:13.873Z"
+  },
+  {
+    "id": 54,
+    "slug": "super-mario-galaxy-2",
+    "titleZh": "Super Mario Galaxy 2",
+    "titleEn": "Super Mario Galaxy 2",
+    "coverImage": "/images/covers/super-mario-galaxy-2.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2010-05-23",
+    "releaseYear": 2010,
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "rawgRating": 4.33,
+    "metacritic": 97,
+    "steamPositivePct": 87,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Super Mario Galaxy 2》于 2010-05-23 发售，动作冒险品类作品。RAWG 玩家评分 4.33/5（1028 人收藏，427 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.33/5，Metacritic 97。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.33/5（427 条评分）",
+      "Metacritic 媒体均分 97",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action"
+    ],
+    "genresZhJson": [
+      "动作冒险"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "collect",
+      "Solo",
+      "galaxy",
+      "light",
+      "castle",
+      "Gravity",
+      "princess",
+      "mario"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 97,
+      "visuals": 95,
+      "story": 93,
+      "replayability": 94,
+      "audio": 95,
+      "value": 96
+    },
+    "wishlistCount": 1028,
+    "createdAt": "2026-12-10T18:51:13.873Z",
+    "updatedAt": "2026-12-10T18:51:13.873Z"
+  },
+  {
+    "id": 55,
+    "slug": "super-mario-galaxy",
+    "titleZh": "Super Mario Galaxy",
+    "titleEn": "Super Mario Galaxy",
+    "coverImage": "/images/covers/super-mario-galaxy.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2007-11-01",
+    "releaseYear": 2007,
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "rawgRating": 4.35,
+    "metacritic": 97,
+    "steamPositivePct": 87,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Super Mario Galaxy》于 2007-11-01 发售，动作冒险品类作品。RAWG 玩家评分 4.35/5（1678 人收藏，791 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.35/5，Metacritic 97。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.35/5（791 条评分）",
+      "Metacritic 媒体均分 97",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action"
+    ],
+    "genresZhJson": [
+      "动作冒险"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "console",
+      "planet",
+      "Gravity",
+      "NES",
+      "mario"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 97,
+      "visuals": 95,
+      "story": 93,
+      "replayability": 94,
+      "audio": 95,
+      "value": 96
+    },
+    "wishlistCount": 1678,
+    "createdAt": "2026-12-10T18:51:13.873Z",
+    "updatedAt": "2026-12-10T18:51:13.873Z"
+  },
+  {
+    "id": 56,
+    "slug": "the-legend-of-zelda-breath-of-the-wild",
+    "titleZh": "The Legend of Zelda: Breath of the Wild",
+    "titleEn": "The Legend of Zelda: Breath of the Wild",
+    "coverImage": "/images/covers/the-legend-of-zelda-breath-of-the-wild.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2017-03-03",
+    "releaseYear": 2017,
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "rawgRating": 4.47,
+    "metacritic": 97,
+    "steamPositivePct": 89,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《The Legend of Zelda: Breath of the Wild》于 2017-03-03 发售，动作冒险、叙事冒险、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 4.47/5（6467 人收藏，3234 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.47/5，Metacritic 97。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.47/5（3234 条评分）",
+      "Metacritic 媒体均分 97",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "RPG",
+      "Open World",
+      "Sandbox",
+      "Action-Adventure",
+      "exclusive"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 97,
+      "visuals": 95,
+      "story": 93,
+      "replayability": 94,
+      "audio": 95,
+      "value": 96
+    },
+    "wishlistCount": 6467,
+    "createdAt": "2026-12-10T18:51:13.873Z",
+    "updatedAt": "2026-12-10T18:51:13.873Z"
+  },
+  {
+    "id": 57,
+    "slug": "half-life-2-update",
+    "titleZh": "Half-Life 2: Update",
+    "titleEn": "Half-Life 2: Update",
+    "coverImage": "/images/covers/half-life-2-update.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2015-03-27",
+    "releaseYear": 2015,
+    "developer": "Valve Software",
+    "publisher": "未知",
+    "rawgRating": 4.13,
+    "metacritic": 96,
+    "steamPositivePct": 83,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Half-Life 2: Update》于 2015-03-27 发售，射击战术品类作品。RAWG 玩家评分 4.13/5（2005 人收藏，127 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.13/5，Metacritic 96。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.13/5（127 条评分）",
+      "Metacritic 媒体均分 96",
+      "射击战术品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "shooter"
+    ],
+    "genresZhJson": [
+      "射击战术"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 96,
+      "visuals": 94,
+      "story": 92,
+      "replayability": 93,
+      "audio": 94,
+      "value": 95
+    },
+    "wishlistCount": 2005,
+    "createdAt": "2026-12-10T18:51:13.873Z",
+    "updatedAt": "2026-12-10T18:51:13.873Z"
   }
 ]
