@@ -35,6 +35,9 @@ jobs:
 
       - run: npm ci
 
+      - name: Sync latest before working (avoid rebase conflicts later)
+        run: git pull --rebase --autostash origin master
+
       - name: Refresh RAWG data and covers
         env:
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
