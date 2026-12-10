@@ -101,10 +101,7 @@ export default async function HomePage() {
                     <span className="text-indigo-600">Data-Backed</span> · Editor-Curated
                   </>
                 ) : (
-                  <>
-                    全球游戏排行榜，
-                    <span className="text-indigo-600">数据打底</span> · 中文编辑策展
-                  </>
+                  <>全球游戏排行榜</>
                 )}
               </h1>
               <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600">

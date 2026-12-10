@@ -332,7 +332,9 @@ export default async function GameDetailPage({
             <section className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-2xs">
               <div className="flex items-center justify-between gap-2">
                 <h2 className="text-base font-bold text-slate-900">
-                  {isEn ? "Editorial Overview & Verdict" : "中文编辑介绍与评测摘要"}
+                  {isEn
+                    ? `${gameTitleLoc(game, locale)} — Editorial Overview & Verdict`
+                    : `${gameTitleLoc(game, locale)}介绍与评测`}
                 </h2>
                 <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 text-[11px] font-semibold text-indigo-700">
                   {isEn ? "Curated Summary" : "编辑原创改写"}
