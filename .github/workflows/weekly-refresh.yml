@@ -3,7 +3,14 @@ name: weekly-refresh
 on:
   schedule:
     - cron: "0 3 * * 1" # Every Monday 03:00 UTC (11:00 Beijing)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      expandCount:
+        description: "New games to add via expand-catalog (0 = skip expansion)"
+        default: "0"
+      minMeta:
+        description: "Min metacritic for expand-catalog candidates"
+        default: "70"
 
 concurrency:
   group: weekly-refresh
@@ -30,6 +37,12 @@ jobs:
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
         run: npm run refresh-data
 
+      - name: Expand catalog (manual trigger only)
+        if: ${{ github.event.inputs.expandCount != '0' && github.event.inputs.expandCount != '' }}
+        env:
+          RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
+        run: node tools/expand-catalog.mjs --count=${{ github.event.inputs.expandCount }} --min-meta=${{ github.event.inputs.minMeta }}
+
       - name: Commit data changes
         run: |
           git config user.name "data-bot"
@@ -40,9 +53,11 @@ jobs:
           git push
 
       - name: Build static site
-        run: npm run build
+        run: |
+          node tools/gen-search-index.mjs
+          npm run build
 
-      - name: Deploy to Cloudflare Workers
+      - name: Deploy to Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: npx wrangler deploy
+        run: npx wrangler pages deploy out --project-name gamecharts --commit-dirty=true
