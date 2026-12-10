@@ -22219,5 +22219,631 @@
     "wishlistCount": 83,
     "createdAt": "2026-12-10T19:32:56.298Z",
     "updatedAt": "2026-12-10T19:32:56.298Z"
+  },
+  {
+    "id": 368,
+    "slug": "grand-theft-aito-vi",
+    "titleZh": "Grand Theft Auto VI",
+    "titleEn": "Grand Theft Auto VI",
+    "coverImage": "/images/covers/grand-theft-aito-vi.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-11-19",
+    "releaseYear": 2026,
+    "developer": "Rockstar Games",
+    "publisher": "Rockstar Games",
+    "rawgRating": 3.92,
+    "metacritic": 78,
+    "steamPositivePct": 78,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Grand Theft Auto VI》于 2026-11-19 发售，动作冒险、开放世界品类作品。RAWG 玩家评分 3.92/5（1031 人收藏，128 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.92/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.92/5（128 条评分）",
+      "目录热度 1031 人收藏",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Full controller support",
+      "Atmospheric",
+      "Great Soundtrack",
+      "Open World",
+      "Funny",
+      "Sandbox",
+      "Female Protagonist"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 78,
+      "visuals": 76,
+      "story": 74,
+      "replayability": 75,
+      "audio": 76,
+      "value": 77
+    },
+    "wishlistCount": 1031,
+    "createdAt": "2026-12-10T20:12:37.968Z",
+    "updatedAt": "2026-12-10T20:12:37.968Z"
+  },
+  {
+    "id": 369,
+    "slug": "the-legend-of-zelda-ocarina-of-time-2",
+    "titleZh": "The Legend of Zelda: Ocarina of Time",
+    "titleEn": "The Legend of Zelda: Ocarina of Time",
+    "coverImage": "/images/covers/the-legend-of-zelda-ocarina-of-time-2.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-11-05",
+    "releaseYear": 2026,
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "rawgRating": 4.76,
+    "metacritic": 95,
+    "steamPositivePct": 95,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《The Legend of Zelda: Ocarina of Time》于 2026-11-05 发售，动作冒险、叙事冒险品类作品。RAWG 玩家评分 4.76/5（62 人收藏，15 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.76/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.76/5（15 条评分）",
+      "目录热度 62 人收藏",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "zelda",
+      "link",
+      "ocarina"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 95,
+      "visuals": 93,
+      "story": 91,
+      "replayability": 92,
+      "audio": 93,
+      "value": 94
+    },
+    "wishlistCount": 62,
+    "createdAt": "2026-12-10T20:12:37.968Z",
+    "updatedAt": "2026-12-10T20:12:37.968Z"
+  },
+  {
+    "id": 370,
+    "slug": "call-of-duty-modern-warfare-4",
+    "titleZh": "Call of Duty: Modern Warfare 4",
+    "titleEn": "Call of Duty: Modern Warfare 4",
+    "coverImage": "/images/covers/call-of-duty-modern-warfare-4.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-10-23",
+    "releaseYear": 2026,
+    "developer": "未知",
+    "publisher": "未知",
+    "rawgRating": 4.41,
+    "metacritic": 88,
+    "steamPositivePct": 88,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Call of Duty: Modern Warfare 4》于 2026-10-23 发售，射击战术品类作品。RAWG 玩家评分 4.41/5（85 人收藏，32 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.41/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.41/5（32 条评分）",
+      "目录热度 85 人收藏",
+      "射击战术品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "shooter"
+    ],
+    "genresZhJson": [
+      "射击战术"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 88,
+      "visuals": 86,
+      "story": 84,
+      "replayability": 85,
+      "audio": 86,
+      "value": 87
+    },
+    "wishlistCount": 85,
+    "createdAt": "2026-12-10T20:12:37.968Z",
+    "updatedAt": "2026-12-10T20:12:37.968Z"
+  },
+  {
+    "id": 371,
+    "slug": "castlevania-belmonts-curse",
+    "titleZh": "Castlevania: Belmont's Curse",
+    "titleEn": "Castlevania: Belmont's Curse",
+    "coverImage": "/images/covers/castlevania-belmonts-curse.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-10-15",
+    "releaseYear": 2026,
+    "developer": "Evil Empire",
+    "publisher": "Konami",
+    "rawgRating": 3.92,
+    "metacritic": 78,
+    "steamPositivePct": 78,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Castlevania: Belmont's Curse》于 2026-10-15 发售，动作冒险、角色扮演 RPG品类作品。RAWG 玩家评分 3.92/5（56 人收藏，12 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.92/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.92/5（12 条评分）",
+      "目录热度 56 人收藏",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "rpg"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "角色扮演 RPG"
+    ],
+    "platformsJson": [
+      "playstation",
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 78,
+      "visuals": 76,
+      "story": 74,
+      "replayability": 75,
+      "audio": 76,
+      "value": 77
+    },
+    "wishlistCount": 56,
+    "createdAt": "2026-12-10T20:12:37.968Z",
+    "updatedAt": "2026-12-10T20:12:37.968Z"
+  },
+  {
+    "id": 372,
+    "slug": "valor-mortis",
+    "titleZh": "Valor Mortis",
+    "titleEn": "Valor Mortis",
+    "coverImage": "/images/covers/valor-mortis.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-10-13",
+    "releaseYear": 2026,
+    "developer": "One More Level",
+    "publisher": "ONE MORE LEVEL",
+    "rawgRating": 3.86,
+    "metacritic": 77,
+    "steamPositivePct": 77,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Valor Mortis》于 2026-10-13 发售，动作冒险、角色扮演 RPG品类作品。RAWG 玩家评分 3.86/5（72 人收藏，6 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.86/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.86/5（6 条评分）",
+      "目录热度 72 人收藏",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "rpg"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "角色扮演 RPG"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 77,
+      "visuals": 75,
+      "story": 73,
+      "replayability": 74,
+      "audio": 75,
+      "value": 76
+    },
+    "wishlistCount": 72,
+    "createdAt": "2026-12-10T20:12:37.968Z",
+    "updatedAt": "2026-12-10T20:12:37.968Z"
+  },
+  {
+    "id": 373,
+    "slug": "silver-pines",
+    "titleZh": "Silver Pines",
+    "titleEn": "Silver Pines",
+    "coverImage": "/images/covers/silver-pines.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-10-08",
+    "releaseYear": 2026,
+    "developer": "未知",
+    "publisher": "未知",
+    "rawgRating": 4.44,
+    "metacritic": 89,
+    "steamPositivePct": 89,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Silver Pines》于 2026-10-08 发售，动作冒险品类作品。RAWG 玩家评分 4.44/5（29 人收藏，9 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.44/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.44/5（9 条评分）",
+      "目录热度 29 人收藏",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action"
+    ],
+    "genresZhJson": [
+      "动作冒险"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 89,
+      "visuals": 87,
+      "story": 85,
+      "replayability": 86,
+      "audio": 87,
+      "value": 88
+    },
+    "wishlistCount": 29,
+    "createdAt": "2026-12-10T20:12:37.968Z",
+    "updatedAt": "2026-12-10T20:12:37.968Z"
+  },
+  {
+    "id": 374,
+    "slug": "clive-barkers-hellraiser-revival",
+    "titleZh": "Clive Barker's Hellraiser: Revival",
+    "titleEn": "Clive Barker's Hellraiser: Revival",
+    "coverImage": "/images/covers/clive-barkers-hellraiser-revival.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-10-08",
+    "releaseYear": 2026,
+    "developer": "Saber Interactive",
+    "publisher": "Saber Interactive",
+    "rawgRating": 4,
+    "metacritic": 80,
+    "steamPositivePct": 80,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Clive Barker's Hellraiser: Revival》于 2026-10-08 发售，动作冒险品类作品。RAWG 玩家评分 4/5（58 人收藏，16 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4/5（16 条评分）",
+      "目录热度 58 人收藏",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action"
+    ],
+    "genresZhJson": [
+      "动作冒险"
+    ],
+    "platformsJson": [
+      "playstation",
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 80,
+      "visuals": 78,
+      "story": 76,
+      "replayability": 77,
+      "audio": 78,
+      "value": 79
+    },
+    "wishlistCount": 58,
+    "createdAt": "2026-12-10T20:12:37.968Z",
+    "updatedAt": "2026-12-10T20:12:37.968Z"
+  },
+  {
+    "id": 375,
+    "slug": "gears-of-war-e-day",
+    "titleZh": "Gears of War: E-Day",
+    "titleEn": "Gears of War: E-Day",
+    "coverImage": "/images/covers/gears-of-war-e-day.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-10-06",
+    "releaseYear": 2026,
+    "developer": "The Coalition",
+    "publisher": "Xbox Game Studios",
+    "rawgRating": 3.79,
+    "metacritic": 76,
+    "steamPositivePct": 76,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Gears of War: E-Day》于 2026-10-06 发售，动作冒险、叙事冒险品类作品。RAWG 玩家评分 3.79/5（127 人收藏，18 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.79/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.79/5（18 条评分）",
+      "目录热度 127 人收藏",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险"
+    ],
+    "platformsJson": [
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 76,
+      "visuals": 74,
+      "story": 72,
+      "replayability": 73,
+      "audio": 74,
+      "value": 75
+    },
+    "wishlistCount": 127,
+    "createdAt": "2026-12-10T20:12:37.968Z",
+    "updatedAt": "2026-12-10T20:12:37.968Z"
+  },
+  {
+    "id": 376,
+    "slug": "star-wars-galactic-racer",
+    "titleZh": "Star Wars: Galactic Racer",
+    "titleEn": "Star Wars: Galactic Racer",
+    "coverImage": "/images/covers/star-wars-galactic-racer.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-10-06",
+    "releaseYear": 2026,
+    "developer": "Fuse Games",
+    "publisher": "Secret Mode",
+    "rawgRating": 4,
+    "metacritic": 80,
+    "steamPositivePct": 80,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Star Wars: Galactic Racer》于 2026-10-06 发售，竞速驾驶品类作品。RAWG 玩家评分 4/5（48 人收藏，4 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4/5（4 条评分）",
+      "目录热度 48 人收藏",
+      "竞速驾驶品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "racing"
+    ],
+    "genresZhJson": [
+      "竞速驾驶"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 80,
+      "visuals": 78,
+      "story": 76,
+      "replayability": 77,
+      "audio": 78,
+      "value": 79
+    },
+    "wishlistCount": 48,
+    "createdAt": "2026-12-10T20:12:37.968Z",
+    "updatedAt": "2026-12-10T20:12:37.968Z"
+  },
+  {
+    "id": 377,
+    "slug": "control-resonant",
+    "titleZh": "Control Resonant",
+    "titleEn": "Control Resonant",
+    "coverImage": "/images/covers/control-resonant.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-09-23",
+    "releaseYear": 2026,
+    "developer": "Remedy Entertainment",
+    "publisher": "Remedy Entertainment",
+    "rawgRating": 4.3,
+    "metacritic": 86,
+    "steamPositivePct": 86,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Control Resonant》于 2026-09-23 发售，动作冒险、叙事冒险品类作品。RAWG 玩家评分 4.3/5（204 人收藏，33 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.3/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.3/5（33 条评分）",
+      "目录热度 204 人收藏",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险"
+    ],
+    "platformsJson": [
+      "playstation",
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [
+      "Story Rich",
+      "Sci-fi",
+      "Action RPG",
+      "Hack and Slash",
+      "Lore-Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 86,
+      "visuals": 84,
+      "story": 82,
+      "replayability": 83,
+      "audio": 84,
+      "value": 85
+    },
+    "wishlistCount": 204,
+    "createdAt": "2026-12-10T20:12:37.968Z",
+    "updatedAt": "2026-12-10T20:12:37.968Z"
+  },
+  {
+    "id": 378,
+    "slug": "well-dweller",
+    "titleZh": "Well Dweller",
+    "titleEn": "Well Dweller",
+    "coverImage": "/images/covers/well-dweller.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2026-09-21",
+    "releaseYear": 2026,
+    "developer": "Kyle Thompson",
+    "publisher": "Top Hat Studios",
+    "rawgRating": 4.12,
+    "metacritic": 82,
+    "steamPositivePct": 82,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Well Dweller》于 2026-09-21 发售，动作冒险品类作品。RAWG 玩家评分 4.12/5（27 人收藏，8 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.12/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.12/5（8 条评分）",
+      "目录热度 27 人收藏",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action"
+    ],
+    "genresZhJson": [
+      "动作冒险"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "Dark",
+      "combat",
+      "Metroidvania",
+      "battle",
+      "puzzles",
+      "explore",
+      "secrets",
+      "night"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 82,
+      "visuals": 80,
+      "story": 78,
+      "replayability": 79,
+      "audio": 80,
+      "value": 81
+    },
+    "wishlistCount": 27,
+    "createdAt": "2026-12-10T20:12:37.968Z",
+    "updatedAt": "2026-12-10T20:12:37.968Z"
   }
 ]
