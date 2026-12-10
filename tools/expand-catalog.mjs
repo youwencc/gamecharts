@@ -48,6 +48,8 @@ const numArg = (name, dflt) => {
   const COUNT = Math.max(1, numArg("count", 100));
   const MIN_META = numArg("min-meta", 0);
   const MAX_META = numArg("max-meta", 0);
+  const DATES = args.find((x) => x.startsWith("--dates="))?.slice(8) || "";
+  const GENRE = args.find((x) => x.startsWith("--genre="))?.slice(8) || "";
 const ORDER = args.find((x) => x.startsWith("--order="))?.slice(8) || "-metacritic";
 const API_KEY = process.env.RAWG_API_KEY || "";
 
@@ -242,9 +244,10 @@ async function main() {
   while (added < COUNT && page <= 100) {
     let list;
     try {
-      list = await fetchJson(
-        `https://api.rawg.io/api/games?key=${API_KEY}&ordering=${ORDER}&page_size=40&page=${page}`
-      );
+      let q = `https://api.rawg.io/api/games?key=${API_KEY}&ordering=${ORDER}&page_size=40&page=${page}`;
+      if (DATES) q += `&dates=${DATES}`;
+      if (GENRE) q += `&genres=${GENRE}`;
+      list = await fetchJson(q);
     } catch (err) {
       console.error(`FAIL  list page ${page}: ${err.message}`);
       failed++;

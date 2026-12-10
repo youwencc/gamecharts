@@ -19,6 +19,12 @@ on:
       order:
         description: "RAWG ordering: -metacritic (default) | -added (popularity) | -released"
         default: "-"
+      dates:
+        description: "Release date range, e.g. 2026-09-11,2026-12-10 (optional)"
+        default: "-"
+      genre:
+        description: "RAWG genre filter, e.g. racing, indie, strategy (optional)"
+        default: "-"
 
 concurrency:
   group: weekly-refresh
@@ -56,12 +62,16 @@ jobs:
           IN_MIN: ${{ github.event.inputs.minMeta }}
           IN_MAX: ${{ github.event.inputs.maxMeta }}
           IN_ORDER: ${{ github.event.inputs.order }}
+          IN_DATES: ${{ github.event.inputs.dates }}
+          IN_GENRE: ${{ github.event.inputs.genre }}
         run: |
           if [ "$EVT" = "schedule" ]; then
             node tools/expand-catalog.mjs --count=10 --min-meta=88 --max-meta=94
           else
             EXTRA=""
             if [ -n "$IN_ORDER" ] && [ "$IN_ORDER" != "-" ]; then EXTRA="$EXTRA --order=$IN_ORDER"; fi
+            if [ -n "$IN_DATES" ] && [ "$IN_DATES" != "-" ]; then EXTRA="$EXTRA --dates=$IN_DATES"; fi
+            if [ -n "$IN_GENRE" ] && [ "$IN_GENRE" != "-" ]; then EXTRA="$EXTRA --genre=$IN_GENRE"; fi
             node tools/expand-catalog.mjs --count="$IN_COUNT" --min-meta="$IN_MIN" --max-meta="$IN_MAX" $EXTRA
           fi
 
