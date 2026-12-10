@@ -37,3 +37,5 @@ desktop.ini
 .env
 .env.local
 .env.*.local
+# 内部文档不公开
+docs/
