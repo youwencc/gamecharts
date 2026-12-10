@@ -25,6 +25,9 @@ on:
       genre:
         description: "RAWG genre filter, e.g. racing, indie, strategy (optional)"
         default: "-"
+      batch:
+        description: "Run multi-segment refill batch (years 2024/2025 + weak genres)"
+        default: "0"
 
 concurrency:
   group: weekly-refresh
@@ -64,9 +67,21 @@ jobs:
           IN_ORDER: ${{ github.event.inputs.order }}
           IN_DATES: ${{ github.event.inputs.dates }}
           IN_GENRE: ${{ github.event.inputs.genre }}
+          IN_BATCH: ${{ github.event.inputs.batch }}
         run: |
           if [ "$EVT" = "schedule" ]; then
             node tools/expand-catalog.mjs --count=10 --min-meta=88 --max-meta=94
+          elif [ "$IN_BATCH" = "1" ]; then
+            # Multi-segment refill: year pools + weak genres, until each hits 100 in pool
+            node tools/expand-catalog.mjs --count=110 --min-meta=78 --order=-metacritic --dates=2024-01-01,2024-12-31
+            node tools/expand-catalog.mjs --count=110 --min-meta=78 --order=-metacritic --dates=2025-01-01,2025-12-31
+            node tools/expand-catalog.mjs --count=110 --min-meta=75 --order=-metacritic --dates=2026-01-01,2026-08-31
+            node tools/expand-catalog.mjs --count=100 --min-meta=70 --order=-added --genre=racing
+            node tools/expand-catalog.mjs --count=100 --min-meta=70 --order=-added --genre=roguelike
+            node tools/expand-catalog.mjs --count=100 --min-meta=70 --order=-added --genre=simulation
+            node tools/expand-catalog.mjs --count=90 --min-meta=70 --order=-added --genre=platformer
+            node tools/expand-catalog.mjs --count=90 --min-meta=70 --order=-added --genre=fighting
+            node tools/expand-catalog.mjs --count=90 --min-meta=70 --order=-added --genre=puzzle
           else
             EXTRA=""
             if [ -n "$IN_ORDER" ] && [ "$IN_ORDER" != "-" ]; then EXTRA="$EXTRA --order=$IN_ORDER"; fi
