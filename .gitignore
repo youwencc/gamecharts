@@ -16,6 +16,7 @@ obj/
 .next/
 .nuxt/
 .output/
+tsconfig.tsbuildinfo
 __pycache__/
 *.pyc
 .godot/
