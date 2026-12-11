@@ -2,38 +2,67 @@ import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getServerLocale } from "@/lib/i18n-server";
-import { Mail, MessageSquare, Bug, Handshake, Clock } from "lucide-react";
+import { Mail, MessageCircle, Bug, Handshake, Lightbulb, Clock } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "联系我们 | Contact",
   description:
-    "联系 gamecharts.cc：数据纠错、合作洽谈、广告投放或问题反馈，邮件 48 小时内回复。",
+    "联系 gamecharts.cc：数据纠错、商务合作、功能建议。QQ 2591735711 / 邮箱 2591735711@qq.com / 微信 e259800。",
 };
 
-const CONTACT_EMAIL = "hello@gamecharts.cc";
+const CONTACT_QQ = "2591735711";
+const CONTACT_EMAIL = "2591735711@qq.com";
+const CONTACT_WECHAT = "e259800";
 
 export default async function ContactPage() {
   const locale = await getServerLocale();
   const isEn = locale === "en";
 
-  const channels = [
+  const purposes = [
     {
       icon: <Bug className="h-4 w-4 text-rose-600" />,
-      zh: { title: "数据纠错", desc: "发现评分、价格或配置数据有误？告诉我们具体页面，核实后 24 小时内修正。" },
-      en: { title: "Data Correction", desc: "Spot a wrong rating, price or spec? Tell us the page and we fix verified errors within 24h." },
-      subject: "data-correction",
+      title: isEn ? "Data Correction" : "数据纠错",
+      desc: isEn
+        ? "Wrong rating, price or spec? Send the page URL; verified errors are fixed within 24h."
+        : "评分、价格或配置数据有误？附上页面链接，核实后 24 小时内修正。",
     },
     {
       icon: <Handshake className="h-4 w-4 text-indigo-600" />,
-      zh: { title: "商务合作", desc: "媒体合作、内容转载、数据授权与联合活动，请附上机构与需求说明。" },
-      en: { title: "Partnership", desc: "Media, syndication, data licensing or joint campaigns — include your org and needs." },
-      subject: "partnership",
+      title: isEn ? "Partnership" : "商务合作",
+      desc: isEn
+        ? "Media cooperation, content syndication, data licensing — include your org and needs."
+        : "媒体合作、内容转载、数据授权，请附机构名称与需求说明。",
     },
     {
-      icon: <MessageSquare className="h-4 w-4 text-emerald-600" />,
-      zh: { title: "功能建议", desc: "想要新的榜单口径、对比维度或工具？被采纳的想法会在周报中致谢。" },
-      en: { title: "Feature Request", desc: "Want a new chart, comparison metric or tool? Adopted ideas get credited in weekly notes." },
-      subject: "feedback",
+      icon: <Lightbulb className="h-4 w-4 text-emerald-600" />,
+      title: isEn ? "Feature Request" : "功能建议",
+      desc: isEn
+        ? "Want a new chart, comparison metric or tool? Ideas we adopt get credited."
+        : "想要新的榜单口径、对比维度或工具？被采纳的建议会在更新中致谢。",
+    },
+  ];
+
+  const channels = [
+    {
+      icon: <MessageCircle className="h-4 w-4 text-sky-600" />,
+      label: "QQ",
+      value: CONTACT_QQ,
+      href: `https://wpa.qq.com/msgrd?v=3&uin=${CONTACT_QQ}&site=qq&menu=yes`,
+      action: isEn ? "Start Chat" : "发起聊天",
+    },
+    {
+      icon: <Mail className="h-4 w-4 text-indigo-600" />,
+      label: isEn ? "Email" : "邮箱",
+      value: CONTACT_EMAIL,
+      href: `mailto:${CONTACT_EMAIL}`,
+      action: isEn ? "Write Email" : "写邮件",
+    },
+    {
+      icon: <MessageCircle className="h-4 w-4 text-emerald-600" />,
+      label: isEn ? "WeChat" : "微信",
+      value: CONTACT_WECHAT,
+      href: null,
+      action: isEn ? "Add by ID" : "搜索添加",
     },
   ];
 
@@ -45,39 +74,48 @@ export default async function ContactPage() {
         </h1>
         <p className="mt-3 text-sm leading-7 text-slate-600">
           {isEn
-            ? "Questions, corrections, partnership ideas — one mailbox for everything. We reply within 48 hours on weekdays."
-            : "数据纠错、合作洽谈、功能建议，一个邮箱全搞定。工作日 48 小时内回复。"}
+            ? "Data corrections, partnership, feature ideas — reach us via QQ, email or WeChat."
+            : "数据纠错、商务合作、功能建议，通过 QQ、邮箱或微信联系。"}
         </p>
-        <div className="mt-5 flex flex-wrap items-center gap-3">
-          <a
-            href={`mailto:${CONTACT_EMAIL}`}
-            className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-700"
-          >
-            <Mail className="h-4 w-4" />
-            {CONTACT_EMAIL}
-          </a>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-3 py-1 text-[11px] font-medium text-slate-600">
-            <Clock className="h-3 w-3" />
-            {isEn ? "Replies within 48h (Mon–Fri)" : "工作日 48 小时内回复"}
-          </span>
+        <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          {channels.map((c) => (
+            <div key={c.label} className="rounded-xl border border-slate-200 bg-slate-50/60 p-4">
+              <div className="flex items-center gap-2">
+                {c.icon}
+                <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">{c.label}</span>
+              </div>
+              <p className="mt-2 font-mono text-sm font-bold text-slate-900 select-all">{c.value}</p>
+              {c.href ? (
+                <a
+                  href={c.href}
+                  target={c.href.startsWith("http") ? "_blank" : undefined}
+                  rel="noopener noreferrer"
+                  className="mt-2.5 inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-indigo-700"
+                >
+                  {c.action}
+                </a>
+              ) : (
+                <span className="mt-2.5 inline-block rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-500">
+                  {c.action}
+                </span>
+              )}
+            </div>
+          ))}
         </div>
+        <p className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-3 py-1 text-[11px] font-medium text-slate-600">
+          <Clock className="h-3 w-3" />
+          {isEn ? "Replies within 48h on weekdays" : "工作日 48 小时内回复"}
+        </p>
       </section>
 
       <section className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        {channels.map((c) => (
-          <div key={c.subject} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-2xs">
+        {purposes.map((p) => (
+          <div key={p.title} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-2xs">
             <div className="flex items-center gap-2">
-              {c.icon}
-              <h2 className="text-sm font-bold text-slate-900">{isEn ? c.en.title : c.zh.title}</h2>
+              {p.icon}
+              <h2 className="text-sm font-bold text-slate-900">{p.title}</h2>
             </div>
-            <p className="mt-2 text-xs leading-6 text-slate-600">{isEn ? c.en.desc : c.zh.desc}</p>
-            <a
-              href={`mailto:${CONTACT_EMAIL}?subject=[${c.subject}]`}
-              className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-indigo-600 hover:text-indigo-700"
-            >
-              <Mail className="h-3 w-3" />
-              {isEn ? "Email us" : "发邮件"}
-            </a>
+            <p className="mt-2 text-xs leading-6 text-slate-600">{p.desc}</p>
           </div>
         ))}
       </section>
@@ -99,8 +137,8 @@ export default async function ContactPage() {
           </li>
           <li>
             {isEn
-              ? "DMCA / content takedown: email with the URL and proof of ownership; we respond within 3 business days."
-              : "版权/下架请求：来信附页面链接与权属证明，3 个工作日内处理。"}
+              ? "Copyright / takedown: include the page URL and proof of ownership; handled within 3 business days."
+              : "版权/下架请求：附页面链接与权属证明，3 个工作日内处理。"}
           </li>
         </ul>
         <div className="mt-4 flex flex-wrap gap-2.5">
