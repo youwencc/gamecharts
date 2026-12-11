@@ -112,7 +112,6 @@ export function SiteFooter() {
           </span>
           <div className="flex items-center gap-4">
             <Link href="/about" className="hover:text-slate-600">{isEn ? "About" : "关于我们"}</Link>
-            <Link href="/contact" className="hover:text-slate-600">{isEn ? "Contact" : "联系我们"}</Link>
             <Link href="/about#disclosure" className="hover:text-slate-600">{isEn ? "Disclosure" : "联盟合规"}</Link>
             <a href="/sitemap.xml" className="hover:text-slate-600">sitemap.xml</a>
             <a href="/robots.txt" className="hover:text-slate-600">robots.txt</a>
