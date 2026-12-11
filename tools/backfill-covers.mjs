@@ -1,7 +1,7 @@
 // Backfill covers from Steam store (no API key, CN-direct) for placeholder games.
 // Strategy: storesearch -> appdetails -> library_600x900.jpg (vertical) fallback header.jpg.
 // Usage: node tools/backfill-covers.mjs [--dry-run] [--only=slug1,slug2]
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 
 const args = process.argv.slice(2);
@@ -17,9 +17,26 @@ const counts = {};
 for (const g of games) counts[g.coverImage] = (counts[g.coverImage] || 0) + 1;
 const placeholderSet = new Set(Object.keys(counts).filter((p) => counts[p] > 1));
 
-const targets = games.filter(
-  (g) => placeholderSet.has(g.coverImage) && (!ONLY || ONLY.includes(g.slug))
-);
+// Fictional site-original titles: no real cover exists anywhere; keep generated art.
+const FICTIONAL = new Set([
+  "stellar-horizon-rebirth", "iron-vanguard-protocol", "starlight-meadows",
+  "apex-drift-touge", "zelda-tears-kingdom-switch2", "aether-rift-survivors",
+  "verdant-rails-tycoon", "grand-prix-apex-2026", "soulcalibur-1998",
+  "chronicles-of-ash-blade", "wild-frontier-wyverns", "neon-syndicate-zero",
+  "valkyrie-tactics-crown",
+]);
+
+const isSmall = (c) => {
+  try { return statSync(join("public", c)).size < 45 * 1024; } catch { return true; }
+};
+
+const targets = games.filter((g) => {
+  if (ONLY && !ONLY.includes(g.slug)) return false;
+  if (FICTIONAL.has(g.slug)) return false;
+  if (placeholderSet.has(g.coverImage)) return true;
+  if (g.coverImage.startsWith("/images/covers/") && isSmall(g.coverImage)) return true;
+  return false;
+});
 console.log(`backfill targets: ${targets.length} games${DRY ? " (DRY RUN)" : ""}`);
 
 let ok = 0, fail = 0;
