@@ -5,6 +5,7 @@ import { getServerLocale } from "@/lib/i18n-server";
 import { RandomPickerClient } from "@/components/RandomPickerClient";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/tools/random" },
   title: "随机游戏推荐 | Random Game Picker",
   description: "按平台、游戏类型、预算与最低评分随机推荐高分好游戏。",
 };

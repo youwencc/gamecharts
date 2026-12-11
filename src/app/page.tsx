@@ -24,6 +24,14 @@ import {
   regionNoteLoc,
 } from "@/lib/i18n";
 import { buildWebsiteJsonLd } from "@/lib/schema-org";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "全球游戏排行榜 Top 100 · 新游100 · 今日史低比价 | gamecharts",
+  description:
+    "聚合 RAWG、Metacritic 与 Steam 数据的全球游戏排行榜：Top 100 总榜、近 90 天新游黑马榜、每日多商店史低比价与游戏对比工具，排序口径全程公开。",
+  alternates: { canonical: "/" },
+};
 import { HeroTop10Carousel } from "@/components/HeroTop10Carousel";
 import { WatchlistButton } from "@/components/WatchlistButton";
 import {
@@ -452,7 +460,7 @@ export default async function HomePage() {
                       <div className="flex items-center gap-1 shrink-0">
                         {game.bestDeal && (
                           <a
-                            href={`/api/out/${game.bestDeal.id}`}
+                            href={game.bestDeal.affiliateUrl || "#"}
                             target="_blank"
                             rel="sponsored noopener noreferrer"
                             className="rounded-md bg-slate-100 px-2 py-1 text-[11px] font-bold text-slate-800 tabular-nums hover:bg-indigo-600 hover:text-white transition"

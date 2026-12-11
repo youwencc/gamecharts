@@ -253,8 +253,13 @@ export default async function GameDetailPage({
 
                 <h1 className="mt-3 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
                   {title}
+                  {altTitle && altTitle !== title ? (
+                    <span className="ml-2 text-lg font-bold text-slate-500 sm:text-xl">{altTitle}</span>
+                  ) : null}
                 </h1>
-                <p className="mt-0.5 text-sm font-medium text-slate-500">{altTitle}</p>
+                  <p className="mt-0.5 text-sm font-medium text-slate-500">
+                    {isEn ? "Ratings, PC specs & all-time low price" : "评分 · 配置要求 · 史低价格"}
+                  </p>
 
                 <div className="mt-4 grid grid-cols-3 gap-3 sm:max-w-lg">
                   <div className="rounded-xl border border-slate-200 bg-slate-50/80 p-3 tabular-nums">

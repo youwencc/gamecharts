@@ -9,6 +9,7 @@ import { DealsTableClient } from "@/components/DealsTableClient";
 import { Flame } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/deals" },
   title: "游戏史低优惠中心 | Game Deals Hub",
   description:
     "每日追踪 Steam、Fanatical、CDKeys、Humble Bundle、Green Man Gaming 与 Epic Games 正版历史最低价。",
