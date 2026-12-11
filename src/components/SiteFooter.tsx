@@ -69,7 +69,7 @@ export function SiteFooter() {
               <li><Link href="/blog" className="hover:text-indigo-600">{isEn ? "Editorial Blog" : "编辑专栏"}</Link></li>
               <li><Link href="/watchlist" className="hover:text-indigo-600">{isEn ? "My Watchlist" : "我的心愿单"}</Link></li>
               <li><Link href="/contact" className="hover:text-indigo-600">{isEn ? "Contact Us" : "联系我们"}</Link></li>
-                <li><Link href="/about" className="hover:text-indigo-600">{isEn ? "Methodology & About" : "口径说明与关于"}</Link></li>
+                <li><Link href="/about" className="hover:text-indigo-600">{isEn ? "Data Sources" : "数据来源"}</Link></li>
             </ul>
           </div>
         </div>
