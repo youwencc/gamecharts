@@ -41,3 +41,16 @@ html {
 .animate-slot {
   animation: spinSlot 0.35s linear infinite;
 }
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out;
+}

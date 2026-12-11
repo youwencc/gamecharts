@@ -70,6 +70,7 @@ import { DealCtaButton } from "@/components/DealCtaButton";
 import { WatchlistButton } from "@/components/WatchlistButton";
 import { RankTrajectoryChart } from "@/components/RankTrajectoryChart";
 import { GameShareTrigger } from "@/components/GameShareTrigger";
+import { ScreenshotLightbox } from "@/components/ScreenshotLightbox";
 import {
   AlertCircle,
   Building2,
@@ -379,24 +380,11 @@ export default async function GameDetailPage({
                 {(game.screenshotsJson || []).length}
               </span>
             </div>
-            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-              {game.screenshotsJson.map((src, i) => (
-                <a
-                  key={src}
-                  href={src}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group block overflow-hidden rounded-xl border border-slate-200 bg-slate-100 shadow-2xs transition hover:border-indigo-300 hover:shadow-sm"
-                >
-                  <img
-                    src={src}
-                    alt={`${title} ${isEn ? "screenshot" : "实况截图"} ${i + 1}`}
-                    loading="lazy"
-                    className="aspect-video w-full object-cover transition group-hover:scale-[1.03]"
-                  />
-                </a>
-              ))}
-            </div>
+            <ScreenshotLightbox
+              images={game.screenshotsJson}
+              title={title}
+              isEn={isEn}
+            />
           </section>
         )}
 
