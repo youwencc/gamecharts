@@ -374,9 +374,6 @@ export default async function GameDetailPage({
                     ? `${gameTitleLoc(game, locale)} — Editorial Overview & Verdict`
                     : `${gameTitleLoc(game, locale)}介绍与评测`}
                 </h2>
-                <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 text-[11px] font-semibold text-indigo-700">
-                  {isEn ? "Curated Summary" : "编辑原创改写"}
-                </span>
               </div>
               <div className="mt-3 rounded-xl border border-indigo-100 bg-indigo-50/50 px-4 py-2.5 text-sm font-semibold text-indigo-950">
                 {isEn ? "Bottom line: " : "一句话点评："}
