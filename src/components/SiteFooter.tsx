@@ -20,7 +20,7 @@ export function SiteFooter() {
             <p className="mt-3 max-w-sm text-xs leading-6 text-slate-600">
               {isEn
                 ? "Independent global video game rankings and historical-low price index. Aggregated ratings, live Steam activity, and original editorial curation."
-                : "面向全球中文玩家的客观游戏排行榜与史低价格索引。以多源聚合评分与实时在线数据打底，坚持原创中文编辑点评，让每次选游戏都更快、更准、不被背刺。"}
+                : "面向全球中文玩家的游戏排行榜与史低价格索引。聚合 RAWG、Metacritic 与 Steam 实时数据，附中文编辑点评与每日多商店史低比价。"}
             </p>
             <div className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-3 py-1 text-[11px] font-medium text-slate-600 tabular-nums">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
@@ -107,7 +107,7 @@ export function SiteFooter() {
           <span>
             {isEn
               ? "© 2026 gamecharts.cc · Global Video Game Rankings & Curated Deals"
-              : "© 2026 gamecharts.cc · 全球游戏排行榜与中文编辑策展平台"}
+              : "© 2026 gamecharts.cc · 全球游戏排行榜与史低价格索引"}
           </span>
           <div className="flex items-center gap-4">
             <Link href="/about" className="hover:text-slate-600">{isEn ? "About" : "关于我们"}</Link>

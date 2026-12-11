@@ -26,7 +26,7 @@ export default async function GamesIndexPage() {
         <p className="mt-1 text-sm text-slate-600">
           {isEn
             ? "Every indexed title includes aggregated critic & player ratings, full chart rank history, and multi-store all-time low comparison."
-            : "每款条目均附原创中文编辑简介（拒绝裸机翻薄页）、多源聚合评分、站内全榜单排位历史与跨商店史低比价。"}
+            : "每款条目均附中文介绍、多源聚合评分、站内全榜单排位历史与跨商店史低比价。"}
         </p>
       </div>
 

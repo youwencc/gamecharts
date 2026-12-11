@@ -11,8 +11,8 @@ export function buildWebsiteJsonLd() {
       alternateName: "gamecharts.cc",
     url: SITE_URL,
     inLanguage: "zh-CN",
-    description:
-      "全球游戏排行榜——数据打底（RAWG/SteamAPI）+ 中文编辑点评 + 结构化可引用榜单与史低价格聚合。",
+      description:
+      "全球游戏排行榜：聚合 RAWG 与 Steam 数据，附中文编辑点评，提供结构化榜单与史低价格索引。",
     potentialAction: {
       "@type": "SearchAction",
       target: `${SITE_URL}/games?q={search_term_string}`,

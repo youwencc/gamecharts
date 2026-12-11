@@ -73,7 +73,7 @@ export default async function ChartsIndexPage() {
         <p className="mt-1.5 max-w-2xl text-sm text-slate-600">
           {isEn
             ? "Every chart publishes its exact weighting formula, a citable GEO takeaway, editorial commentary, and live lowest-price offers."
-            : "每个榜单均公开排序权重口径、提供本期可引用 GEO 结论、附 200+ 字原创中文编辑点评及多渠道实时史低比价。"}
+            : "每个榜单均公开排序权重口径，附编辑点评、本期重点结论与多渠道实时史低比价。"}
         </p>
       </div>
 

@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     template: "%s | gamecharts",
   },
   description:
-    "以 RAWG 评分与 Steam 热度数据打底，辅以中文编辑原创点评的结构化全球游戏排行榜。涵盖全球 Top 100、近 90 天新游排行榜 100、Steam 在线榜、多商店今日史低比价与游戏对比工具。",
+    "聚合 RAWG、Metacritic 与 Steam 数据的全球游戏排行榜，附中文编辑点评与史低比价。涵盖全球 Top 100、近 90 天新游榜、Steam 在线榜、多商店今日史低与游戏对比工具。",
   keywords: [
     "全球游戏排行榜",
     "Top 100 游戏",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     locale: "zh_CN",
     siteName: "全球游戏排行榜 gamecharts",
     title: "全球游戏排行榜 gamecharts — Top 100 · 新游100 · 今日史低比价",
-    description: "数据驱动、编辑策展的全球中文游戏排行榜与史低价格引擎。",
+    description: "全球中文游戏排行榜与史低价格索引：Top 100 · 新游100 · 今日史低比价。",
   },
   // Non-standard meta tags (name + arbitrary attribute) go through `other`.
   // Impact.com affiliate verification requires value=, not content=.

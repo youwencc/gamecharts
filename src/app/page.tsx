@@ -107,7 +107,7 @@ export default async function HomePage() {
               <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600">
                 {isEn
                   ? "Aggregating RAWG scores, Metacritic averages, and live Steam concurrency with zero paid slots. Explore the Global Top 100, 90-day New Releases 100, and daily verified all-time lows."
-                  : "聚合 RAWG 评分、Metacritic 均分与 Steam 实时在线热度，拒绝买榜与裸机翻。直达全球 Top 100、近 90 天新游黑马榜与每日多商店史低比价。"}
+                  : "聚合 RAWG 评分、Metacritic 均分与 Steam 实时在线热度，榜单排序口径全程公开。直达全球 Top 100、近 90 天新游黑马榜与每日多商店史低比价。"}
               </p>
             </div>
 

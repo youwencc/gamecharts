@@ -31,7 +31,7 @@ export default async function AboutPage() {
             </>
           ) : (
             <>
-              <strong>gamecharts.cc</strong> 是一个面向全球中文玩家的数据驱动型游戏排行榜与史低价格索引。我们坚持「<strong>开放数据打底 + 原创中文编辑点评 + 透明可引用</strong>」的编辑方针。
+              <strong>gamecharts.cc</strong> 是一个面向全球中文玩家的游戏排行榜与史低价格索引：评分与热度数据聚合自 RAWG、Metacritic、Steam 等公开渠道，每条榜单附中文编辑点评，排序权重与数据口径对外公开。
             </>
           )}
         </p>
@@ -114,10 +114,10 @@ export default async function AboutPage() {
               </tr>
               <tr>
                 <td className="px-4 py-2.5 font-semibold text-slate-900">
-                  {isEn ? "Editorial Desk" : "编辑部原创撰写"}
+                  {isEn ? "Editorial Desk" : "gamecharts 编辑部"}
                 </td>
                 <td className="px-4 py-2.5">
-                  {isEn ? "Original verdicts, chart commentary & weekly versus features" : "150-300 字游戏中文改写简介、榜单点评与周更深度专栏"}
+                  {isEn ? "Original verdicts, chart commentary & weekly versus features" : "每款游戏 150-300 字中文介绍、榜单点评与周更深度专栏"}
                 </td>
                 <td className="px-4 py-2.5">{isEn ? "2 articles / week" : "每周 2 篇专栏 + 持续校对"}</td>
               </tr>

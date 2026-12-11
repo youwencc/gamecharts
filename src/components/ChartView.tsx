@@ -683,9 +683,6 @@ export function ChartView({
             <h2 className="text-base font-bold text-slate-900">
               {isEn ? "Editorial Commentary" : "编辑部深度点评"}
             </h2>
-            <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-medium text-slate-600">
-              {isEn ? "Original Curation" : "原创策展 · 拒绝纯数据堆砌"}
-            </span>
           </div>
           <p className="mt-3 text-sm leading-7 text-slate-700">{cEditorial}</p>
           {isNew100 && (
