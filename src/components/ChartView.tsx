@@ -561,6 +561,7 @@ export function ChartView({
                                 <img
                                   src={game.coverImage}
                                   alt={title}
+                                  loading="lazy"
                                   style={{ objectPosition: game.coverPosition }}
                                   className="h-10 w-[72px] rounded-lg object-cover border border-slate-200/80 transition group-hover:scale-[1.03]"
                                 />

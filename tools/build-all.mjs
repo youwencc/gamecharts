@@ -31,4 +31,9 @@ execSync("npx next build", {
 cpSync(join(ROOT, EN), join(ROOT, "out/en"), { recursive: true });
 if (!existsSync(join(ROOT, "out/en/index.html")))
   throw new Error("en mirror missing out/en/index.html");
+
+// 3) Compress images in out/ (covers 640px / shots 1280px) before deploy.
+//    public/ originals stay untouched; big RAWG downloads never ship as-is.
+execSync("node tools/optimize-images.mjs", { stdio: "inherit", cwd: ROOT });
+
 console.log("done: out/ (zh root) + out/en/ (en mirror)");
