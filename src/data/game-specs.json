@@ -4385,5 +4385,21 @@
       "storage": "DirectX 9.0c Compliant Card"
     },
     "recommended": null
+  },
+  "elden-ring": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "12 GB RAM",
+      "gpu": "NVIDIA GEFORCE GTX 1060 3 GB or AMD RADEON RX 580 4 GB",
+      "storage": "60 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10/11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GEFORCE GTX 1070 8 GB or AMD RADEON RX VEGA 56 8 GB",
+      "storage": "60 GB available space"
+    }
   }
 }

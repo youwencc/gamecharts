@@ -1277,7 +1277,7 @@
     "releaseYear": 2025,
     "developer": "Warhorse Studios",
     "publisher": "Deep Silver",
-    "rawgRating": 4.34,
+    "rawgRating": 4.35,
     "metacritic": 90,
     "steamPositivePct": 94,
     "steamCcu": 48600,
@@ -35580,7 +35580,12 @@
       "demo",
       "zelda"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/the-legend-of-zelda-collectors-edition-2536894.jpg",
+      "/images/screenshots/the-legend-of-zelda-collectors-edition-3290865.jpg",
+      "/images/screenshots/the-legend-of-zelda-collectors-edition-3290866.jpg",
+      "/images/screenshots/the-legend-of-zelda-collectors-edition-3290867.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 95,
@@ -35593,5 +35598,73 @@
     "wishlistCount": 41,
     "createdAt": "2026-12-11T13:53:42.419Z",
     "updatedAt": "2026-12-11T13:53:42.419Z"
+  },
+  {
+    "id": 521,
+    "slug": "elden-ring",
+    "titleZh": "Elden Ring",
+    "titleEn": "Elden Ring",
+    "coverImage": "/images/covers/elden-ring.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2022-02-25",
+    "releaseYear": 2022,
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco Entertainment",
+    "rawgRating": 4.38,
+    "metacritic": 95,
+    "steamPositivePct": 88,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Elden Ring》于 2022-02-25 发售，动作冒险、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 4.38/5（8243 人收藏，1508 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.38/5，Metacritic 95。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.38/5（1508 条评分）",
+      "Metacritic 媒体均分 95",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Atmospheric",
+      "Great Soundtrack",
+      "RPG",
+      "Co-op"
+    ],
+    "screenshotsJson": [],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 95,
+      "visuals": 93,
+      "story": 91,
+      "replayability": 92,
+      "audio": 93,
+      "value": 94
+    },
+    "wishlistCount": 8243,
+    "createdAt": "2026-12-11T22:12:30.527Z",
+    "updatedAt": "2026-12-11T22:12:30.527Z"
   }
 ]
