@@ -93,6 +93,11 @@ jobs:
       - name: Backfill real prices + PC specs (CheapShark / Steam)
         run: node tools/backfill-prices-specs.mjs
 
+      - name: Backfill gameplay screenshots (RAWG short_screenshots)
+        env:
+          RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
+        run: node tools/backfill-screenshots.mjs
+
       - name: Backfill real covers (Steam library art)
         run: node tools/backfill-covers.mjs
 
@@ -100,15 +105,13 @@ jobs:
         run: |
           git config user.name "data-bot"
           git config user.email "bot@gamecharts.cc"
-          git add -A src/data public/images/covers
+          git add -A src/data public/images/covers public/images/screenshots
           git diff --cached --quiet || git commit -m "chore(data): weekly RAWG refresh"
           git pull --rebase origin master
           git push
 
-      - name: Build static site
-        run: |
-          node tools/gen-search-index.mjs
-          npm run build
+      - name: Build static site (zh + /en mirror)
+        run: node tools/build-all.mjs
 
       - name: Deploy to Cloudflare Pages
         env:

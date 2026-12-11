@@ -1,4 +1,5 @@
 import React from "react";
+import { canonicalPath } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -113,7 +114,7 @@ export async function generateMetadata({
       game.developer,
       ...game.genresZhJson.slice(0, 3),
     ],
-    alternates: { canonical: `/games/${slug}` },
+    alternates: { canonical: canonicalPath(`/games/${slug}`) },
     openGraph: {
       title: `${game.titleZh} — ${game.titleEn} | 全球游戏排行榜 gamecharts`,
       description: game.editorialVerdict,
@@ -204,7 +205,7 @@ export default async function GameDetailPage({
 
         <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xs">
           <div className="grid grid-cols-1 lg:grid-cols-12">
-              <div className="relative aspect-[16/9] lg:col-span-4 lg:aspect-auto bg-slate-100">
+              <div className="relative aspect-[16/9] lg:col-span-5 lg:aspect-auto bg-slate-100">
                 <img
                 src={game.coverImage}
                   alt={title}
@@ -367,6 +368,37 @@ export default async function GameDetailPage({
             </div>
           </div>
         </section>
+
+        {(game.screenshotsJson || []).length > 0 && (
+          <section className="mt-7">
+            <div className="mb-3 flex items-center justify-between">
+              <h2 className="text-base font-bold text-slate-900">
+                {isEn ? "Gameplay Screenshots" : "游戏实况截图"}
+              </h2>
+              <span className="text-[11px] text-slate-400 tabular-nums">
+                {(game.screenshotsJson || []).length}
+              </span>
+            </div>
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {game.screenshotsJson.map((src, i) => (
+                <a
+                  key={src}
+                  href={src}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group block overflow-hidden rounded-xl border border-slate-200 bg-slate-100 shadow-2xs transition hover:border-indigo-300 hover:shadow-sm"
+                >
+                  <img
+                    src={src}
+                    alt={`${title} ${isEn ? "screenshot" : "实况截图"} ${i + 1}`}
+                    loading="lazy"
+                    className="aspect-video w-full object-cover transition group-hover:scale-[1.03]"
+                  />
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
 
         <div className="mt-7 grid grid-cols-1 gap-6 lg:grid-cols-12">
           <div className="space-y-6 lg:col-span-8">

@@ -1,4 +1,5 @@
 import React from "react";
+import { canonicalPath } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getAllChartsWithPreview } from "@/lib/queries";
@@ -8,7 +9,7 @@ import { cadenceLoc, chartSubtitleLoc, chartTitleLoc, gameTitleLoc } from "@/lib
 import { Calendar, Flame, Gamepad2, Monitor, Trophy } from "lucide-react";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/charts" },
+  alternates: { canonical: canonicalPath("/charts") },
   title: "全球游戏榜单总览 | All Game Charts",
   description:
     "浏览 gamecharts.cc 全部结构化游戏排行榜：全球 Top 100、新游排行榜 100、Steam 在线人数榜、年度榜单（2024–2026）、分类型榜与分平台必玩榜。",

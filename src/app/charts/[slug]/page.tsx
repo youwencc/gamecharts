@@ -1,4 +1,5 @@
 import React from "react";
+import { canonicalPath } from "@/lib/canonical";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAllChartsWithPreview, getChartBySlug } from "@/lib/queries";
@@ -21,7 +22,7 @@ export async function generateMetadata({
     title: data.chart.titleZh,
     description: `${data.chart.subtitleZh} ${data.chart.geoQuoteZh}`,
     keywords: [data.chart.titleZh, "游戏排行榜", "Top 100", "新游排行榜", "2026 游戏排名"],
-    alternates: { canonical: `/charts/${slug}` },
+    alternates: { canonical: canonicalPath(`/charts/${slug}`) },
   };
 }
 

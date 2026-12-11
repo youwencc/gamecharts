@@ -1,11 +1,12 @@
 import React from "react";
+import { canonicalPath } from "@/lib/canonical";
 import type { Metadata } from "next";
 import { getAllGamesWithBestDeal } from "@/lib/queries";
 import { getServerLocale } from "@/lib/i18n-server";
 import { GameCatalogClient } from "@/components/GameCatalogClient";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/games" },
+  alternates: { canonical: canonicalPath("/games") },
   title: "全球游戏库 | Games Library",
   description:
     "检索全部收录的 PC、PS5、Xbox 与 Switch 2 高分游戏，支持按类型、平台、发售年份、近 90 天新游与历史最低价多维筛选。",

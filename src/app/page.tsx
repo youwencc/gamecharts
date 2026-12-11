@@ -1,4 +1,5 @@
 import React from "react";
+import { canonicalPath } from "@/lib/canonical";
 import Link from "next/link";
 import { getHomePageData } from "@/lib/queries";
 import { getServerLocale } from "@/lib/i18n-server";
@@ -26,12 +27,22 @@ import {
 import { buildWebsiteJsonLd } from "@/lib/schema-org";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = {
-  title: "全球游戏排行榜 Top 100 · 新游100 · 今日史低比价 | gamecharts",
-  description:
-    "聚合 RAWG、Metacritic 与 Steam 数据的全球游戏排行榜：Top 100 总榜、近 90 天新游黑马榜、每日多商店史低比价与游戏对比工具，排序口径全程公开。",
-  alternates: { canonical: "/" },
-};
+export const metadata: Metadata = (() => {
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  return isEn
+    ? {
+        title: "Global Game Charts Top 100 · New Releases 100 · Price Tracker | gamecharts",
+        description:
+          "Global video game rankings built on RAWG, Metacritic and Steam data: Top 100 overall, New Releases 100 (rolling 12 months), daily multi-store all-time-low price comparison and head-to-head game comparison tools. Ranking criteria are published in full.",
+        alternates: { canonical: canonicalPath("/") },
+      }
+    : {
+        title: "全球游戏排行榜 Top 100 · 新游100 · 今日史低比价 | gamecharts",
+        description:
+          "聚合 RAWG、Metacritic 与 Steam 数据的全球游戏排行榜：Top 100 总榜、近 90 天新游黑马榜、每日多商店史低比价与游戏对比工具，排序口径全程公开。",
+        alternates: { canonical: canonicalPath("/") },
+      };
+})();
 import { HeroTop10Carousel } from "@/components/HeroTop10Carousel";
 import { WatchlistButton } from "@/components/WatchlistButton";
 import {

@@ -37,6 +37,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const GAMES_JSON = join(ROOT, "src", "data", "games.json");
 const IMPORTED_JSON = join(ROOT, "src", "data", "rawg-imported-ids.json");
 const COVERS_DIR = join(ROOT, "public", "images", "covers");
+const SHOTS_DIR = join(ROOT, "public", "images", "screenshots");
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes("--dry-run");
@@ -170,6 +171,7 @@ function buildRow(detail, existingGames, ts) {
     genresZhJson: genreZh,
     platformsJson: platforms,
     tagsJson: (detail.tags || []).slice(0, 8).map((t) => t.name),
+    screenshotsJson: (detail.short_screenshots || []).slice(1, 5).map((s) => `/images/screenshots/${slug}-${s.id}.jpg`),
     playtimeHours: 30,
     scoresRadarJson: {
       gameplay: base,
@@ -196,6 +198,15 @@ async function downloadCover(url, destFile) {
   if (!res.ok) throw new Error(`cover HTTP ${res.status}`);
   const buf = Buffer.from(await res.arrayBuffer());
   if (buf.length < 5000) throw new Error(`cover too small (${buf.length}B)`);
+  writeFileSync(destFile, buf);
+  return buf.length;
+}
+
+async function downloadScreenshot(url, destFile) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`screenshot HTTP ${res.status}`);
+  const buf = Buffer.from(await res.arrayBuffer());
+  if (buf.length < 8000) throw new Error(`screenshot too small (${buf.length}B)`);
   writeFileSync(destFile, buf);
   return buf.length;
 }
@@ -235,7 +246,10 @@ async function main() {
   console.log(
     `expand-catalog: current=${games.length} target=+${COUNT} order=${ORDER} min-meta=${MIN_META} | mode=${DRY_RUN ? "DRY-RUN" : "APPLY"}`
   );
-  if (!DRY_RUN) mkdirSync(COVERS_DIR, { recursive: true });
+  if (!DRY_RUN) {
+    mkdirSync(COVERS_DIR, { recursive: true });
+    mkdirSync(SHOTS_DIR, { recursive: true });
+  }
 
   const ts = new Date().toISOString();
   let added = 0, failed = 0, scanned = 0, page = 1;
@@ -289,6 +303,26 @@ async function main() {
           }
         } else {
           row.coverImage = fallbackCover(games, row.genresJson);
+        }
+
+        // Gameplay screenshots: download up to 4 RAWG short_screenshots
+        // (index 0 = cover art duplicate, skip it) into SHOTS_DIR.
+        let shotBytes = 0;
+        const shots = (detail.short_screenshots || []).slice(1, 5);
+        for (const s of shots) {
+          if (DRY_RUN) break;
+          try {
+            shotBytes += await downloadScreenshot(
+              s.image,
+              join(SHOTS_DIR, `${row.slug}-${s.id}.jpg`)
+            );
+            await sleep(300);
+          } catch (err) {
+            // Drop failed shots so pages never render broken images.
+            row.screenshotsJson = row.screenshotsJson.filter(
+              (p) => p !== `/images/screenshots/${row.slug}-${s.id}.jpg`
+            );
+          }
         }
 
         games.push(row);

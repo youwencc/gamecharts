@@ -1,11 +1,12 @@
 import React from "react";
+import { canonicalPath } from "@/lib/canonical";
 import type { Metadata } from "next";
 import { getAllGamesWithBestDeal } from "@/lib/queries";
 import { getServerLocale } from "@/lib/i18n-server";
 import { CompareToolClient } from "@/components/CompareToolClient";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/tools/compare" },
+  alternates: { canonical: canonicalPath("/tools/compare") },
   title: "两游戏对比工具 | Compare Two Games",
   description: "并排对比两款热门 PC 或主机游戏的评分、Steam 在线热度、史低折扣与六维雷达图。",
 };

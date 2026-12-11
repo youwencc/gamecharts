@@ -1,11 +1,12 @@
 import React from "react";
+import { canonicalPath } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getServerLocale } from "@/lib/i18n-server";
 import { ArrowRight, Scale, Shuffle } from "lucide-react";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/tools" },
+  alternates: { canonical: canonicalPath("/tools") },
   title: "实用玩家工具 | Player Tools",
   description: "随机游戏推荐与两游戏深度对比工具。",
 };

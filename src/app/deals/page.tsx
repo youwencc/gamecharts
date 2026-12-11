@@ -1,4 +1,5 @@
 import React from "react";
+import { canonicalPath } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getDealsWithGames } from "@/lib/queries";
@@ -9,7 +10,7 @@ import { DealsTableClient } from "@/components/DealsTableClient";
 import { Flame } from "lucide-react";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/deals" },
+  alternates: { canonical: canonicalPath("/deals") },
   title: "游戏史低优惠中心 | Game Deals Hub",
   description:
     "每日追踪 Steam、Fanatical、CDKeys、Humble Bundle、Green Man Gaming 与 Epic Games 正版历史最低价。",

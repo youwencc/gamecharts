@@ -1,4 +1,5 @@
 import React from "react";
+import { canonicalPath } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getServerLocale } from "@/lib/i18n-server";
@@ -6,7 +7,7 @@ import { DATA_SNAPSHOT_DATE } from "@/lib/constants";
 import { Database, Scale, ShieldCheck, Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/about" },
+  alternates: { canonical: canonicalPath("/about") },
   title: "关于与口径说明 | About & Methodology",
   description:
     "gamecharts.cc 榜单排序算法、New 100 黑马公式、多源数据管线及联盟链接披露。",

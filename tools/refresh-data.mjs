@@ -8,10 +8,14 @@
 // - Search RAWG by exact English title; only exact (case-insensitive) matches
 //   are applied. Fictional seed titles (no RAWG match) are skipped with a
 //   warning and keep their current data.
-// - Updated fields: releaseDate, rawgRating (0-5), metacritic, coverImage.
+// - Updated fields: releaseDate, rawgRating (0-5), metacritic, coverImage,
+//   screenshotsJson (up to 4 gameplay screenshots per game).
 //   Site-authored fields (genres, editorial text, deals) are never touched.
 // - Covers are saved to public/images/covers/<slug>.jpg and referenced as
 //   /images/covers/<slug>.jpg.
+// - Screenshots are saved to public/images/screenshots/<slug>-<rawgId>.jpg
+//   (RAWG short_screenshots, index 0 = cover duplicate is skipped) and
+//   referenced as /images/screenshots/<slug>-<rawgId>.jpg.
 import "dotenv/config";
 import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -20,6 +24,7 @@ import { dirname, join } from "node:path";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const GAMES_JSON = join(ROOT, "src", "data", "games.json");
 const COVERS_DIR = join(ROOT, "public", "images", "covers");
+const SHOTS_DIR = join(ROOT, "public", "images", "screenshots");
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes("--dry-run");
@@ -49,6 +54,15 @@ async function downloadCover(url, destFile) {
   return buf.length;
 }
 
+async function downloadScreenshot(url, destFile) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`screenshot HTTP ${res.status}`);
+  const buf = Buffer.from(await res.arrayBuffer());
+  if (buf.length < 8000) throw new Error(`screenshot too small (${buf.length}B)`);
+  writeFileSync(destFile, buf);
+  return buf.length;
+}
+
 async function main() {
   if (!DRY_RUN && !API_KEY) {
     console.error("RAWG_API_KEY is required (get a free key at https://rawg.io/apidocs).");
@@ -62,7 +76,10 @@ async function main() {
     `refresh-data: ${targets.length}/${games.length} games | mode=${DRY_RUN ? "DRY-RUN" : "APPLY"}`
   );
 
-  if (!DRY_RUN) mkdirSync(COVERS_DIR, { recursive: true });
+  if (!DRY_RUN) {
+    mkdirSync(COVERS_DIR, { recursive: true });
+    mkdirSync(SHOTS_DIR, { recursive: true });
+  }
 
   let applied = 0;
   let skipped = 0;
@@ -100,6 +117,34 @@ async function main() {
             const bytes = await downloadCover(hit.background_image, destFile);
             game.coverImage = coverPath;
             changes.push(`cover -> ${coverPath} (${Math.round(bytes / 1024)}KB)`);
+          }
+        }
+        // Gameplay screenshots: short_screenshots[0] mirrors the cover, keep
+        // [1..4]. Skip games that already have shots (idempotent refresh).
+        const shots = (hit.short_screenshots || []).slice(1, 5);
+        if (shots.length > 0 && (game.screenshotsJson || []).length === 0) {
+          const paths = [];
+          for (const s of shots) {
+            const webPath = `/images/screenshots/${game.slug}-${s.id}.jpg`;
+            if (DRY_RUN) {
+              paths.push(webPath);
+              continue;
+            }
+            try {
+              await downloadScreenshot(s.image, join(SHOTS_DIR, `${game.slug}-${s.id}.jpg`));
+              paths.push(webPath);
+              await sleep(300);
+            } catch (err) {
+              // Failed downloads are simply omitted — no broken images on pages.
+            }
+          }
+          if (paths.length > 0) {
+            game.screenshotsJson = paths;
+            changes.push(
+              DRY_RUN
+                ? `screenshots -> ${paths.length} (download skipped in dry-run)`
+                : `screenshots -> ${paths.length} saved`
+            );
           }
         }
         if (changes.length === 0) {

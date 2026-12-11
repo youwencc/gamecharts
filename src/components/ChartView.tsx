@@ -55,6 +55,7 @@ interface ChartViewProps {
   isNew100?: boolean;
   isSteamChart?: boolean;
   isUpcomingChart?: boolean;
+  chartHeadingOverride?: { title: string; subtitle: string };
 }
 
 export function ChartView({
@@ -64,6 +65,7 @@ export function ChartView({
   isNew100 = false,
   isSteamChart = false,
   isUpcomingChart = false,
+  chartHeadingOverride,
 }: ChartViewProps) {
   const { locale, openShareCard, notify } = useApp();
   const isEn = locale === "en";
@@ -191,15 +193,17 @@ export function ChartView({
           {isNew100 && (
             <span className="inline-flex items-center gap-1 rounded-full bg-rose-50 px-2.5 py-1 font-semibold text-rose-700">
               <Flame className="h-3 w-3" />
-              {isEn ? "Signature Weekly · ≤90-Day Movers" : "差异化周更 · 发售 ≤90 天黑马窗口"}
+              {isEn ? "Signature Weekly · ≤12-Month New Releases" : "差异化周更 · 近一年新游黑马窗口"}
             </span>
           )}
         </div>
 
         <h1 className="mt-3 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
-          {cTitle}
+          {chartHeadingOverride?.title ?? cTitle}
         </h1>
-        <p className="mt-1.5 max-w-3xl text-sm leading-6 text-slate-600">{cSubtitle}</p>
+        <p className="mt-1.5 max-w-3xl text-sm leading-6 text-slate-600">
+          {chartHeadingOverride?.subtitle ?? cSubtitle}
+        </p>
 
         <div className="mt-4 flex items-start gap-2 rounded-xl border border-slate-200/80 bg-slate-50 px-3.5 py-2.5 text-xs leading-5 text-slate-600">
           <Info className="mt-0.5 h-4 w-4 text-indigo-600 shrink-0" />

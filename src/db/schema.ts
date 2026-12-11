@@ -63,6 +63,8 @@ export const games = pgTable(
     genresZhJson: jsonb("genres_zh_json").$type<string[]>().notNull().default([]),
     platformsJson: jsonb("platforms_json").$type<string[]>().notNull().default([]),
     tagsJson: jsonb("tags_json").$type<string[]>().notNull().default([]),
+    // Gameplay screenshots (local files under /images/screenshots/, RAWG-sourced).
+    screenshotsJson: jsonb("screenshots_json").$type<string[]>().notNull().default([]),
     playtimeHours: integer("playtime_hours").notNull().default(30),
     scoresRadarJson: jsonb("scores_radar_json")
       .$type<ScoresRadar>()

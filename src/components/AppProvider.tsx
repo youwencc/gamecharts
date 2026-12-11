@@ -109,15 +109,19 @@ export function AppProvider({
   const setLocale = useCallback(
     (next: Locale) => {
       if (next === locale) return;
-      setLocaleState(next);
-      document.cookie = `${LOCALE_COOKIE}=${next}; path=/; max-age=31536000; samesite=lax`;
-      document.documentElement.lang = next === "en" ? "en" : "zh-CN";
-      notify(next === "en" ? "Switched language to English" : "已切换为简体中文", "info");
-      startTransition(() => {
-        router.refresh();
-      });
+      // Locale lives in the URL directory (/en/ mirror), not cookies — each
+      // language is a distinct crawlable URL set. Navigate to the counterpart.
+      const raw = window.location.pathname;
+      const targetPrefix = next === "en" ? "/en" : "";
+      let rest = raw;
+      if (locale === "en") rest = raw.replace(/^\/en/, "") || "/";
+      let target = `${targetPrefix}${rest}`;
+      if (target.endsWith("/index.html")) target = target.slice(0, -"/index.html".length) || "/";
+      window.location.href = target.endsWith(".html")
+        ? target
+        : `${targetPrefix}${rest.replace(/\/$/, "") || ""}.html`.replace("//", "/");
     },
-    [locale, notify, router]
+    [locale]
   );
 
   const toggleLocale = useCallback(() => {

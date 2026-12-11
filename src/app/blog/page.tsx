@@ -1,4 +1,5 @@
 import React from "react";
+import { canonicalPath } from "@/lib/canonical";
 import type { Metadata } from "next";
 import { getServerLocale } from "@/lib/i18n-server";
 import type { Locale } from "@/lib/i18n";
@@ -6,7 +7,7 @@ import { getBlogPosts } from "@/lib/queries";
 import { BlogListClient } from "@/components/BlogListClient";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/blog" },
+  alternates: { canonical: canonicalPath("/blog") },
   title: "编辑专栏 | Editorial Blog",
   description:
     "周更原创游戏专栏：年度十大游戏数据复盘、New 100 黑马爬升趋势解读，以及理性选购的「A vs B 值不值」硬核对比。",

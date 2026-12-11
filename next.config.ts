@@ -1,8 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Pure static export for Cloudflare Pages (out/ directory).
+  // Pure static export for Cloudflare Pages. build-all.mjs redirects the en
+  // build to its own stage dir via NEXT_EXPORT_STAGE (output: "export" stays).
+  ...(process.env.NEXT_EXPORT_STAGE ? { distDir: process.env.NEXT_EXPORT_STAGE } : {}),
   output: "export",
+  // /en/ mirror build: Next prefixes every Link + asset with /en automatically.
+  basePath: process.env.NEXT_PUBLIC_BASE_PATH || "",
   images: {
     unoptimized: true,
   },

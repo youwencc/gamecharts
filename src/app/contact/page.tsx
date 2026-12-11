@@ -1,11 +1,12 @@
 import React from "react";
+import { canonicalPath } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getServerLocale } from "@/lib/i18n-server";
 import { Mail, MessageCircle, Bug, Handshake, Lightbulb, Clock } from "lucide-react";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/contact" },
+  alternates: { canonical: canonicalPath("/contact") },
   title: "联系我们 | Contact",
   description:
     "联系 gamecharts.cc：数据纠错、商务合作、功能建议。QQ 2591735711 / 邮箱 2591735711@qq.com / 微信 e259800。",
