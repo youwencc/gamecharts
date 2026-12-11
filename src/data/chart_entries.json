@@ -3621,7 +3621,7 @@
   {
     "id": "2-r4",
     "chartId": 2,
-    "gameId": 16,
+    "gameId": 15,
     "rank": 4,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3629,7 +3629,7 @@
   {
     "id": "2-r5",
     "chartId": 2,
-    "gameId": 15,
+    "gameId": 16,
     "rank": 5,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3645,7 +3645,7 @@
   {
     "id": "2-r7",
     "chartId": 2,
-    "gameId": 373,
+    "gameId": 39,
     "rank": 7,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3653,7 +3653,7 @@
   {
     "id": "2-r8",
     "chartId": 2,
-    "gameId": 39,
+    "gameId": 373,
     "rank": 8,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3693,7 +3693,7 @@
   {
     "id": "2-r13",
     "chartId": 2,
-    "gameId": 8,
+    "gameId": 41,
     "rank": 13,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3701,7 +3701,7 @@
   {
     "id": "2-r14",
     "chartId": 2,
-    "gameId": 41,
+    "gameId": 8,
     "rank": 14,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3709,7 +3709,7 @@
   {
     "id": "2-r15",
     "chartId": 2,
-    "gameId": 40,
+    "gameId": 20,
     "rank": 15,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3717,7 +3717,7 @@
   {
     "id": "2-r16",
     "chartId": 2,
-    "gameId": 20,
+    "gameId": 40,
     "rank": 16,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3741,7 +3741,7 @@
   {
     "id": "2-r19",
     "chartId": 2,
-    "gameId": 11,
+    "gameId": 42,
     "rank": 19,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3749,7 +3749,7 @@
   {
     "id": "2-r20",
     "chartId": 2,
-    "gameId": 12,
+    "gameId": 378,
     "rank": 20,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3757,7 +3757,7 @@
   {
     "id": "2-r21",
     "chartId": 2,
-    "gameId": 42,
+    "gameId": 374,
     "rank": 21,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3765,7 +3765,7 @@
   {
     "id": "2-r22",
     "chartId": 2,
-    "gameId": 378,
+    "gameId": 376,
     "rank": 22,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3773,7 +3773,7 @@
   {
     "id": "2-r23",
     "chartId": 2,
-    "gameId": 19,
+    "gameId": 368,
     "rank": 23,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3781,7 +3781,7 @@
   {
     "id": "2-r24",
     "chartId": 2,
-    "gameId": 374,
+    "gameId": 371,
     "rank": 24,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3789,7 +3789,7 @@
   {
     "id": "2-r25",
     "chartId": 2,
-    "gameId": 376,
+    "gameId": 372,
     "rank": 25,
     "noteZh": "",
     "updatedAt": "2026-12-11"
@@ -3797,32 +3797,192 @@
   {
     "id": "2-r26",
     "chartId": 2,
-    "gameId": 368,
+    "gameId": 375,
     "rank": 26,
     "noteZh": "",
     "updatedAt": "2026-12-11"
   },
   {
-    "id": "2-r27",
-    "chartId": 2,
+    "id": "23-r1",
+    "chartId": 23,
+    "gameId": 369,
+    "rank": 1,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r2",
+    "chartId": 23,
+    "gameId": 7,
+    "rank": 2,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r3",
+    "chartId": 23,
+    "gameId": 43,
+    "rank": 3,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r4",
+    "chartId": 23,
+    "gameId": 16,
+    "rank": 4,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r5",
+    "chartId": 23,
+    "gameId": 15,
+    "rank": 5,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r6",
+    "chartId": 23,
+    "gameId": 373,
+    "rank": 6,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r7",
+    "chartId": 23,
+    "gameId": 18,
+    "rank": 7,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r8",
+    "chartId": 23,
+    "gameId": 24,
+    "rank": 8,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r9",
+    "chartId": 23,
+    "gameId": 370,
+    "rank": 9,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r10",
+    "chartId": 23,
+    "gameId": 46,
+    "rank": 10,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r11",
+    "chartId": 23,
+    "gameId": 17,
+    "rank": 11,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r12",
+    "chartId": 23,
+    "gameId": 39,
+    "rank": 12,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r13",
+    "chartId": 23,
+    "gameId": 41,
+    "rank": 13,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r14",
+    "chartId": 23,
+    "gameId": 40,
+    "rank": 14,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r15",
+    "chartId": 23,
+    "gameId": 20,
+    "rank": 15,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r16",
+    "chartId": 23,
+    "gameId": 377,
+    "rank": 16,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r17",
+    "chartId": 23,
+    "gameId": 378,
+    "rank": 17,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r18",
+    "chartId": 23,
+    "gameId": 374,
+    "rank": 18,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r19",
+    "chartId": 23,
+    "gameId": 376,
+    "rank": 19,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r20",
+    "chartId": 23,
+    "gameId": 368,
+    "rank": 20,
+    "noteZh": "",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "23-r21",
+    "chartId": 23,
     "gameId": 371,
-    "rank": 27,
+    "rank": 21,
     "noteZh": "",
     "updatedAt": "2026-12-11"
   },
   {
-    "id": "2-r28",
-    "chartId": 2,
+    "id": "23-r22",
+    "chartId": 23,
     "gameId": 372,
-    "rank": 28,
+    "rank": 22,
     "noteZh": "",
     "updatedAt": "2026-12-11"
   },
   {
-    "id": "2-r29",
-    "chartId": 2,
+    "id": "23-r23",
+    "chartId": 23,
     "gameId": 375,
-    "rank": 29,
+    "rank": 23,
     "noteZh": "",
     "updatedAt": "2026-12-11"
   },

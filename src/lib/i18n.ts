@@ -233,7 +233,9 @@ export function chartTitleLoc(
     case "top-100":
       return compact ? "Global Top 100" : "Global Top 100 Games Chart";
     case "new-100":
-      return compact ? "New Releases 100" : "New Releases Top 100 (90-Day Movers)";
+      return compact ? "New Releases 100" : "New Releases Top 100 (Past 12 Months)";
+    case "latest-90":
+      return compact ? "Latest 90 Days" : "Latest 90-Day New Releases Chart";
     case "steam":
       return compact ? "Steam Live CCU" : "Steam Most-Played Live Chart";
     case "new":
@@ -296,7 +298,10 @@ export function chartMethodologyLoc(
 ): string {
   if (locale === "zh") return chart.methodologyZh;
   if (chart.slug === "new-100") {
-    return "Restricted strictly to games released ≤90 days ago (2026-09-11 to 2026-12-10), weighted 60% RAWG Rating + 40% 30-Day Velocity. Rebuilt every Monday; graduated titles roll automatically into their annual chart pool.";
+    return "Restricted to games released within the past 365 days (rolling window), weighted 60% RAWG Rating + 40% 30-Day Velocity. Rebuilt every Monday; use the release-window filter to slice the last 30/90/180/270 days.";
+  }
+  if (chart.slug === "latest-90") {
+    return "Fresh releases from the last 90 days only, ranked purely by multi-source scores (Metacritic + RAWG + Steam review ratio). The fastest way to see what launched hot this quarter.";
   }
   if (chart.slug === "top-100") {
     return "Weighted 40% RAWG community score + 35% Metacritic average + 25% long-tail Steam concurrency and positive review ratio. Independently recalculated every Monday with zero paid placements.";

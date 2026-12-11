@@ -72,6 +72,7 @@ export function ChartView({
   const [platform, setPlatform] = useState("all");
   const [genre, setGenre] = useState("all");
   const [atlOnly, setAtlOnly] = useState(false);
+  const [releaseWindow, setReleaseWindow] = useState<"all" | "30" | "90" | "180" | "270">("all");
   const [sortBy, setSortBy] = useState<
     "rank" | "score" | "ccu" | "growth" | "price" | "discount"
   >("rank");
@@ -101,6 +102,10 @@ export function ChartView({
       if (platform !== "all" && !e.game.platformsJson.includes(platform)) return false;
       if (genre !== "all" && !e.game.genresJson.includes(genre)) return false;
       if (atlOnly && !e.bestDeal?.isHistoricalLow) return false;
+      if (isNew100 && releaseWindow !== "all" && e.game.releaseDate) {
+        const days = (Date.now() - new Date(e.game.releaseDate).getTime()) / 86400000;
+        if (days > Number(releaseWindow)) return false;
+      }
       return true;
     });
 
@@ -117,7 +122,7 @@ export function ChartView({
       });
     }
     return list;
-  }, [atlOnly, entries, genre, platform, search, sortBy]);
+  }, [atlOnly, entries, genre, isNew100, platform, releaseWindow, search, sortBy]);
 
   const maxCcu = useMemo(
     () => Math.max(1, ...entries.map((e) => e.game.steamCcu)),
@@ -276,6 +281,21 @@ export function ChartView({
           >
             {isEn ? "All-Time Lows Only" : "仅看史低"}
           </button>
+
+          {isNew100 && (
+            <select
+              value={releaseWindow}
+              onChange={(e) => setReleaseWindow(e.target.value as typeof releaseWindow)}
+              aria-label={isEn ? "Filter by release window" : "按发售时间筛选"}
+              className="h-8 rounded-lg border border-slate-200 bg-white px-2.5 text-xs font-medium text-slate-700 focus:border-indigo-500 focus:outline-none"
+            >
+              <option value="all">{isEn ? "Past 12 Months" : "近一年全部"}</option>
+              <option value="30">{isEn ? "Last 30 Days" : "近 30 天"}</option>
+              <option value="90">{isEn ? "Last 90 Days" : "近 90 天"}</option>
+              <option value="180">{isEn ? "Last 180 Days" : "近 180 天"}</option>
+              <option value="270">{isEn ? "Last 270 Days" : "近 270 天"}</option>
+            </select>
+          )}
         </div>
 
         <div className="flex items-center gap-2 shrink-0">

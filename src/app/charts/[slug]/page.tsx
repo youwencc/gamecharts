@@ -53,7 +53,7 @@ export default async function DynamicChartPage({
         chart={data.chart}
         entries={data.entries}
         relatedCharts={related}
-        isNew100={slug === "new-100"}
+        isNew100={slug === "new-100" || slug === "latest-90"}
         isSteamChart={slug === "steam"}
         isUpcomingChart={slug === "upcoming"}
       />

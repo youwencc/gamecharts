@@ -24,10 +24,17 @@ const ranked = games
 // top-100: global best regardless of date (exclude future releases)
 const top100 = ranked.filter((x) => !x.g.releaseDate || daysAgo(x.g.releaseDate) > 0).slice(0, 100);
 
-// new-100: released within 545 days, weighted toward recency
+// new-100: released within 365 days, weighted toward recency
 const news = games
-  .filter((g) => g.releaseDate && daysAgo(g.releaseDate) > 0 && daysAgo(g.releaseDate) < 545)
-  .map((g) => ({ g, s: score(g) * (1 + 0.45 * (1 - daysAgo(g.releaseDate) / 545)) }))
+  .filter((g) => g.releaseDate && daysAgo(g.releaseDate) > 0 && daysAgo(g.releaseDate) < 365)
+  .map((g) => ({ g, s: score(g) * (1 + 0.45 * (1 - daysAgo(g.releaseDate) / 365)) }))
+  .sort((a, b) => b.s - a.s)
+  .slice(0, 100);
+
+// latest-90: released within 90 days, pure quality-buzz score (no recency bias needed — all fresh)
+const latest = games
+  .filter((g) => g.releaseDate && daysAgo(g.releaseDate) > 0 && daysAgo(g.releaseDate) < 90)
+  .map((g) => ({ g, s: score(g) }))
   .sort((a, b) => b.s - a.s)
   .slice(0, 100);
 
@@ -76,6 +83,7 @@ if (!DRY) {
   const before = { top: entries.filter((e) => e.chartId === charts.find((c) => c.slug === "top-100").id).length, neu: entries.filter((e) => e.chartId === charts.find((c) => c.slug === "new-100").id).length };
   syncChart("top-100", top100);
   syncChart("new-100", news);
+  syncChart("latest-90", latest);
   for (const y of yearCharts) syncChart(y, byYear(y));
   for (const gslug of genreCharts) syncChart(`genre-${gslug}`, byGenre(gslug));
   for (const pslug of platformCharts) syncChart(`platform-${pslug}`, byPlatform(pslug));
