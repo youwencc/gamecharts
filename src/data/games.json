@@ -27281,5 +27281,5254 @@
     "wishlistCount": 2098,
     "createdAt": "2026-12-11T06:35:18.969Z",
     "updatedAt": "2026-12-11T06:35:18.969Z"
+  },
+  {
+    "id": 439,
+    "slug": "portal-2",
+    "titleZh": "Portal 2",
+    "titleEn": "Portal 2",
+    "coverImage": "/images/covers/portal-2.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2011-04-18",
+    "releaseYear": 2011,
+    "developer": "Valve Software",
+    "publisher": "Electronic Arts",
+    "rawgRating": 4.57,
+    "metacritic": 95,
+    "steamPositivePct": 91,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Portal 2》于 2011-04-18 发售，射击战术品类作品。RAWG 玩家评分 4.57/5（21001 人收藏，6157 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.57/5，Metacritic 95。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.57/5（6157 条评分）",
+      "Metacritic 媒体均分 95",
+      "射击战术品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "shooter"
+    ],
+    "genresZhJson": [
+      "射击战术"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Co-op"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 95,
+      "visuals": 93,
+      "story": 91,
+      "replayability": 92,
+      "audio": 93,
+      "value": 94
+    },
+    "wishlistCount": 21001,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 440,
+    "slug": "counter-strike-global-offensive",
+    "titleZh": "Counter-Strike: Global Offensive",
+    "titleEn": "Counter-Strike: Global Offensive",
+    "coverImage": "/images/covers/counter-strike-global-offensive.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2012-08-21",
+    "releaseYear": 2012,
+    "developer": "Valve Software",
+    "publisher": "Valve",
+    "rawgRating": 3.57,
+    "metacritic": 81,
+    "steamPositivePct": 71,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Counter-Strike: Global Offensive》于 2012-08-21 发售，射击战术品类作品。RAWG 玩家评分 3.57/5（18401 人收藏，3652 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.57/5，Metacritic 81。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.57/5（3652 条评分）",
+      "Metacritic 媒体均分 81",
+      "射击战术品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "shooter"
+    ],
+    "genresZhJson": [
+      "射击战术"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "steam-trading-cards",
+      "Co-op",
+      "cooperative",
+      "First-Person",
+      "FPS"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 81,
+      "visuals": 79,
+      "story": 77,
+      "replayability": 78,
+      "audio": 79,
+      "value": 80
+    },
+    "wishlistCount": 18401,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 441,
+    "slug": "tomb-raider",
+    "titleZh": "Tomb Raider",
+    "titleEn": "Tomb Raider",
+    "coverImage": "/images/covers/tomb-raider.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2013-03-05",
+    "releaseYear": 2013,
+    "developer": "Crystal Dynamics",
+    "publisher": "Square Enix",
+    "rawgRating": 4.06,
+    "metacritic": 86,
+    "steamPositivePct": 81,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Tomb Raider》于 2013-03-05 发售，动作冒险品类作品。RAWG 玩家评分 4.06/5（17889 人收藏，4122 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.06/5，Metacritic 86。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.06/5（4122 条评分）",
+      "Metacritic 媒体均分 86",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action"
+    ],
+    "genresZhJson": [
+      "动作冒险"
+    ],
+    "platformsJson": [
+      "playstation",
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Multiplayer",
+      "Full controller support",
+      "Atmospheric",
+      "RPG",
+      "Third Person",
+      "Exploration",
+      "Classic"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 86,
+      "visuals": 84,
+      "story": 82,
+      "replayability": 83,
+      "audio": 84,
+      "value": 85
+    },
+    "wishlistCount": 17889,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 442,
+    "slug": "life-is-strange-episode-1-2",
+    "titleZh": "Life is Strange",
+    "titleEn": "Life is Strange",
+    "coverImage": "/images/covers/life-is-strange-episode-1-2.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2015-01-29",
+    "releaseYear": 2015,
+    "developer": "DONTNOD Entertainment",
+    "publisher": "Square Enix",
+    "rawgRating": 4.12,
+    "metacritic": 83,
+    "steamPositivePct": 82,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Life is Strange》于 2015-01-29 发售，叙事冒险品类作品。RAWG 玩家评分 4.12/5（15968 人收藏，3793 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.12/5，Metacritic 83。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.12/5（3793 条评分）",
+      "Metacritic 媒体均分 83",
+      "叙事冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "adventure"
+    ],
+    "genresZhJson": [
+      "叙事冒险"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Full controller support",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "Story Rich",
+      "Third Person",
+      "Female Protagonist"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 83,
+      "visuals": 81,
+      "story": 79,
+      "replayability": 80,
+      "audio": 81,
+      "value": 82
+    },
+    "wishlistCount": 15968,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 443,
+    "slug": "destiny-2",
+    "titleZh": "Destiny 2",
+    "titleEn": "Destiny 2",
+    "coverImage": "/images/covers/destiny-2.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2017-09-06",
+    "releaseYear": 2017,
+    "developer": "Bungie",
+    "publisher": "Activision Blizzard",
+    "rawgRating": 3.52,
+    "metacritic": 82,
+    "steamPositivePct": 70,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Destiny 2》于 2017-09-06 发售，动作冒险、射击战术、开放世界品类作品。RAWG 玩家评分 3.52/5（14603 人收藏，2676 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.52/5，Metacritic 82。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.52/5（2676 条评分）",
+      "Metacritic 媒体均分 82",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "playstation",
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Multiplayer",
+      "Full controller support",
+      "Atmospheric",
+      "Great Soundtrack",
+      "Co-op",
+      "Open World",
+      "cooperative"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 82,
+      "visuals": 80,
+      "story": 78,
+      "replayability": 79,
+      "audio": 80,
+      "value": 81
+    },
+    "wishlistCount": 14603,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 444,
+    "slug": "fallout-4",
+    "titleZh": "Fallout 4",
+    "titleEn": "Fallout 4",
+    "coverImage": "/images/covers/fallout-4.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2015-11-09",
+    "releaseYear": 2015,
+    "developer": "Bethesda Game Studios",
+    "publisher": "Bethesda Softworks",
+    "rawgRating": 3.81,
+    "metacritic": 84,
+    "steamPositivePct": 76,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Fallout 4》于 2015-11-09 发售，动作冒险、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 3.81/5（14366 人收藏，3452 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.81/5，Metacritic 84。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.81/5（3452 条评分）",
+      "Metacritic 媒体均分 84",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "Great Soundtrack",
+      "RPG",
+      "Story Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 84,
+      "visuals": 82,
+      "story": 80,
+      "replayability": 81,
+      "audio": 82,
+      "value": 83
+    },
+    "wishlistCount": 14366,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 445,
+    "slug": "limbo",
+    "titleZh": "Limbo",
+    "titleEn": "Limbo",
+    "coverImage": "/images/covers/limbo.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2010-07-21",
+    "releaseYear": 2010,
+    "developer": "Double Eleven",
+    "publisher": "Microsoft Studios",
+    "rawgRating": 4.14,
+    "metacritic": 88,
+    "steamPositivePct": 83,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Limbo》于 2010-07-21 发售，动作冒险、叙事冒险、独立精品品类作品。RAWG 玩家评分 4.14/5（14190 人收藏，3413 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.14/5，Metacritic 88。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.14/5（3413 条评分）",
+      "Metacritic 媒体均分 88",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure",
+      "indie"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险",
+      "独立精品"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Full controller support",
+      "Atmospheric",
+      "2D",
+      "Horror",
+      "Difficult",
+      "Action-Adventure",
+      "Pixel Graphics"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 88,
+      "visuals": 86,
+      "story": 84,
+      "replayability": 85,
+      "audio": 86,
+      "value": 87
+    },
+    "wishlistCount": 14190,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 446,
+    "slug": "payday-2",
+    "titleZh": "PAYDAY 2",
+    "titleEn": "PAYDAY 2",
+    "coverImage": "/images/covers/payday-2.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2013-08-13",
+    "releaseYear": 2013,
+    "developer": "505 Games",
+    "publisher": "505 Games",
+    "rawgRating": 3.52,
+    "metacritic": 79,
+    "steamPositivePct": 70,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《PAYDAY 2》于 2013-08-13 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 3.52/5（14173 人收藏，2253 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.52/5，Metacritic 79。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.52/5（2253 条评分）",
+      "Metacritic 媒体均分 79",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "Co-op",
+      "cooperative"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 79,
+      "visuals": 77,
+      "story": 75,
+      "replayability": 76,
+      "audio": 77,
+      "value": 78
+    },
+    "wishlistCount": 14173,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 447,
+    "slug": "doom",
+    "titleZh": "DOOM (2016)",
+    "titleEn": "DOOM (2016)",
+    "coverImage": "/images/covers/doom.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2016-05-12",
+    "releaseYear": 2016,
+    "developer": "Bethesda Softworks",
+    "publisher": "Bethesda Softworks",
+    "rawgRating": 4.38,
+    "metacritic": 85,
+    "steamPositivePct": 88,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《DOOM (2016)》于 2016-05-12 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 4.38/5（14102 人收藏，3647 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.38/5，Metacritic 85。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.38/5（3647 条评分）",
+      "Metacritic 媒体均分 85",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Multiplayer",
+      "Atmospheric",
+      "Great Soundtrack",
+      "Co-op",
+      "cooperative",
+      "First-Person",
+      "Sci-fi"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 85,
+      "visuals": 83,
+      "story": 81,
+      "replayability": 82,
+      "audio": 83,
+      "value": 84
+    },
+    "wishlistCount": 14102,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 448,
+    "slug": "terraria",
+    "titleZh": "Terraria",
+    "titleEn": "Terraria",
+    "coverImage": "/images/covers/terraria.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2011-05-16",
+    "releaseYear": 2011,
+    "developer": "Engine Software",
+    "publisher": "505 Games",
+    "rawgRating": 4.08,
+    "metacritic": 81,
+    "steamPositivePct": 82,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Terraria》于 2011-05-16 发售，动作冒险、独立精品、开放世界品类作品。RAWG 玩家评分 4.08/5（13572 人收藏，2486 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.08/5，Metacritic 81。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.08/5（2486 条评分）",
+      "Metacritic 媒体均分 81",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "indie",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "独立精品",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "RPG"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 81,
+      "visuals": 79,
+      "story": 77,
+      "replayability": 78,
+      "audio": 79,
+      "value": 80
+    },
+    "wishlistCount": 13572,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 449,
+    "slug": "grand-theft-auto-iv",
+    "titleZh": "Grand Theft Auto IV",
+    "titleEn": "Grand Theft Auto IV",
+    "coverImage": "/images/covers/grand-theft-auto-iv.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2008-04-29",
+    "releaseYear": 2008,
+    "developer": "Rockstar North",
+    "publisher": "Rockstar Games",
+    "rawgRating": 4.26,
+    "metacritic": 95,
+    "steamPositivePct": 85,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Grand Theft Auto IV》于 2008-04-29 发售，动作冒险、叙事冒险、开放世界品类作品。RAWG 玩家评分 4.26/5（13275 人收藏，3127 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.26/5，Metacritic 95。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.26/5（3127 条评分）",
+      "Metacritic 媒体均分 95",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Multiplayer",
+      "Atmospheric",
+      "Co-op",
+      "Open World",
+      "cooperative",
+      "Third Person",
+      "Partial Controller Support"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 95,
+      "visuals": 93,
+      "story": 91,
+      "replayability": 92,
+      "audio": 93,
+      "value": 94
+    },
+    "wishlistCount": 13275,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 450,
+    "slug": "rocket-league",
+    "titleZh": "Rocket League",
+    "titleEn": "Rocket League",
+    "coverImage": "/images/covers/rocket-league.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2015-07-07",
+    "releaseYear": 2015,
+    "developer": "Psyonix",
+    "publisher": "Psyonix",
+    "rawgRating": 3.93,
+    "metacritic": 86,
+    "steamPositivePct": 79,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Rocket League》于 2015-07-07 发售，竞速驾驶、独立精品品类作品。RAWG 玩家评分 3.93/5（12881 人收藏，2874 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.93/5，Metacritic 86。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.93/5（2874 条评分）",
+      "Metacritic 媒体均分 86",
+      "竞速驾驶品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "racing",
+      "indie"
+    ],
+    "genresZhJson": [
+      "竞速驾驶",
+      "独立精品"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Steam Cloud",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "Co-op"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 86,
+      "visuals": 84,
+      "story": 82,
+      "replayability": 83,
+      "audio": 84,
+      "value": 85
+    },
+    "wishlistCount": 12881,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 451,
+    "slug": "metro-2033",
+    "titleZh": "Metro 2033",
+    "titleEn": "Metro 2033",
+    "coverImage": "/images/covers/metro-2033.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2010-03-16",
+    "releaseYear": 2010,
+    "developer": "4A Games",
+    "publisher": "Deep Silver",
+    "rawgRating": 3.95,
+    "metacritic": 79,
+    "steamPositivePct": 79,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Metro 2033》于 2010-03-16 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 3.95/5（12802 人收藏，2309 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.95/5，Metacritic 79。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.95/5（2309 条评分）",
+      "Metacritic 媒体均分 79",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "Great Soundtrack",
+      "Story Rich",
+      "First-Person"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 79,
+      "visuals": 77,
+      "story": 75,
+      "replayability": 76,
+      "audio": 77,
+      "value": 78
+    },
+    "wishlistCount": 12802,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 452,
+    "slug": "rise-of-the-tomb-raider",
+    "titleZh": "Rise of the Tomb Raider",
+    "titleEn": "Rise of the Tomb Raider",
+    "coverImage": "/images/covers/rise-of-the-tomb-raider.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2015-11-10",
+    "releaseYear": 2015,
+    "developer": "Feral Interactive",
+    "publisher": "Square Enix",
+    "rawgRating": 4.04,
+    "metacritic": 86,
+    "steamPositivePct": 81,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Rise of the Tomb Raider》于 2015-11-10 发售，动作冒险、开放世界品类作品。RAWG 玩家评分 4.04/5（12463 人收藏，2826 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.04/5，Metacritic 86。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.04/5（2826 条评分）",
+      "Metacritic 媒体均分 86",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "RPG"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 86,
+      "visuals": 84,
+      "story": 82,
+      "replayability": 83,
+      "audio": 84,
+      "value": 85
+    },
+    "wishlistCount": 12463,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 453,
+    "slug": "batman-arkham-knight",
+    "titleZh": "Batman: Arkham Knight",
+    "titleEn": "Batman: Arkham Knight",
+    "coverImage": "/images/covers/batman-arkham-knight.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2015-06-23",
+    "releaseYear": 2015,
+    "developer": "Rocksteady Studios",
+    "publisher": "Warner Bros. Interactive",
+    "rawgRating": 4.24,
+    "metacritic": 81,
+    "steamPositivePct": 85,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Batman: Arkham Knight》于 2015-06-23 发售，动作冒险、开放世界品类作品。RAWG 玩家评分 4.24/5（12331 人收藏，2701 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.24/5，Metacritic 81。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.24/5（2701 条评分）",
+      "Metacritic 媒体均分 81",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Story Rich",
+      "Open World"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 81,
+      "visuals": 79,
+      "story": 77,
+      "replayability": 78,
+      "audio": 79,
+      "value": 80
+    },
+    "wishlistCount": 12331,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 454,
+    "slug": "the-witcher-2-assassins-of-kings-enhanced-edition",
+    "titleZh": "The Witcher 2: Assassins of Kings Enhanced Edition",
+    "titleEn": "The Witcher 2: Assassins of Kings Enhanced Edition",
+    "coverImage": "/images/covers/the-witcher-2-assassins-of-kings-enhanced-edition.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2012-04-16",
+    "releaseYear": 2012,
+    "developer": "CD PROJEKT RED",
+    "publisher": "1C-SoftClub",
+    "rawgRating": 4.17,
+    "metacritic": 88,
+    "steamPositivePct": 83,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《The Witcher 2: Assassins of Kings Enhanced Edition》于 2012-04-16 发售，角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 4.17/5（12066 人收藏，2186 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.17/5，Metacritic 88。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.17/5（2186 条评分）",
+      "Metacritic 媒体均分 88",
+      "角色扮演 RPG品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "RPG",
+      "Story Rich",
+      "Open World"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 88,
+      "visuals": 86,
+      "story": 84,
+      "replayability": 85,
+      "audio": 86,
+      "value": 87
+    },
+    "wishlistCount": 12066,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 455,
+    "slug": "apex-legends",
+    "titleZh": "Apex Legends",
+    "titleEn": "Apex Legends",
+    "coverImage": "/images/covers/apex-legends.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2019-02-04",
+    "releaseYear": 2019,
+    "developer": "Respawn Entertainment",
+    "publisher": "Electronic Arts",
+    "rawgRating": 3.63,
+    "metacritic": 80,
+    "steamPositivePct": 73,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Apex Legends》于 2019-02-04 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 3.63/5（12056 人收藏，2425 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.63/5，Metacritic 80。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.63/5（2425 条评分）",
+      "Metacritic 媒体均分 80",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Multiplayer",
+      "Full controller support",
+      "Atmospheric",
+      "Co-op",
+      "First-Person",
+      "Sci-fi",
+      "FPS",
+      "Online Co-Op"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 80,
+      "visuals": 78,
+      "story": 76,
+      "replayability": 77,
+      "audio": 78,
+      "value": 79
+    },
+    "wishlistCount": 12056,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 456,
+    "slug": "hollow-knight",
+    "titleZh": "Hollow Knight",
+    "titleEn": "Hollow Knight",
+    "coverImage": "/images/covers/hollow-knight.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2017-02-23",
+    "releaseYear": 2017,
+    "developer": "Team Cherry",
+    "publisher": "Team Cherry",
+    "rawgRating": 4.4,
+    "metacritic": 88,
+    "steamPositivePct": 88,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Hollow Knight》于 2017-02-23 发售，动作冒险、独立精品、开放世界品类作品。RAWG 玩家评分 4.4/5（11988 人收藏，2787 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.4/5，Metacritic 88。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.4/5（2787 条评分）",
+      "Metacritic 媒体均分 88",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "indie",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "独立精品",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "Story Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 88,
+      "visuals": 86,
+      "story": 84,
+      "replayability": 85,
+      "audio": 86,
+      "value": 87
+    },
+    "wishlistCount": 11988,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 457,
+    "slug": "the-witcher-enhanced-edition-directors-cut",
+    "titleZh": "The Witcher: Enhanced Edition Director's Cut",
+    "titleEn": "The Witcher: Enhanced Edition Director's Cut",
+    "coverImage": "/images/covers/the-witcher-enhanced-edition-directors-cut.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2008-09-16",
+    "releaseYear": 2008,
+    "developer": "CD PROJEKT RED",
+    "publisher": "1C-SoftClub",
+    "rawgRating": 4.06,
+    "metacritic": 86,
+    "steamPositivePct": 81,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《The Witcher: Enhanced Edition Director's Cut》于 2008-09-16 发售，动作冒险、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 4.06/5（11948 人收藏，2059 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.06/5，Metacritic 86。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.06/5（2059 条评分）",
+      "Metacritic 媒体均分 86",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Cloud",
+      "Atmospheric",
+      "Great Soundtrack",
+      "RPG",
+      "Story Rich",
+      "Open World",
+      "Third Person"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 86,
+      "visuals": 84,
+      "story": 82,
+      "replayability": 83,
+      "audio": 84,
+      "value": 85
+    },
+    "wishlistCount": 11948,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 458,
+    "slug": "shadow-of-mordor",
+    "titleZh": "Middle-earth: Shadow of Mordor",
+    "titleEn": "Middle-earth: Shadow of Mordor",
+    "coverImage": "/images/covers/shadow-of-mordor.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2014-09-30",
+    "releaseYear": 2014,
+    "developer": "Feral Interactive",
+    "publisher": "Feral Interactive",
+    "rawgRating": 3.91,
+    "metacritic": 85,
+    "steamPositivePct": 78,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Middle-earth: Shadow of Mordor》于 2014-09-30 发售，动作冒险、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 3.91/5（11829 人收藏，2576 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.91/5，Metacritic 85。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.91/5（2576 条评分）",
+      "Metacritic 媒体均分 85",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "RPG",
+      "Story Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 85,
+      "visuals": 83,
+      "story": 81,
+      "replayability": 82,
+      "audio": 83,
+      "value": 84
+    },
+    "wishlistCount": 11829,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 459,
+    "slug": "little-nightmares",
+    "titleZh": "Little Nightmares",
+    "titleEn": "Little Nightmares",
+    "coverImage": "/images/covers/little-nightmares.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2017-04-27",
+    "releaseYear": 2017,
+    "developer": "BANDAI NAMCO Entertainment America",
+    "publisher": "Bandai Namco Entertainment",
+    "rawgRating": 4.04,
+    "metacritic": 81,
+    "steamPositivePct": 81,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Little Nightmares》于 2017-04-27 发售，动作冒险、叙事冒险品类作品。RAWG 玩家评分 4.04/5（11722 人收藏，1656 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.04/5，Metacritic 81。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.04/5（1656 条评分）",
+      "Metacritic 媒体均分 81",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "Story Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 81,
+      "visuals": 79,
+      "story": 77,
+      "replayability": 78,
+      "audio": 79,
+      "value": 80
+    },
+    "wishlistCount": 11722,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 460,
+    "slug": "bioshock-2",
+    "titleZh": "BioShock 2",
+    "titleEn": "BioShock 2",
+    "coverImage": "/images/covers/bioshock-2.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2010-02-09",
+    "releaseYear": 2010,
+    "developer": "Feral Interactive",
+    "publisher": "2K Games",
+    "rawgRating": 4.07,
+    "metacritic": 88,
+    "steamPositivePct": 81,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《BioShock 2》于 2010-02-09 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 4.07/5（11597 人收藏，1970 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.07/5，Metacritic 88。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.07/5（1970 条评分）",
+      "Metacritic 媒体均分 88",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "playstation",
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Atmospheric",
+      "Great Soundtrack",
+      "RPG",
+      "Story Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 88,
+      "visuals": 86,
+      "story": 84,
+      "replayability": 85,
+      "audio": 86,
+      "value": 87
+    },
+    "wishlistCount": 11597,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 461,
+    "slug": "half-life-2-episode-one",
+    "titleZh": "Half-Life 2: Episode One",
+    "titleEn": "Half-Life 2: Episode One",
+    "coverImage": "/images/covers/half-life-2-episode-one.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2006-06-01",
+    "releaseYear": 2006,
+    "developer": "Valve Software",
+    "publisher": "Valve",
+    "rawgRating": 4.38,
+    "metacritic": 87,
+    "steamPositivePct": 88,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Half-Life 2: Episode One》于 2006-06-01 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 4.38/5（11421 人收藏，2078 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.38/5，Metacritic 87。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.38/5（2078 条评分）",
+      "Metacritic 媒体均分 87",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Steam Cloud",
+      "Atmospheric",
+      "Great Soundtrack",
+      "Story Rich",
+      "First-Person",
+      "Sci-fi"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 87,
+      "visuals": 85,
+      "story": 83,
+      "replayability": 84,
+      "audio": 85,
+      "value": 86
+    },
+    "wishlistCount": 11421,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 462,
+    "slug": "mirrors-edge",
+    "titleZh": "Mirror's Edge",
+    "titleEn": "Mirror's Edge",
+    "coverImage": "/images/covers/mirrors-edge.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2008-11-11",
+    "releaseYear": 2008,
+    "developer": "Electronic Arts DICE",
+    "publisher": "Electronic Arts",
+    "rawgRating": 4.07,
+    "metacritic": 81,
+    "steamPositivePct": 81,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Mirror's Edge》于 2008-11-11 发售，动作冒险品类作品。RAWG 玩家评分 4.07/5（10960 人收藏，2387 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.07/5，Metacritic 81。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.07/5（2387 条评分）",
+      "Metacritic 媒体均分 81",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action"
+    ],
+    "genresZhJson": [
+      "动作冒险"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Full controller support",
+      "Atmospheric",
+      "Great Soundtrack",
+      "First-Person",
+      "Sci-fi",
+      "Partial Controller Support",
+      "Classic"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 81,
+      "visuals": 79,
+      "story": 77,
+      "replayability": 78,
+      "audio": 79,
+      "value": 80
+    },
+    "wishlistCount": 10960,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 463,
+    "slug": "bioshock-remastered",
+    "titleZh": "BioShock Remastered",
+    "titleEn": "BioShock Remastered",
+    "coverImage": "/images/covers/bioshock-remastered.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2016-09-15",
+    "releaseYear": 2016,
+    "developer": "Feral Interactive",
+    "publisher": "2K Games",
+    "rawgRating": 4.24,
+    "metacritic": 85,
+    "steamPositivePct": 85,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《BioShock Remastered》于 2016-09-15 发售，射击战术品类作品。RAWG 玩家评分 4.24/5（10956 人收藏，1433 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.24/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.24/5（1433 条评分）",
+      "目录热度 10956 人收藏",
+      "射击战术品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "shooter"
+    ],
+    "genresZhJson": [
+      "射击战术"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "Great Soundtrack",
+      "RPG",
+      "Story Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 85,
+      "visuals": 83,
+      "story": 81,
+      "replayability": 82,
+      "audio": 83,
+      "value": 84
+    },
+    "wishlistCount": 10956,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 464,
+    "slug": "hotline-miami",
+    "titleZh": "Hotline Miami",
+    "titleEn": "Hotline Miami",
+    "coverImage": "/images/covers/hotline-miami.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2012-10-22",
+    "releaseYear": 2012,
+    "developer": "Devolver Digital",
+    "publisher": "Devolver Digital",
+    "rawgRating": 4.38,
+    "metacritic": 85,
+    "steamPositivePct": 88,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Hotline Miami》于 2012-10-22 发售，动作冒险、射击战术、独立精品品类作品。RAWG 玩家评分 4.38/5（10956 人收藏，2670 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.38/5，Metacritic 85。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.38/5（2670 条评分）",
+      "Metacritic 媒体均分 85",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "indie"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "独立精品"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "2D",
+      "Partial Controller Support",
+      "Gore"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 85,
+      "visuals": 83,
+      "story": 81,
+      "replayability": 82,
+      "audio": 83,
+      "value": 84
+    },
+    "wishlistCount": 10956,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 465,
+    "slug": "outlast",
+    "titleZh": "Outlast",
+    "titleEn": "Outlast",
+    "coverImage": "/images/covers/outlast.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2013-09-03",
+    "releaseYear": 2013,
+    "developer": "Red Barrels",
+    "publisher": "Red Barrels",
+    "rawgRating": 3.76,
+    "metacritic": 80,
+    "steamPositivePct": 75,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Outlast》于 2013-09-03 发售，动作冒险、独立精品品类作品。RAWG 玩家评分 3.76/5（10919 人收藏，1876 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.76/5，Metacritic 80。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.76/5（1876 条评分）",
+      "Metacritic 媒体均分 80",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "indie"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "独立精品"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "First-Person",
+      "Sci-fi"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 80,
+      "visuals": 78,
+      "story": 76,
+      "replayability": 77,
+      "audio": 78,
+      "value": 79
+    },
+    "wishlistCount": 10919,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 466,
+    "slug": "hitman",
+    "titleZh": "Hitman",
+    "titleEn": "Hitman",
+    "coverImage": "/images/covers/hitman.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2016-03-11",
+    "releaseYear": 2016,
+    "developer": "Feral Interactive",
+    "publisher": "Square Enix",
+    "rawgRating": 3.93,
+    "metacritic": 83,
+    "steamPositivePct": 79,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Hitman》于 2016-03-11 发售，动作冒险、射击战术、模拟经营、开放世界品类作品。RAWG 玩家评分 3.93/5（10915 人收藏，2040 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.93/5，Metacritic 83。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.93/5（2040 条评分）",
+      "Metacritic 媒体均分 83",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "simulation",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "模拟经营",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Full controller support",
+      "Atmospheric",
+      "Great Soundtrack",
+      "Story Rich",
+      "Open World",
+      "Third Person",
+      "Sandbox"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 83,
+      "visuals": 81,
+      "story": 79,
+      "replayability": 80,
+      "audio": 81,
+      "value": 82
+    },
+    "wishlistCount": 10915,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 467,
+    "slug": "far-cry-3",
+    "titleZh": "Far Cry 3",
+    "titleEn": "Far Cry 3",
+    "coverImage": "/images/covers/far-cry-3.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2012-11-28",
+    "releaseYear": 2012,
+    "developer": "Ubisoft",
+    "publisher": "Ubisoft Entertainment",
+    "rawgRating": 4.26,
+    "metacritic": 88,
+    "steamPositivePct": 85,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Far Cry 3》于 2012-11-28 发售，动作冒险、射击战术、开放世界品类作品。RAWG 玩家评分 4.26/5（10911 人收藏，3021 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.26/5，Metacritic 88。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.26/5（3021 条评分）",
+      "Metacritic 媒体均分 88",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Multiplayer",
+      "Atmospheric",
+      "RPG",
+      "Co-op",
+      "Story Rich",
+      "Open World",
+      "cooperative"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 88,
+      "visuals": 86,
+      "story": 84,
+      "replayability": 85,
+      "audio": 86,
+      "value": 87
+    },
+    "wishlistCount": 10911,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 468,
+    "slug": "deus-ex-mankind-divided",
+    "titleZh": "Deus Ex: Mankind Divided",
+    "titleEn": "Deus Ex: Mankind Divided",
+    "coverImage": "/images/covers/deus-ex-mankind-divided.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2016-08-22",
+    "releaseYear": 2016,
+    "developer": "Eidos Montreal",
+    "publisher": "Square Enix",
+    "rawgRating": 3.96,
+    "metacritic": 83,
+    "steamPositivePct": 79,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Deus Ex: Mankind Divided》于 2016-08-22 发售，动作冒险、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 3.96/5（10838 人收藏，2025 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.96/5，Metacritic 83。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.96/5（2025 条评分）",
+      "Metacritic 媒体均分 83",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Full controller support",
+      "Atmospheric",
+      "Great Soundtrack",
+      "RPG",
+      "Story Rich",
+      "Open World",
+      "First-Person"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 83,
+      "visuals": 81,
+      "story": 79,
+      "replayability": 80,
+      "audio": 81,
+      "value": 82
+    },
+    "wishlistCount": 10838,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 469,
+    "slug": "playerunknowns-battlegrounds",
+    "titleZh": "PlayerUnknown’s Battlegrounds",
+    "titleEn": "PlayerUnknown’s Battlegrounds",
+    "coverImage": "/images/covers/playerunknowns-battlegrounds.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2017-12-20",
+    "releaseYear": 2017,
+    "developer": "Krafton",
+    "publisher": "KRAFTON",
+    "rawgRating": 3.28,
+    "metacritic": 81,
+    "steamPositivePct": 66,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《PlayerUnknown’s Battlegrounds》于 2017-12-20 发售，动作冒险、射击战术、开放世界品类作品。RAWG 玩家评分 3.28/5（10735 人收藏，2012 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.28/5，Metacritic 81。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.28/5（2012 条评分）",
+      "Metacritic 媒体均分 81",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Multiplayer",
+      "Co-op",
+      "Open World",
+      "cooperative",
+      "First-Person",
+      "FPS",
+      "Online Co-Op",
+      "Survival"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 81,
+      "visuals": 79,
+      "story": 77,
+      "replayability": 78,
+      "audio": 79,
+      "value": 80
+    },
+    "wishlistCount": 10735,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 470,
+    "slug": "path-of-exile",
+    "titleZh": "Path of Exile",
+    "titleEn": "Path of Exile",
+    "coverImage": "/images/covers/path-of-exile.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2013-10-23",
+    "releaseYear": 2013,
+    "developer": "Grinding Gear Games",
+    "publisher": "Grinding Gear Games",
+    "rawgRating": 3.65,
+    "metacritic": 86,
+    "steamPositivePct": 73,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Path of Exile》于 2013-10-23 发售，动作冒险、角色扮演 RPG、独立精品品类作品。RAWG 玩家评分 3.65/5（10657 人收藏，1648 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.65/5，Metacritic 86。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.65/5（1648 条评分）",
+      "Metacritic 媒体均分 86",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "rpg",
+      "indie"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "角色扮演 RPG",
+      "独立精品"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "steam-trading-cards",
+      "RPG",
+      "Co-op",
+      "cooperative",
+      "Online Co-Op"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 86,
+      "visuals": 84,
+      "story": 82,
+      "replayability": 83,
+      "audio": 84,
+      "value": 85
+    },
+    "wishlistCount": 10657,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 471,
+    "slug": "marvels-spider-man",
+    "titleZh": "Marvel's Spider-Man",
+    "titleEn": "Marvel's Spider-Man",
+    "coverImage": "/images/covers/marvels-spider-man.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2018-09-07",
+    "releaseYear": 2018,
+    "developer": "Insomniac Games",
+    "publisher": "Sony Interactive Entertainment",
+    "rawgRating": 4.45,
+    "metacritic": 87,
+    "steamPositivePct": 89,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Marvel's Spider-Man》于 2018-09-07 发售，动作冒险、开放世界品类作品。RAWG 玩家评分 4.45/5（10592 人收藏，3757 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.45/5，Metacritic 87。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.45/5（3757 条评分）",
+      "Metacritic 媒体均分 87",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Atmospheric",
+      "Open World",
+      "Exploration",
+      "Action-Adventure",
+      "exclusive",
+      "Cinematic",
+      "Beat 'em up"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 87,
+      "visuals": 85,
+      "story": 83,
+      "replayability": 84,
+      "audio": 85,
+      "value": 86
+    },
+    "wishlistCount": 10592,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 472,
+    "slug": "alan-wake",
+    "titleZh": "Alan Wake",
+    "titleEn": "Alan Wake",
+    "coverImage": "/images/covers/alan-wake.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2010-05-14",
+    "releaseYear": 2010,
+    "developer": "Remedy Entertainment",
+    "publisher": "Microsoft Studios",
+    "rawgRating": 4.09,
+    "metacritic": 83,
+    "steamPositivePct": 82,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Alan Wake》于 2010-05-14 发售，动作冒险、射击战术、叙事冒险、开放世界品类作品。RAWG 玩家评分 4.09/5（10551 人收藏，2307 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.09/5，Metacritic 83。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.09/5（2307 条评分）",
+      "Metacritic 媒体均分 83",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "adventure",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "叙事冒险",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "Story Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 83,
+      "visuals": 81,
+      "story": 79,
+      "replayability": 80,
+      "audio": 81,
+      "value": 82
+    },
+    "wishlistCount": 10551,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 473,
+    "slug": "detroit-become-human",
+    "titleZh": "Detroit: Become Human",
+    "titleEn": "Detroit: Become Human",
+    "coverImage": "/images/covers/detroit-become-human.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2018-05-25",
+    "releaseYear": 2018,
+    "developer": "Quantic Dream",
+    "publisher": "Sony Computer Entertainment",
+    "rawgRating": 4.34,
+    "metacritic": 79,
+    "steamPositivePct": 87,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Detroit: Become Human》于 2018-05-25 发售，动作冒险、叙事冒险品类作品。RAWG 玩家评分 4.34/5（10541 人收藏，3360 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.34/5，Metacritic 79。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.34/5（3360 条评分）",
+      "Metacritic 媒体均分 79",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "Great Soundtrack",
+      "Story Rich",
+      "Third Person"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 79,
+      "visuals": 77,
+      "story": 75,
+      "replayability": 76,
+      "audio": 77,
+      "value": 78
+    },
+    "wishlistCount": 10541,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 474,
+    "slug": "wolfenstein-the-new-order",
+    "titleZh": "Wolfenstein: The New Order",
+    "titleEn": "Wolfenstein: The New Order",
+    "coverImage": "/images/covers/wolfenstein-the-new-order.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2014-05-19",
+    "releaseYear": 2014,
+    "developer": "Bethesda Softworks",
+    "publisher": "Bethesda Softworks",
+    "rawgRating": 4.18,
+    "metacritic": 81,
+    "steamPositivePct": 84,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Wolfenstein: The New Order》于 2014-05-19 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 4.18/5（10520 人收藏，2525 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.18/5，Metacritic 81。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.18/5（2525 条评分）",
+      "Metacritic 媒体均分 81",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "xbox",
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Atmospheric",
+      "Great Soundtrack",
+      "Story Rich",
+      "First-Person",
+      "Sci-fi"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 81,
+      "visuals": 79,
+      "story": 77,
+      "replayability": 78,
+      "audio": 79,
+      "value": 80
+    },
+    "wishlistCount": 10520,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 475,
+    "slug": "garrys-mod",
+    "titleZh": "Garry's Mod",
+    "titleEn": "Garry's Mod",
+    "coverImage": "/images/covers/garrys-mod.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2004-12-24",
+    "releaseYear": 2004,
+    "developer": "Facepunch Studios",
+    "publisher": "Valve",
+    "rawgRating": 3.81,
+    "metacritic": 76,
+    "steamPositivePct": 76,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Garry's Mod》于 2004-12-24 发售，动作冒险、叙事冒险、模拟经营、独立精品品类作品。RAWG 玩家评分 3.81/5（10472 人收藏，1612 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.81/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.81/5（1612 条评分）",
+      "目录热度 10472 人收藏",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure",
+      "simulation",
+      "indie"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险",
+      "模拟经营",
+      "独立精品"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Steam Cloud",
+      "steam-trading-cards",
+      "Co-op",
+      "First-Person",
+      "FPS"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 76,
+      "visuals": 74,
+      "story": 72,
+      "replayability": 73,
+      "audio": 74,
+      "value": 75
+    },
+    "wishlistCount": 10472,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 476,
+    "slug": "amnesia-the-dark-descent",
+    "titleZh": "Amnesia: The Dark Descent",
+    "titleEn": "Amnesia: The Dark Descent",
+    "coverImage": "/images/covers/amnesia-the-dark-descent.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2010-09-08",
+    "releaseYear": 2010,
+    "developer": "Frictional Games",
+    "publisher": "Frictional Games",
+    "rawgRating": 3.65,
+    "metacritic": 85,
+    "steamPositivePct": 73,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Amnesia: The Dark Descent》于 2010-09-08 发售，动作冒险、叙事冒险、独立精品品类作品。RAWG 玩家评分 3.65/5（10452 人收藏，1243 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.65/5，Metacritic 85。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.65/5（1243 条评分）",
+      "Metacritic 媒体均分 85",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure",
+      "indie"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险",
+      "独立精品"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Full controller support",
+      "Atmospheric",
+      "Great Soundtrack",
+      "Story Rich",
+      "First-Person",
+      "Horror",
+      "Exploration"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 85,
+      "visuals": 83,
+      "story": 81,
+      "replayability": 82,
+      "audio": 83,
+      "value": 84
+    },
+    "wishlistCount": 10452,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 477,
+    "slug": "spec-ops-the-line",
+    "titleZh": "Spec Ops: The Line",
+    "titleEn": "Spec Ops: The Line",
+    "coverImage": "/images/covers/spec-ops-the-line.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2012-06-26",
+    "releaseYear": 2012,
+    "developer": "Yager",
+    "publisher": "2K Games",
+    "rawgRating": 4.1,
+    "metacritic": 76,
+    "steamPositivePct": 82,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Spec Ops: The Line》于 2012-06-26 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 4.1/5（10438 人收藏，1958 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.1/5，Metacritic 76。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.1/5（1958 条评分）",
+      "Metacritic 媒体均分 76",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "Great Soundtrack",
+      "Co-op"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 76,
+      "visuals": 74,
+      "story": 72,
+      "replayability": 73,
+      "audio": 74,
+      "value": 75
+    },
+    "wishlistCount": 10438,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 478,
+    "slug": "saints-row-the-third",
+    "titleZh": "Saints Row: The Third",
+    "titleEn": "Saints Row: The Third",
+    "coverImage": "/images/covers/saints-row-the-third.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2011-11-15",
+    "releaseYear": 2011,
+    "developer": "Volition",
+    "publisher": "THQ",
+    "rawgRating": 3.95,
+    "metacritic": 84,
+    "steamPositivePct": 79,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Saints Row: The Third》于 2011-11-15 发售，动作冒险、叙事冒险、开放世界品类作品。RAWG 玩家评分 3.95/5（10379 人收藏，2083 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.95/5，Metacritic 84。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.95/5（2083 条评分）",
+      "Metacritic 媒体均分 84",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Multiplayer",
+      "Great Soundtrack",
+      "RPG",
+      "Co-op",
+      "Open World",
+      "cooperative",
+      "Third Person"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 84,
+      "visuals": 82,
+      "story": 80,
+      "replayability": 81,
+      "audio": 82,
+      "value": 83
+    },
+    "wishlistCount": 10379,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 479,
+    "slug": "fallout-new-vegas",
+    "titleZh": "Fallout: New Vegas",
+    "titleEn": "Fallout: New Vegas",
+    "coverImage": "/images/covers/fallout-new-vegas.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2010-10-19",
+    "releaseYear": 2010,
+    "developer": "Obsidian Entertainment",
+    "publisher": "Bethesda Softworks",
+    "rawgRating": 4.43,
+    "metacritic": 84,
+    "steamPositivePct": 89,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Fallout: New Vegas》于 2010-10-19 发售，动作冒险、射击战术、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 4.43/5（10325 人收藏，2666 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.43/5，Metacritic 84。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.43/5（2666 条评分）",
+      "Metacritic 媒体均分 84",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "xbox",
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Atmospheric",
+      "RPG",
+      "Story Rich",
+      "Open World",
+      "First-Person",
+      "Third Person"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 84,
+      "visuals": 82,
+      "story": 80,
+      "replayability": 81,
+      "audio": 82,
+      "value": 83
+    },
+    "wishlistCount": 10325,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 480,
+    "slug": "prey",
+    "titleZh": "Prey",
+    "titleEn": "Prey",
+    "coverImage": "/images/covers/prey.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2017-05-05",
+    "releaseYear": 2017,
+    "developer": "Arkane Studios",
+    "publisher": "Bethesda Softworks",
+    "rawgRating": 4.28,
+    "metacritic": 80,
+    "steamPositivePct": 86,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Prey》于 2017-05-05 发售，动作冒险、射击战术、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 4.28/5（10297 人收藏，2252 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.28/5，Metacritic 80。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.28/5（2252 条评分）",
+      "Metacritic 媒体均分 80",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "xbox",
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "RPG"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 80,
+      "visuals": 78,
+      "story": 76,
+      "replayability": 77,
+      "audio": 78,
+      "value": 79
+    },
+    "wishlistCount": 10297,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 481,
+    "slug": "borderlands",
+    "titleZh": "Borderlands",
+    "titleEn": "Borderlands",
+    "coverImage": "/images/covers/borderlands.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2009-10-20",
+    "releaseYear": 2009,
+    "developer": "2K",
+    "publisher": "2K Games",
+    "rawgRating": 3.82,
+    "metacritic": 81,
+    "steamPositivePct": 76,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Borderlands》于 2009-10-20 发售，动作冒险、射击战术、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 3.82/5（10178 人收藏，2129 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.82/5，Metacritic 81。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.82/5（2129 条评分）",
+      "Metacritic 媒体均分 81",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Steam Cloud",
+      "RPG",
+      "Co-op",
+      "Open World",
+      "cooperative"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 81,
+      "visuals": 79,
+      "story": 77,
+      "replayability": 78,
+      "audio": 79,
+      "value": 80
+    },
+    "wishlistCount": 10178,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 482,
+    "slug": "the-elder-scrolls-v-skyrim-special-edition",
+    "titleZh": "The Elder Scrolls V: Skyrim Special Edition",
+    "titleEn": "The Elder Scrolls V: Skyrim Special Edition",
+    "coverImage": "/images/covers/the-elder-scrolls-v-skyrim-special-edition.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2016-10-27",
+    "releaseYear": 2016,
+    "developer": "Bethesda Game Studios",
+    "publisher": "Bethesda Softworks",
+    "rawgRating": 4.45,
+    "metacritic": 74,
+    "steamPositivePct": 89,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《The Elder Scrolls V: Skyrim Special Edition》于 2016-10-27 发售，动作冒险、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 4.45/5（10105 人收藏，1974 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.45/5，Metacritic 74。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.45/5（1974 条评分）",
+      "Metacritic 媒体均分 74",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Steam Cloud",
+      "Atmospheric",
+      "Great Soundtrack",
+      "RPG",
+      "Story Rich",
+      "Open World"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 74,
+      "visuals": 72,
+      "story": 70,
+      "replayability": 71,
+      "audio": 72,
+      "value": 73
+    },
+    "wishlistCount": 10105,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 483,
+    "slug": "dishonored-2",
+    "titleZh": "Dishonored 2",
+    "titleEn": "Dishonored 2",
+    "coverImage": "/images/covers/dishonored-2.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2016-11-10",
+    "releaseYear": 2016,
+    "developer": "Bethesda Softworks",
+    "publisher": "Bethesda Softworks",
+    "rawgRating": 4.26,
+    "metacritic": 86,
+    "steamPositivePct": 85,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Dishonored 2》于 2016-11-10 发售，动作冒险、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 4.26/5（10080 人收藏，2044 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.26/5，Metacritic 86。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.26/5（2044 条评分）",
+      "Metacritic 媒体均分 86",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "xbox",
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "Story Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 86,
+      "visuals": 84,
+      "story": 82,
+      "replayability": 83,
+      "audio": 84,
+      "value": 85
+    },
+    "wishlistCount": 10080,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 484,
+    "slug": "dont-starve-together",
+    "titleZh": "Don't Starve Together",
+    "titleEn": "Don't Starve Together",
+    "coverImage": "/images/covers/dont-starve-together.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2016-04-21",
+    "releaseYear": 2016,
+    "developer": "Klei Entertainment",
+    "publisher": "Klei Entertainment",
+    "rawgRating": 3.77,
+    "metacritic": 83,
+    "steamPositivePct": 75,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Don't Starve Together》于 2016-04-21 发售，动作冒险、模拟经营、独立精品、开放世界、肉鸽 Roguelike品类作品。RAWG 玩家评分 3.77/5（9999 人收藏，1405 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.77/5，Metacritic 83。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.77/5（1405 条评分）",
+      "Metacritic 媒体均分 83",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "simulation",
+      "indie",
+      "open-world",
+      "roguelike"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "模拟经营",
+      "独立精品",
+      "开放世界",
+      "肉鸽 Roguelike"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Multiplayer",
+      "Full controller support",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Co-op",
+      "Open World",
+      "cooperative"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 83,
+      "visuals": 81,
+      "story": 79,
+      "replayability": 80,
+      "audio": 81,
+      "value": 82
+    },
+    "wishlistCount": 9999,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 485,
+    "slug": "hellblade-senuas-sacrifice",
+    "titleZh": "Hellblade: Senua's Sacrifice",
+    "titleEn": "Hellblade: Senua's Sacrifice",
+    "coverImage": "/images/covers/hellblade-senuas-sacrifice.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2017-08-07",
+    "releaseYear": 2017,
+    "developer": "Ninja Theory",
+    "publisher": "Ninja Theory",
+    "rawgRating": 4.22,
+    "metacritic": 83,
+    "steamPositivePct": 84,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Hellblade: Senua's Sacrifice》于 2017-08-07 发售，动作冒险、叙事冒险、独立精品品类作品。RAWG 玩家评分 4.22/5（9955 人收藏，2319 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.22/5，Metacritic 83。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.22/5（2319 条评分）",
+      "Metacritic 媒体均分 83",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure",
+      "indie"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险",
+      "独立精品"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Story Rich",
+      "Third Person"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 83,
+      "visuals": 81,
+      "story": 79,
+      "replayability": 80,
+      "audio": 81,
+      "value": 82
+    },
+    "wishlistCount": 9955,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 486,
+    "slug": "company-of-heroes-2",
+    "titleZh": "Company of Heroes 2",
+    "titleEn": "Company of Heroes 2",
+    "coverImage": "/images/covers/company-of-heroes-2.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2013-06-25",
+    "releaseYear": 2013,
+    "developer": "Feral Interactive",
+    "publisher": "SEGA",
+    "rawgRating": 3.1,
+    "metacritic": 80,
+    "steamPositivePct": 62,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Company of Heroes 2》于 2013-06-25 发售，策略战棋品类作品。RAWG 玩家评分 3.1/5（9884 人收藏，878 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.1/5，Metacritic 80。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.1/5（878 条评分）",
+      "Metacritic 媒体均分 80",
+      "策略战棋品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "strategy"
+    ],
+    "genresZhJson": [
+      "策略战棋"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "Co-op"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 80,
+      "visuals": 78,
+      "story": 76,
+      "replayability": 77,
+      "audio": 78,
+      "value": 79
+    },
+    "wishlistCount": 9884,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 487,
+    "slug": "injustice-gods-among-us-ultimate-edition",
+    "titleZh": "Injustice: Gods Among Us Ultimate Edition",
+    "titleEn": "Injustice: Gods Among Us Ultimate Edition",
+    "coverImage": "/images/covers/injustice-gods-among-us-ultimate-edition.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2013-11-12",
+    "releaseYear": 2013,
+    "developer": "NetherRealm Studios",
+    "publisher": "Warner Bros. Interactive",
+    "rawgRating": 3.53,
+    "metacritic": 80,
+    "steamPositivePct": 71,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Injustice: Gods Among Us Ultimate Edition》于 2013-11-12 发售，动作冒险品类作品。RAWG 玩家评分 3.53/5（9880 人收藏，1429 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.53/5，Metacritic 80。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.53/5（1429 条评分）",
+      "Metacritic 媒体均分 80",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action"
+    ],
+    "genresZhJson": [
+      "动作冒险"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 80,
+      "visuals": 78,
+      "story": 76,
+      "replayability": 77,
+      "audio": 78,
+      "value": 79
+    },
+    "wishlistCount": 9880,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 488,
+    "slug": "assassins-creed-iv-black-flag",
+    "titleZh": "Assassin’s Creed IV: Black Flag",
+    "titleEn": "Assassin’s Creed IV: Black Flag",
+    "coverImage": "/images/covers/assassins-creed-iv-black-flag.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2013-10-29",
+    "releaseYear": 2013,
+    "developer": "Ubisoft",
+    "publisher": "Ubisoft Entertainment",
+    "rawgRating": 4.16,
+    "metacritic": 85,
+    "steamPositivePct": 83,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Assassin’s Creed IV: Black Flag》于 2013-10-29 发售，动作冒险、开放世界品类作品。RAWG 玩家评分 4.16/5（9848 人收藏，2672 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.16/5，Metacritic 85。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.16/5（2672 条评分）",
+      "Metacritic 媒体均分 85",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "xbox",
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Multiplayer",
+      "Atmospheric",
+      "RPG",
+      "Story Rich",
+      "Open World",
+      "Third Person",
+      "Exploration"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 85,
+      "visuals": 83,
+      "story": 81,
+      "replayability": 82,
+      "audio": 83,
+      "value": 84
+    },
+    "wishlistCount": 9848,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 489,
+    "slug": "hitman-absolution",
+    "titleZh": "Hitman: Absolution",
+    "titleEn": "Hitman: Absolution",
+    "coverImage": "/images/covers/hitman-absolution.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2012-11-19",
+    "releaseYear": 2012,
+    "developer": "IO Interactive",
+    "publisher": "Square Enix",
+    "rawgRating": 3.76,
+    "metacritic": 79,
+    "steamPositivePct": 75,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Hitman: Absolution》于 2012-11-19 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 3.76/5（9809 人收藏，1658 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.76/5，Metacritic 79。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.76/5（1658 条评分）",
+      "Metacritic 媒体均分 79",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Multiplayer",
+      "Atmospheric",
+      "Story Rich",
+      "Third Person",
+      "Partial Controller Support",
+      "Difficult",
+      "Stealth"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 79,
+      "visuals": 77,
+      "story": 75,
+      "replayability": 76,
+      "audio": 77,
+      "value": 78
+    },
+    "wishlistCount": 9809,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 490,
+    "slug": "control",
+    "titleZh": "Control",
+    "titleEn": "Control",
+    "coverImage": "/images/covers/control.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2019-08-27",
+    "releaseYear": 2019,
+    "developer": "505 Games",
+    "publisher": "505 Games",
+    "rawgRating": 4.14,
+    "metacritic": 84,
+    "steamPositivePct": 83,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Control》于 2019-08-27 发售，动作冒险、射击战术、叙事冒险品类作品。RAWG 玩家评分 4.14/5（9801 人收藏，2078 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.14/5，Metacritic 84。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.14/5（2078 条评分）",
+      "Metacritic 媒体均分 84",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "叙事冒险"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Full controller support",
+      "Atmospheric",
+      "Third Person",
+      "Sci-fi",
+      "Exploration",
+      "Female Protagonist",
+      "Action-Adventure"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 84,
+      "visuals": 82,
+      "story": 80,
+      "replayability": 81,
+      "audio": 82,
+      "value": 83
+    },
+    "wishlistCount": 9801,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 491,
+    "slug": "la-noire",
+    "titleZh": "L.A. Noire",
+    "titleEn": "L.A. Noire",
+    "coverImage": "/images/covers/la-noire.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2011-05-17",
+    "releaseYear": 2011,
+    "developer": "Team Bondi",
+    "publisher": "Rockstar Games",
+    "rawgRating": 4.16,
+    "metacritic": 83,
+    "steamPositivePct": 83,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《L.A. Noire》于 2011-05-17 发售，动作冒险、叙事冒险、开放世界品类作品。RAWG 玩家评分 4.16/5（9774 人收藏，2085 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.16/5，Metacritic 83。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.16/5（2085 条评分）",
+      "Metacritic 媒体均分 83",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "playstation",
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Atmospheric",
+      "RPG",
+      "Story Rich",
+      "Open World",
+      "Third Person",
+      "Partial Controller Support",
+      "Third-Person Shooter"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 83,
+      "visuals": 81,
+      "story": 79,
+      "replayability": 80,
+      "audio": 81,
+      "value": 82
+    },
+    "wishlistCount": 9774,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 492,
+    "slug": "super-meat-boy",
+    "titleZh": "Super Meat Boy",
+    "titleEn": "Super Meat Boy",
+    "coverImage": "/images/covers/super-meat-boy.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2010-10-20",
+    "releaseYear": 2010,
+    "developer": "NVIDIA Lightspeed Studios",
+    "publisher": "Microsoft Studios",
+    "rawgRating": 3.98,
+    "metacritic": 87,
+    "steamPositivePct": 80,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Super Meat Boy》于 2010-10-20 发售，独立精品品类作品。RAWG 玩家评分 3.98/5（9723 人收藏，1779 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.98/5，Metacritic 87。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.98/5（1779 条评分）",
+      "Metacritic 媒体均分 87",
+      "独立精品品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "indie"
+    ],
+    "genresZhJson": [
+      "独立精品"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "2D",
+      "Funny",
+      "Gore"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 87,
+      "visuals": 85,
+      "story": 83,
+      "replayability": 84,
+      "audio": 85,
+      "value": 86
+    },
+    "wishlistCount": 9723,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 493,
+    "slug": "jedi-the-fallen-order",
+    "titleZh": "Star Wars Jedi: Fallen Order",
+    "titleEn": "Star Wars Jedi: Fallen Order",
+    "coverImage": "/images/covers/jedi-the-fallen-order.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2019-11-15",
+    "releaseYear": 2019,
+    "developer": "Respawn Entertainment",
+    "publisher": "Electronic Arts",
+    "rawgRating": 4.13,
+    "metacritic": 80,
+    "steamPositivePct": 83,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Star Wars Jedi: Fallen Order》于 2019-11-15 发售，动作冒险、叙事冒险品类作品。RAWG 玩家评分 4.13/5（9713 人收藏，2299 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.13/5，Metacritic 80。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.13/5（2299 条评分）",
+      "Metacritic 媒体均分 80",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Third Person",
+      "Sci-fi",
+      "Exploration",
+      "Space",
+      "Hack and Slash",
+      "Metroidvania",
+      "Heist",
+      "Star Wars"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 80,
+      "visuals": 78,
+      "story": 76,
+      "replayability": 77,
+      "audio": 78,
+      "value": 79
+    },
+    "wishlistCount": 9713,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 494,
+    "slug": "for-honor",
+    "titleZh": "For Honor",
+    "titleEn": "For Honor",
+    "coverImage": "/images/covers/for-honor.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2017-02-13",
+    "releaseYear": 2017,
+    "developer": "Ubisoft",
+    "publisher": "Ubisoft Entertainment",
+    "rawgRating": 3.3,
+    "metacritic": 76,
+    "steamPositivePct": 66,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《For Honor》于 2017-02-13 发售，动作冒险品类作品。RAWG 玩家评分 3.3/5（9699 人收藏，1687 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.3/5，Metacritic 76。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.3/5（1687 条评分）",
+      "Metacritic 媒体均分 76",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action"
+    ],
+    "genresZhJson": [
+      "动作冒险"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Multiplayer",
+      "Atmospheric",
+      "steam-trading-cards",
+      "RPG",
+      "Co-op",
+      "Story Rich",
+      "cooperative"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 76,
+      "visuals": 74,
+      "story": 72,
+      "replayability": 73,
+      "audio": 74,
+      "value": 75
+    },
+    "wishlistCount": 9699,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 495,
+    "slug": "dead-space",
+    "titleZh": "Dead Space (2008)",
+    "titleEn": "Dead Space (2008)",
+    "coverImage": "/images/covers/dead-space.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2008-10-13",
+    "releaseYear": 2008,
+    "developer": "Electronic Arts",
+    "publisher": "Electronic Arts",
+    "rawgRating": 4.39,
+    "metacritic": 86,
+    "steamPositivePct": 88,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Dead Space (2008)》于 2008-10-13 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 4.39/5（9593 人收藏，2228 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.39/5，Metacritic 86。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.39/5（2228 条评分）",
+      "Metacritic 媒体均分 86",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Full controller support",
+      "Atmospheric",
+      "RPG",
+      "Story Rich",
+      "Third Person",
+      "Sci-fi",
+      "Horror"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 86,
+      "visuals": 84,
+      "story": 82,
+      "replayability": 83,
+      "audio": 84,
+      "value": 85
+    },
+    "wishlistCount": 9593,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 496,
+    "slug": "counter-strike-source",
+    "titleZh": "Counter-Strike: Source",
+    "titleEn": "Counter-Strike: Source",
+    "coverImage": "/images/covers/counter-strike-source.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2004-11-01",
+    "releaseYear": 2004,
+    "developer": "Valve Software",
+    "publisher": "Valve",
+    "rawgRating": 3.75,
+    "metacritic": 88,
+    "steamPositivePct": 75,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Counter-Strike: Source》于 2004-11-01 发售，射击战术品类作品。RAWG 玩家评分 3.75/5（9569 人收藏，1532 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.75/5，Metacritic 88。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.75/5（1532 条评分）",
+      "Metacritic 媒体均分 88",
+      "射击战术品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "shooter"
+    ],
+    "genresZhJson": [
+      "射击战术"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Steam Cloud",
+      "Atmospheric",
+      "First-Person",
+      "FPS",
+      "Difficult"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 88,
+      "visuals": 86,
+      "story": 84,
+      "replayability": 85,
+      "audio": 86,
+      "value": 87
+    },
+    "wishlistCount": 9569,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 497,
+    "slug": "death-stranding",
+    "titleZh": "Death Stranding",
+    "titleEn": "Death Stranding",
+    "coverImage": "/images/covers/death-stranding.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2019-11-08",
+    "releaseYear": 2019,
+    "developer": "Kojima Productions",
+    "publisher": "Sony Interactive Entertainment",
+    "rawgRating": 4.31,
+    "metacritic": 84,
+    "steamPositivePct": 86,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Death Stranding》于 2019-11-08 发售，动作冒险、叙事冒险、开放世界品类作品。RAWG 玩家评分 4.31/5（9444 人收藏，2123 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.31/5，Metacritic 84。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.31/5（2123 条评分）",
+      "Metacritic 媒体均分 84",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Atmospheric",
+      "Great Soundtrack",
+      "Story Rich",
+      "Open World",
+      "Third Person",
+      "Sci-fi",
+      "Partial Controller Support"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 84,
+      "visuals": 82,
+      "story": 80,
+      "replayability": 81,
+      "audio": 82,
+      "value": 83
+    },
+    "wishlistCount": 9444,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 498,
+    "slug": "metro-last-light-redux",
+    "titleZh": "Metro: Last Light Redux",
+    "titleEn": "Metro: Last Light Redux",
+    "coverImage": "/images/covers/metro-last-light-redux.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2014-08-25",
+    "releaseYear": 2014,
+    "developer": "Deep Silver",
+    "publisher": "Deep Silver",
+    "rawgRating": 4.13,
+    "metacritic": 76,
+    "steamPositivePct": 83,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Metro: Last Light Redux》于 2014-08-25 发售，动作冒险、射击战术、开放世界品类作品。RAWG 玩家评分 4.13/5（9407 人收藏，1711 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.13/5，Metacritic 76。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.13/5（1711 条评分）",
+      "Metacritic 媒体均分 76",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Story Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 76,
+      "visuals": 74,
+      "story": 72,
+      "replayability": 73,
+      "audio": 74,
+      "value": 75
+    },
+    "wishlistCount": 9407,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 499,
+    "slug": "just-cause-3",
+    "titleZh": "Just Cause 3",
+    "titleEn": "Just Cause 3",
+    "coverImage": "/images/covers/just-cause-3.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2015-11-30",
+    "releaseYear": 2015,
+    "developer": "Square Enix",
+    "publisher": "Square Enix",
+    "rawgRating": 3.41,
+    "metacritic": 74,
+    "steamPositivePct": 68,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Just Cause 3》于 2015-11-30 发售，动作冒险、射击战术、开放世界品类作品。RAWG 玩家评分 3.41/5（9403 人收藏，1595 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.41/5，Metacritic 74。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.41/5（1595 条评分）",
+      "Metacritic 媒体均分 74",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "RPG"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 74,
+      "visuals": 72,
+      "story": 70,
+      "replayability": 71,
+      "audio": 72,
+      "value": 73
+    },
+    "wishlistCount": 9403,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 500,
+    "slug": "metro-redux",
+    "titleZh": "Metro 2033 Redux",
+    "titleEn": "Metro 2033 Redux",
+    "coverImage": "/images/covers/metro-redux.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2014-08-25",
+    "releaseYear": 2014,
+    "developer": "Deep Silver",
+    "publisher": "Deep Silver",
+    "rawgRating": 4.09,
+    "metacritic": 88,
+    "steamPositivePct": 82,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Metro 2033 Redux》于 2014-08-25 发售，动作冒险、射击战术、开放世界品类作品。RAWG 玩家评分 4.09/5（9369 人收藏，1939 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.09/5，Metacritic 88。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.09/5（1939 条评分）",
+      "Metacritic 媒体均分 88",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "playstation",
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Story Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 88,
+      "visuals": 86,
+      "story": 84,
+      "replayability": 85,
+      "audio": 86,
+      "value": 87
+    },
+    "wishlistCount": 9369,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 501,
+    "slug": "counter-strike",
+    "titleZh": "Counter-Strike",
+    "titleEn": "Counter-Strike",
+    "coverImage": "/images/covers/counter-strike.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2000-11-01",
+    "releaseYear": 2000,
+    "developer": "Valve Software",
+    "publisher": "Valve",
+    "rawgRating": 4.06,
+    "metacritic": 88,
+    "steamPositivePct": 81,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Counter-Strike》于 2000-11-01 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 4.06/5（9353 人收藏，1660 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.06/5，Metacritic 88。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.06/5（1660 条评分）",
+      "Metacritic 媒体均分 88",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [
+      "Multiplayer",
+      "First-Person",
+      "FPS",
+      "Classic",
+      "Survival",
+      "Tactical",
+      "PvP",
+      "Team-Based"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 88,
+      "visuals": 86,
+      "story": 84,
+      "replayability": 85,
+      "audio": 86,
+      "value": 87
+    },
+    "wishlistCount": 9353,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 502,
+    "slug": "borderlands-the-pre-sequel",
+    "titleZh": "Borderlands: The Pre-Sequel",
+    "titleEn": "Borderlands: The Pre-Sequel",
+    "coverImage": "/images/covers/borderlands-the-pre-sequel.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2014-10-13",
+    "releaseYear": 2014,
+    "developer": "Aspyr Media",
+    "publisher": "2K Games",
+    "rawgRating": 3.57,
+    "metacritic": 75,
+    "steamPositivePct": 71,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Borderlands: The Pre-Sequel》于 2014-10-13 发售，动作冒险、射击战术、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 3.57/5（9343 人收藏，1388 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.57/5，Metacritic 75。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.57/5（1388 条评分）",
+      "Metacritic 媒体均分 75",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "RPG"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 75,
+      "visuals": 73,
+      "story": 71,
+      "replayability": 72,
+      "audio": 73,
+      "value": 74
+    },
+    "wishlistCount": 9343,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 503,
+    "slug": "bioshock-2-remastered",
+    "titleZh": "BioShock 2 Remastered",
+    "titleEn": "BioShock 2 Remastered",
+    "coverImage": "/images/covers/bioshock-2-remastered.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2016-09-15",
+    "releaseYear": 2016,
+    "developer": "Digital Extremes",
+    "publisher": "2K Games",
+    "rawgRating": 4,
+    "metacritic": 80,
+    "steamPositivePct": 80,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《BioShock 2 Remastered》于 2016-09-15 发售，动作冒险、角色扮演 RPG品类作品。RAWG 玩家评分 4/5（9207 人收藏，1015 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4/5。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4/5（1015 条评分）",
+      "目录热度 9207 人收藏",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "rpg"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "角色扮演 RPG"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "RPG",
+      "Story Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 80,
+      "visuals": 78,
+      "story": 76,
+      "replayability": 77,
+      "audio": 78,
+      "value": 79
+    },
+    "wishlistCount": 9207,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 504,
+    "slug": "metal-gear-solid-v-ground-zeroes",
+    "titleZh": "Metal Gear Solid V: Ground Zeroes",
+    "titleEn": "Metal Gear Solid V: Ground Zeroes",
+    "coverImage": "/images/covers/metal-gear-solid-v-ground-zeroes.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2014-03-18",
+    "releaseYear": 2014,
+    "developer": "Kojima Productions",
+    "publisher": "Konami",
+    "rawgRating": 3.91,
+    "metacritic": 80,
+    "steamPositivePct": 78,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Metal Gear Solid V: Ground Zeroes》于 2014-03-18 发售，动作冒险、射击战术、开放世界品类作品。RAWG 玩家评分 3.91/5（9146 人收藏，1721 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.91/5，Metacritic 80。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.91/5（1721 条评分）",
+      "Metacritic 媒体均分 80",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "xbox",
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "Great Soundtrack",
+      "Story Rich",
+      "Open World"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 80,
+      "visuals": 78,
+      "story": 76,
+      "replayability": 77,
+      "audio": 78,
+      "value": 79
+    },
+    "wishlistCount": 9146,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 505,
+    "slug": "nierautomata",
+    "titleZh": "NieR:Automata",
+    "titleEn": "NieR:Automata",
+    "coverImage": "/images/covers/nierautomata.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2017-03-17",
+    "releaseYear": 2017,
+    "developer": "Platinum Games",
+    "publisher": "Square Enix",
+    "rawgRating": 4.37,
+    "metacritic": 86,
+    "steamPositivePct": 87,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《NieR:Automata》于 2017-03-17 发售，动作冒险、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 4.37/5（9144 人收藏，2193 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.37/5，Metacritic 86。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.37/5（2193 条评分）",
+      "Metacritic 媒体均分 86",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "RPG",
+      "Story Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 86,
+      "visuals": 84,
+      "story": 82,
+      "replayability": 83,
+      "audio": 84,
+      "value": 85
+    },
+    "wishlistCount": 9144,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 506,
+    "slug": "minecraft",
+    "titleZh": "Minecraft",
+    "titleEn": "Minecraft",
+    "coverImage": "/images/covers/minecraft.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2009-05-10",
+    "releaseYear": 2009,
+    "developer": "4J Studios",
+    "publisher": "Microsoft Studios",
+    "rawgRating": 4.44,
+    "metacritic": 83,
+    "steamPositivePct": 89,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Minecraft》于 2009-05-10 发售，动作冒险、模拟经营、独立精品品类作品。RAWG 玩家评分 4.44/5（9097 人收藏，3182 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.44/5，Metacritic 83。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.44/5（3182 条评分）",
+      "Metacritic 媒体均分 83",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "simulation",
+      "indie"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "模拟经营",
+      "独立精品"
+    ],
+    "platformsJson": [
+      "playstation",
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [
+      "Multiplayer",
+      "Sandbox",
+      "3D",
+      "Crafting",
+      "Building",
+      "vr mod",
+      "open-world",
+      "cube"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 83,
+      "visuals": 81,
+      "story": 79,
+      "replayability": 80,
+      "audio": 81,
+      "value": 82
+    },
+    "wishlistCount": 9097,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 507,
+    "slug": "mortal-kombat-x",
+    "titleZh": "Mortal Kombat X",
+    "titleEn": "Mortal Kombat X",
+    "coverImage": "/images/covers/mortal-kombat-x.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2015-04-07",
+    "releaseYear": 2015,
+    "developer": "Warner Bros. Interactive",
+    "publisher": "Warner Bros. Interactive",
+    "rawgRating": 3.86,
+    "metacritic": 76,
+    "steamPositivePct": 77,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Mortal Kombat X》于 2015-04-07 发售，动作冒险品类作品。RAWG 玩家评分 3.86/5（9059 人收藏，2116 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.86/5，Metacritic 76。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.86/5（2116 条评分）",
+      "Metacritic 媒体均分 76",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action"
+    ],
+    "genresZhJson": [
+      "动作冒险"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 76,
+      "visuals": 74,
+      "story": 72,
+      "replayability": 73,
+      "audio": 74,
+      "value": 75
+    },
+    "wishlistCount": 9059,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 508,
+    "slug": "the-last-of-us-remastered",
+    "titleZh": "The Last Of Us Remastered",
+    "titleEn": "The Last Of Us Remastered",
+    "coverImage": "/images/covers/the-last-of-us-remastered.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2014-07-29",
+    "releaseYear": 2014,
+    "developer": "Naughty Dog",
+    "publisher": "Sony Computer Entertainment",
+    "rawgRating": 4.69,
+    "metacritic": 95,
+    "steamPositivePct": 94,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《The Last Of Us Remastered》于 2014-07-29 发售，动作冒险、叙事冒险品类作品。RAWG 玩家评分 4.69/5（9004 人收藏，2861 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.69/5，Metacritic 95。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.69/5（2861 条评分）",
+      "Metacritic 媒体均分 95",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险"
+    ],
+    "platformsJson": [
+      "playstation"
+    ],
+    "tagsJson": [
+      "Multiplayer",
+      "Atmospheric",
+      "Survival",
+      "Stealth",
+      "Action-Adventure",
+      "Action RPG",
+      "Zombies",
+      "exclusive"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 95,
+      "visuals": 93,
+      "story": 91,
+      "replayability": 92,
+      "audio": 93,
+      "value": 94
+    },
+    "wishlistCount": 9004,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 509,
+    "slug": "just-cause-2",
+    "titleZh": "Just Cause 2",
+    "titleEn": "Just Cause 2",
+    "coverImage": "/images/covers/just-cause-2.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2010-03-23",
+    "releaseYear": 2010,
+    "developer": "Square Enix",
+    "publisher": "Square Enix",
+    "rawgRating": 3.62,
+    "metacritic": 84,
+    "steamPositivePct": 72,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Just Cause 2》于 2010-03-23 发售，动作冒险、射击战术、开放世界品类作品。RAWG 玩家评分 3.62/5（8956 人收藏，1369 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.62/5，Metacritic 84。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.62/5（1369 条评分）",
+      "Metacritic 媒体均分 84",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "Co-op",
+      "Open World"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 84,
+      "visuals": 82,
+      "story": 80,
+      "replayability": 81,
+      "audio": 82,
+      "value": 83
+    },
+    "wishlistCount": 8956,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 510,
+    "slug": "fall-guys",
+    "titleZh": "Fall Guys: Ultimate Knockout",
+    "titleEn": "Fall Guys: Ultimate Knockout",
+    "coverImage": "/images/covers/fall-guys.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2020-08-04",
+    "releaseYear": 2020,
+    "developer": "Mediatonic",
+    "publisher": "Devolver Digital",
+    "rawgRating": 3.74,
+    "metacritic": 80,
+    "steamPositivePct": 75,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Fall Guys: Ultimate Knockout》于 2020-08-04 发售，动作冒险、独立精品品类作品。RAWG 玩家评分 3.74/5（8943 人收藏，1360 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.74/5，Metacritic 80。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.74/5（1360 条评分）",
+      "Metacritic 媒体均分 80",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "indie"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "独立精品"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Steam Achievements",
+      "Full controller support",
+      "Online multiplayer",
+      "Cross-Platform Multiplayer"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 80,
+      "visuals": 78,
+      "story": 76,
+      "replayability": 77,
+      "audio": 78,
+      "value": 79
+    },
+    "wishlistCount": 8943,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 511,
+    "slug": "resident-evil-7-biohazard",
+    "titleZh": "Resident Evil 7: Biohazard",
+    "titleEn": "Resident Evil 7: Biohazard",
+    "coverImage": "/images/covers/resident-evil-7-biohazard.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2017-01-23",
+    "releaseYear": 2017,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "rawgRating": 4.34,
+    "metacritic": 85,
+    "steamPositivePct": 87,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Resident Evil 7: Biohazard》于 2017-01-23 发售，动作冒险、射击战术、叙事冒险品类作品。RAWG 玩家评分 4.34/5（8858 人收藏，2007 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.34/5，Metacritic 85。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.34/5（2007 条评分）",
+      "Metacritic 媒体均分 85",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "adventure"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "叙事冒险"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Story Rich"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 85,
+      "visuals": 83,
+      "story": 81,
+      "replayability": 82,
+      "audio": 83,
+      "value": 84
+    },
+    "wishlistCount": 8858,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 512,
+    "slug": "middle-earth-shadow-of-war",
+    "titleZh": "Middle-earth: Shadow of War",
+    "titleEn": "Middle-earth: Shadow of War",
+    "coverImage": "/images/covers/middle-earth-shadow-of-war.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2017-09-27",
+    "releaseYear": 2017,
+    "developer": "Warner Bros. Interactive",
+    "publisher": "Warner Bros. Interactive",
+    "rawgRating": 3.86,
+    "metacritic": 82,
+    "steamPositivePct": 77,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Middle-earth: Shadow of War》于 2017-09-27 发售，动作冒险、角色扮演 RPG、开放世界品类作品。RAWG 玩家评分 3.86/5（8797 人收藏，1395 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.86/5，Metacritic 82。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.86/5（1395 条评分）",
+      "Metacritic 媒体均分 82",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "rpg",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "角色扮演 RPG",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "pc",
+      "xbox",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "RPG"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 82,
+      "visuals": 80,
+      "story": 78,
+      "replayability": 79,
+      "audio": 80,
+      "value": 81
+    },
+    "wishlistCount": 8797,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 513,
+    "slug": "bastion",
+    "titleZh": "Bastion",
+    "titleEn": "Bastion",
+    "coverImage": "/images/covers/bastion.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2011-07-20",
+    "releaseYear": 2011,
+    "developer": "Warner Bros. Interactive",
+    "publisher": "Warner Bros. Interactive",
+    "rawgRating": 4.15,
+    "metacritic": 86,
+    "steamPositivePct": 83,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Bastion》于 2011-07-20 发售，动作冒险、叙事冒险、角色扮演 RPG、独立精品品类作品。RAWG 玩家评分 4.15/5（8761 人收藏，1671 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.15/5，Metacritic 86。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.15/5（1671 条评分）",
+      "Metacritic 媒体均分 86",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure",
+      "rpg",
+      "indie"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险",
+      "角色扮演 RPG",
+      "独立精品"
+    ],
+    "platformsJson": [
+      "playstation",
+      "xbox",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Cloud",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "RPG"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 86,
+      "visuals": 84,
+      "story": 82,
+      "replayability": 83,
+      "audio": 84,
+      "value": 85
+    },
+    "wishlistCount": 8761,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 514,
+    "slug": "titanfall-2",
+    "titleZh": "Titanfall 2",
+    "titleEn": "Titanfall 2",
+    "coverImage": "/images/covers/titanfall-2.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2016-10-28",
+    "releaseYear": 2016,
+    "developer": "Respawn Entertainment",
+    "publisher": "Electronic Arts",
+    "rawgRating": 4.32,
+    "metacritic": 87,
+    "steamPositivePct": 86,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Titanfall 2》于 2016-10-28 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 4.32/5（8750 人收藏，2089 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.32/5，Metacritic 87。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.32/5（2089 条评分）",
+      "Metacritic 媒体均分 87",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "xbox",
+      "playstation",
+      "pc"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Full controller support",
+      "Atmospheric",
+      "First-Person",
+      "Sci-fi",
+      "FPS"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 87,
+      "visuals": 85,
+      "story": 83,
+      "replayability": 84,
+      "audio": 85,
+      "value": 86
+    },
+    "wishlistCount": 8750,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 515,
+    "slug": "paladins",
+    "titleZh": "Paladins",
+    "titleEn": "Paladins",
+    "coverImage": "/images/covers/paladins.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2016-09-15",
+    "releaseYear": 2016,
+    "developer": "Hi-Rez Studios",
+    "publisher": "Hi-Rez Studios",
+    "rawgRating": 3.08,
+    "metacritic": 78,
+    "steamPositivePct": 62,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Paladins》于 2016-09-15 发售，动作冒险、射击战术品类作品。RAWG 玩家评分 3.08/5（8721 人收藏，1429 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.08/5，Metacritic 78。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.08/5（1429 条评分）",
+      "Metacritic 媒体均分 78",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术"
+    ],
+    "platformsJson": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Steam Achievements",
+      "Multiplayer",
+      "steam-trading-cards",
+      "Co-op",
+      "cooperative",
+      "First-Person",
+      "Partial Controller Support",
+      "FPS"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 78,
+      "visuals": 76,
+      "story": 74,
+      "replayability": 75,
+      "audio": 76,
+      "value": 77
+    },
+    "wishlistCount": 8721,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 516,
+    "slug": "cities-skylines",
+    "titleZh": "Cities: Skylines",
+    "titleEn": "Cities: Skylines",
+    "coverImage": "/images/covers/cities-skylines.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2015-03-10",
+    "releaseYear": 2015,
+    "developer": "Colossal Order",
+    "publisher": "Paradox Interactive",
+    "rawgRating": 4.12,
+    "metacritic": 85,
+    "steamPositivePct": 82,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Cities: Skylines》于 2015-03-10 发售，策略战棋、模拟经营品类作品。RAWG 玩家评分 4.12/5（8685 人收藏，1542 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.12/5，Metacritic 85。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.12/5（1542 条评分）",
+      "Metacritic 媒体均分 85",
+      "策略战棋品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "strategy",
+      "simulation"
+    ],
+    "genresZhJson": [
+      "策略战棋",
+      "模拟经营"
+    ],
+    "platformsJson": [
+      "xbox",
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Steam Cloud",
+      "steam-trading-cards",
+      "Great Soundtrack",
+      "Partial Controller Support",
+      "Funny",
+      "Sandbox"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 85,
+      "visuals": 83,
+      "story": 81,
+      "replayability": 82,
+      "audio": 83,
+      "value": 84
+    },
+    "wishlistCount": 8685,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 517,
+    "slug": "far-cry-5",
+    "titleZh": "Far Cry 5",
+    "titleEn": "Far Cry 5",
+    "coverImage": "/images/covers/far-cry-5.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2018-03-27",
+    "releaseYear": 2018,
+    "developer": "Ubisoft",
+    "publisher": "Ubisoft Entertainment",
+    "rawgRating": 3.72,
+    "metacritic": 80,
+    "steamPositivePct": 74,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Far Cry 5》于 2018-03-27 发售，动作冒险、射击战术、开放世界品类作品。RAWG 玩家评分 3.72/5（8558 人收藏，2201 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.72/5，Metacritic 80。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.72/5（2201 条评分）",
+      "Metacritic 媒体均分 80",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "shooter",
+      "open-world"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "射击战术",
+      "开放世界"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Multiplayer",
+      "Atmospheric",
+      "steam-trading-cards",
+      "Co-op",
+      "Story Rich",
+      "Open World",
+      "cooperative"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 80,
+      "visuals": 78,
+      "story": 76,
+      "replayability": 77,
+      "audio": 78,
+      "value": 79
+    },
+    "wishlistCount": 8558,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
+  },
+  {
+    "id": 518,
+    "slug": "warhammer-vermintide-2",
+    "titleZh": "Warhammer: Vermintide 2",
+    "titleEn": "Warhammer: Vermintide 2",
+    "coverImage": "/images/covers/warhammer-vermintide-2.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2018-03-08",
+    "releaseYear": 2018,
+    "developer": "Fatshark",
+    "publisher": "Fatshark",
+    "rawgRating": 3.61,
+    "metacritic": 82,
+    "steamPositivePct": 72,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《Warhammer: Vermintide 2》于 2018-03-08 发售，动作冒险、独立精品品类作品。RAWG 玩家评分 3.61/5（8552 人收藏，782 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 3.61/5，Metacritic 82。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 3.61/5（782 条评分）",
+      "Metacritic 媒体均分 82",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "indie"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "独立精品"
+    ],
+    "platformsJson": [
+      "xbox",
+      "pc",
+      "playstation"
+    ],
+    "tagsJson": [
+      "Co-op",
+      "cooperative",
+      "Online Co-Op",
+      "Gore",
+      "Violent",
+      "Games Workshop"
+    ],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 82,
+      "visuals": 80,
+      "story": 78,
+      "replayability": 79,
+      "audio": 80,
+      "value": 81
+    },
+    "wishlistCount": 8552,
+    "createdAt": "2026-12-11T09:35:37.165Z",
+    "updatedAt": "2026-12-11T09:35:37.165Z"
   }
 ]
