@@ -90,6 +90,9 @@ jobs:
             node tools/expand-catalog.mjs --count="$IN_COUNT" --min-meta="$IN_MIN" --max-meta="$IN_MAX" $EXTRA
           fi
 
+      - name: Backfill real prices + PC specs (CheapShark / Steam)
+        run: node tools/backfill-prices-specs.mjs
+
       - name: Commit data changes
         run: |
           git config user.name "data-bot"
