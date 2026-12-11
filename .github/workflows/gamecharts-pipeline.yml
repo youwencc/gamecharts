@@ -93,6 +93,9 @@ jobs:
       - name: Backfill real prices + PC specs (CheapShark / Steam)
         run: node tools/backfill-prices-specs.mjs
 
+      - name: Backfill real covers (Steam library art)
+        run: node tools/backfill-covers.mjs
+
       - name: Commit data changes
         run: |
           git config user.name "data-bot"
