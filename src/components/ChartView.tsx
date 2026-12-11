@@ -479,7 +479,6 @@ export function ChartView({
                   <thead>
                     <tr className="border-b border-slate-200 bg-slate-50/90 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
                       <th className="w-16 py-3 pl-4 pr-2 text-center">{isEn ? "Rank" : "名次"}</th>
-                      <th className="w-20 px-2 py-3 text-center">{isEn ? "WoW" : "较上周"}</th>
                       <th className="px-3 py-3">{isEn ? "Game" : "游戏"}</th>
                       {isNew100 || isUpcomingChart ? (
                         <th className="w-28 px-3 py-3">{isEn ? "Release" : "发售日期"}</th>
@@ -531,9 +530,6 @@ export function ChartView({
                             >
                               {entry.rank}
                             </span>
-                          </td>
-                          <td className="px-2 py-3 text-center">
-                            <TrendBadge delta={entry.rankDelta} isNewEntry={entry.isNewEntry} />
                           </td>
                           <td className="px-3 py-3">
                             <div className="flex items-center gap-3 min-w-0">

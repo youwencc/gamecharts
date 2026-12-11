@@ -204,12 +204,12 @@ export default async function GameDetailPage({
 
         <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xs">
           <div className="grid grid-cols-1 lg:grid-cols-12">
-            <div className="relative aspect-[16/9] lg:col-span-5 lg:aspect-auto bg-slate-100">
-              <img
+              <div className="relative aspect-[16/9] lg:col-span-4 lg:aspect-auto bg-slate-100">
+                <img
                 src={game.coverImage}
-                alt={title}
-                style={{ objectPosition: game.coverPosition }}
-                className="h-full w-full object-cover"
+                  alt={title}
+                  style={{ objectPosition: game.coverPosition }}
+                  className="h-full max-h-[420px] w-full object-cover"
               />
               <div className="absolute left-3.5 top-3.5 flex flex-wrap items-center gap-1.5">
                 {game.isNewRelease && (
