@@ -1,5 +1,2 @@
 /*
   Impact-Site-Verification: 6c325268-1a71-4d64-b155-434cffa7c33e
-
-/images/*
-  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
