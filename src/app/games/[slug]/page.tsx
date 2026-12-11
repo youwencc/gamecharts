@@ -100,15 +100,16 @@ export async function generateMetadata({
   const { game, bestDeal } = detail;
   const priceSnippet = bestDeal ? `，当前最低 ${formatPrice(bestDeal.currentPrice)}` : "";
   return {
-    title: `${game.titleZh}（${game.titleEn}）评分、榜单排位与史低价格`,
-    description: `${game.titleZh} Metacritic ${game.metacritic} / RAWG ${game.rawgRating.toFixed(
+    title: `${game.titleZh}（${game.titleEn}）评分与史低价格 | gamecharts`,
+    description: `${game.titleZh}好玩吗？Metacritic ${game.metacritic} / RAWG ${game.rawgRating.toFixed(
       2
-    )} / Steam ${game.steamPositivePct}%${priceSnippet}。${game.editorialVerdict}`,
+    )} / Steam 好评率 ${game.steamPositivePct}%${priceSnippet}。整理它的评分解读、配置要求与多商店比价，帮你判断是否值得入手。`,
     keywords: [
       `${game.titleZh} 评分`,
       `${game.titleZh} 值得买吗`,
       `${game.titleZh} 史低`,
-      `${game.titleEn}`,
+      `${game.titleZh} 配置要求`,
+      game.titleEn,
       game.developer,
       ...game.genresZhJson.slice(0, 3),
     ],
@@ -140,11 +141,48 @@ export default async function GameDetailPage({
   const jsonLd = buildVideoGameJsonLd(game, deals);
   const topStanding = standings[0];
 
+  // FAQ for long-tail SEO (mirrors real search queries; also emitted as FAQPage JSON-LD)
+  const faqItems = [
+    {
+      q: `${title} 好玩吗？值得买吗？`,
+      a: `${title} Metacritic ${game.metacritic} 分、RAWG 社区评分 ${game.rawgRating.toFixed(2)}/5、Steam 好评率 ${game.steamPositivePct}%。${gameVerdictLoc(game, locale)}综合三线评分与编辑评测，${game.metacritic >= 85 ? "属于同类型中的上乘之作，值得入手" : "适合喜欢该类型的玩家按需入手"}。`,
+    },
+    {
+      q: `${title} 多少钱？现在史低价格是多少？`,
+      a: bestDeal
+        ? `${title} 当前最低价 ${formatPriceLoc(bestDeal.currentPrice, locale)}（${bestDeal.storeName}${bestDeal.discountPct > 0 ? `，- ${bestDeal.discountPct}%` : ""}），史低记录为 ${formatPriceLoc(bestDeal.historicalLowPrice, locale)}。建议关注本页比价表或加入心愿单等史低。`
+        : `${title} 暂未收录有效折扣信息，价格以各商店结算页为准。`,
+    },
+    {
+      q: `${title} 配置要求高吗？`,
+      a: specs
+        ? `${title} PC 版最低配置要求 ${specs.minimum.os} / ${specs.minimum.cpu} / ${specs.minimum.gpu} / ${specs.minimum.ram}；${specs.recommended ? `1080p 60FPS 推荐配置为 ${specs.recommended.gpu} + ${specs.recommended.ram}。` : "无官方推荐配置数据。"}完整配置表见上方「配置要求」版块。`
+        : `${title} 暂无 PC 配置需求数据，主机版（${game.platformsJson.map(getPlatformFullLabel).join("、")}）无配置门槛。`,
+    },
+    {
+      q: `${title} 是哪个工作室做的？什么时候发售？`,
+      a: `${title} 由 ${game.developer} 开发、${game.publisher} 发行，${game.releaseDate} 发售，登陆 ${game.platformsJson.map(getPlatformFullLabel).join("、")} 平台，参考通关时长约 ${game.playtimeHours} 小时。`,
+    },
+  ];
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqItems.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
       <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6">
@@ -643,6 +681,20 @@ export default async function GameDetailPage({
                   )}
                 </div>
               </Link>
+            ))}
+          </div>
+        </section>
+
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-2xs">
+          <h2 className="text-lg font-extrabold text-slate-900">
+            {isEn ? `FAQ about ${title}` : `${title} 常见问题`}
+          </h2>
+          <div className="mt-4 space-y-4">
+            {faqItems.map((f) => (
+              <div key={f.q} className="rounded-xl border border-slate-100 bg-slate-50/60 p-4">
+                <h3 className="text-sm font-bold text-slate-800">{f.q}</h3>
+                <p className="mt-1.5 text-sm leading-6 text-slate-600">{f.a}</p>
+              </div>
             ))}
           </div>
         </section>

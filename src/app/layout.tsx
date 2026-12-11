@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://gamecharts.cc"),
   title: {
     default: "全球游戏排行榜 gamecharts — Top 100 · 新游100 · 今日史低比价",
-    template: "%s | 全球游戏排行榜 gamecharts",
+    template: "%s | gamecharts",
   },
   description:
     "以 RAWG 评分与 Steam 热度数据打底，辅以中文编辑原创点评的结构化全球游戏排行榜。涵盖全球 Top 100、近 90 天新游排行榜 100、Steam 在线榜、多商店今日史低比价与游戏对比工具。",
