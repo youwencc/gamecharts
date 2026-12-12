@@ -4417,5 +4417,1007 @@
       "gpu": "2GB ATI Radeon HD 7970, 2GB NVIDIA GeForce GTX 770 or better",
       "storage": "70 GB available space"
     }
+  },
+  "path-of-exile-2": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Intel® Core™ i7-7700 or AMD™ Ryzen 5 2500x",
+      "ram": "8 GB RAM",
+      "gpu": "NVIDIA® GeForce® GTX 960 (3GB), Intel® Arc™ A380, or ATI Radeon™ RX 470",
+      "storage": "155 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10",
+      "cpu": "Intel® Core™ i5-10500 or AMD™ Ryzen 5 3700X",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA® GeForce® RTX 2060, Intel® Arc™ A770, or ATI Radeon™ RX 5600XT",
+      "storage": "155 GB available space"
+    }
+  },
+  "sulfur": {
+    "minimum": {
+      "os": "Windows 10 64-bit",
+      "cpu": "2.4 GHZ Dual Core Processor",
+      "ram": "8 GB RAM",
+      "gpu": "GTX 970 or equivalent",
+      "storage": "2 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10 64-bit",
+      "cpu": "2.4 GHZ Quad Core Processor",
+      "ram": "16 GB RAM",
+      "gpu": "GTX 1080 or equivalent",
+      "storage": "4 GB available space"
+    }
+  },
+  "reka": {
+    "minimum": {
+      "os": "Windows 10 64-bit version or newer",
+      "cpu": "Intel Core i5 6400 Or AMD Ryzen 5 1400",
+      "ram": "16 GB RAM",
+      "gpu": "Nvidia GeForce GTX 1060 6GB Or AMD Radeon RX 580",
+      "storage": "10 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10 64-bit version or newer",
+      "cpu": "Intel Core i5-8400 Or AMD Ryzen 5 3600X",
+      "ram": "16 GB RAM",
+      "gpu": "Nvidia GeForce RTX 2060 Or AMD Radeon RX 5700 XT",
+      "storage": "10 GB available space"
+    }
+  },
+  "enshrouded-2": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1060 (req. 6GB VRAM) / AMD Radeon RX 580 (req. 6GB VRAM) / Intel ARC A380",
+      "storage": "60 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA RTX 2070 Super (req. 6GB VRAM) / AMD Radeon RX 6700 XT (req. 6GB VRAM) / Intel ARC A770",
+      "storage": "60 GB available space"
+    }
+  },
+  "silent-hill-townfall-2": {
+    "minimum": {
+      "os": "Windows 11 x64",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 2060 Super / AMD Radeon RX 6600",
+      "storage": "75 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11 x64",
+      "cpu": "Unknown",
+      "ram": "32 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 3080 / AMD Radeon RX 7800 XT",
+      "storage": "75 GB available space"
+    }
+  },
+  "valheim": {
+    "minimum": {
+      "os": "Windows 10 or later",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "GeForce GTX 950 or Radeon HD 7970",
+      "storage": "1 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10 or later",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "GeForce GTX 1060 or Radeon RX 580",
+      "storage": "1 GB available space"
+    }
+  },
+  "onimusha-way-of-the-sword": {
+    "minimum": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "GeForce GTX 1660(6GB) / Radeon RX 5500 XT(8GB)",
+      "storage": "50 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "GeForce RTX 2060 Super (8GB) / Radeon RX 6600(8GB)",
+      "storage": "50 GB available space"
+    }
+  },
+  "the-blood-of-dawnwalker": {
+    "minimum": {
+      "os": "Windows 10, DirectX12",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GTX 1060 / Radeon RX 580",
+      "storage": "60 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10, DirectX12",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA RTX 4060 / Radeon RX 7600 XT / Intel Arc B580",
+      "storage": "60 GB available space"
+    }
+  },
+  "resonance-a-plague-tale-legacy": {
+    "minimum": {
+      "os": "Windows 10/11 64-bit",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "6 GB VRAM, AMD Radeon RX 5500 XT / Nvidia GeForce GTX 1060",
+      "storage": "75 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10/11 64-bit",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "8GB VRAM, AMD Radeon RX 6700 XT / Nvidia GeForce RTX 3060 Ti",
+      "storage": "75 GB available space"
+    }
+  },
+  "star-wars-zero-company": {
+    "minimum": {
+      "os": "64 bit Windows 10/11 (Windows 11 Recommended)",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "Nvidia GeForce GTX 1080, Radeon RX 5600 XT, or Intel ARC B580",
+      "storage": "50 GB available space"
+    },
+    "recommended": {
+      "os": "64 bit Windows 10/11 (Windows 11 Recommended)",
+      "cpu": "Unknown",
+      "ram": "32 GB RAM",
+      "gpu": "Nvidia Geforce RTX 3080 or Radeon RX 7800 XT",
+      "storage": "50 GB available space"
+    }
+  },
+  "mortal-shell-2": {
+    "minimum": {
+      "os": "Windows 10 / 11",
+      "cpu": "Intel Core i7-10700K @ 3.8 GHz or better or AMD Ryzen 5 3600 @ 3.6 GHz or better",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 2060 SUPER 8 GB or AMD Radeon RX 6600 8 GB",
+      "storage": "70 GB available space"
+    },
+    "recommended": null
+  },
+  "how-to-fish": {
+    "minimum": {
+      "os": "Windows 10+",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "GeForce GTX 1050, AMD RX 460 or equivalent",
+      "storage": "1 GB available space"
+    },
+    "recommended": null
+  },
+  "kotamon-my-sis-found-a-super-rare-card-in-her-cere": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "4 GB RAM",
+      "gpu": "GeForce 960 4gb VRAM or analogue",
+      "storage": "3 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "GeForce 1070 Ti or analogue",
+      "storage": "5 GB available space"
+    }
+  },
+  "the-sinking-city-2-2": {
+    "minimum": {
+      "os": "Windows 11 x64",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1070 | AMD RX 5700, 8GB VRAM",
+      "storage": "70 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11 x64",
+      "cpu": "Unknown",
+      "ram": "32 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti | AMD RX7900XT, 12GB VRAM",
+      "storage": "70 GB available space"
+    }
+  },
+  "servant-of-the-lake": {
+    "minimum": {
+      "os": "Microsoft® Windows® 10 or later",
+      "cpu": "2.4GHz Dual Core",
+      "ram": "4 GB RAM",
+      "gpu": "Unknown",
+      "storage": "1 GB available space"
+    },
+    "recommended": null
+  },
+  "pocket-waifu": {
+    "minimum": {
+      "os": "Microsoft® Windows® XP / Vista / 7 or higher",
+      "cpu": "Dual Core 2.0 GHz or higher",
+      "ram": "256 MB RAM",
+      "gpu": "Unknown",
+      "storage": "100 MB available space"
+    },
+    "recommended": null
+  },
+  "big-walk": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "12 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 750 TI, 2GB or AMD Radeon R7 370, 2 GB or Intel Arc A380, 6 GB",
+      "storage": "Unknown"
+    },
+    "recommended": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1070, 8 GB or Radeon RX 5600 XT, 8 GB or Intel Arc A750, 8GB",
+      "storage": "Unknown"
+    }
+  },
+  "beast-of-reincarnation": {
+    "minimum": {
+      "os": "Windows 10/11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1070 (8 GB) or AMD Radeon RX 580 (8 GB)",
+      "storage": "45 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 3060 (12 GB) or AMD Radeon RX 6700 XT (12 GB)",
+      "storage": "45 GB available space"
+    }
+  },
+  "corsair-cove": {
+    "minimum": {
+      "os": "Windows® 10 (64-bit)",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "NVIDIA® GeForce® GTX 1660 Super (6 GB) / AMD® Radeon™ RX 5600 XT (6 GB)",
+      "storage": "30 GB available space"
+    },
+    "recommended": {
+      "os": "Windows® 11 (64-bit)",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA® GeForce® RTX 2070 (8 GB) / AMD® Radeon™ RX 6600 XT (8 GB)",
+      "storage": "30 GB available space"
+    }
+  },
+  "bills-must-be-paid": {
+    "minimum": {
+      "os": "Windows 10 (64-bit)",
+      "cpu": "Intel Core i3-6100 / AMD FX-6300",
+      "ram": "2 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 660 / AMD Radeon HD 7870 (2 GB VRAM, DirectX 11)",
+      "storage": "2 GB available space"
+    },
+    "recommended": null
+  },
+  "halo-campaign-evolved": {
+    "minimum": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "AMD Radeon RX 6600, Intel Arc A580 or Nvidia Ge-Force RTX 2060 Super",
+      "storage": "100 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "32 GB RAM",
+      "gpu": "AMD Radeon RX 9070 or Nvidia 3080 Ti",
+      "storage": "100 GB available space"
+    }
+  },
+  "denshattack": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "12 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1050 Ti (4096 MB) or AMD Radeon RX 570 (4096 MB)",
+      "storage": "8 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1060 (6144 MB) or AMD Radeon RX 580 (8192 MB)",
+      "storage": "8 GB available space"
+    }
+  },
+  "pathogenic": {
+    "minimum": {
+      "os": "Windows 10 64-bit",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "GeForce GTX 1050 / Radeon RX 560",
+      "storage": "2 GB available space"
+    },
+    "recommended": null
+  },
+  "gothic-1-remake": {
+    "minimum": {
+      "os": "Windows 10 64bit / Windows 11 64bit",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "8 GB VRAM, AMD RX 6700 XT or NVIDIA GeForce RTX 2070",
+      "storage": "60 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10 64bit / Windows 11 64bit",
+      "cpu": "Unknown",
+      "ram": "32 GB RAM",
+      "gpu": "12 GB VRAM, Nvidia GeForce RTX 3070 Ti / AMD Radeon RX 6800 XT",
+      "storage": "60 GB available space"
+    }
+  },
+  "mina-the-hollower": {
+    "minimum": {
+      "os": "Windows 8 or later",
+      "cpu": "Unknown",
+      "ram": "4 GB RAM",
+      "gpu": "Intel HD 5000 (2013) / Radeon HD 7000 (2012) / Nvidia 900 Series (Maxwell, 2014)",
+      "storage": "860 MB available space"
+    },
+    "recommended": null
+  },
+  "007-first-light": {
+    "minimum": {
+      "os": "MICROSOFT WINDOWS 10/11, 64-BIT",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GFORCE GTX 1660, AMD RX 5700, INTEL DISCRETE GPU EQUIVALENT",
+      "storage": "80 GB available space"
+    },
+    "recommended": {
+      "os": "MICROSOFT WINDOWS 10/11, 64-BIT",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GEFORCE RTX 3060 TI, AMD RX 6700 XT, INTEL DISCRETE GPU EQUIVALENT",
+      "storage": "80 GB available space"
+    }
+  },
+  "paralives": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Intel Core i5 or AMD Ryzen 5 @ 2.5 GHz",
+      "ram": "12 GB RAM",
+      "gpu": "GTX 1060 or RX 6600 XT",
+      "storage": "20 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11",
+      "cpu": "Intel Core i5 or AMD Ryzen 5 @ 3.0 GHz",
+      "ram": "16 GB RAM",
+      "gpu": "RTX 2060 or RX 7600 XT",
+      "storage": "20 GB available space"
+    }
+  },
+  "lego-batman-legacy-of-the-dark-knight": {
+    "minimum": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 960, 4 GB or AMD Radeon RX 6400, 4 GB or Intel Arc A580, 8 GB",
+      "storage": "50 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 2070 SUPER, 8 GB or AMD Radeon RX 6650 XT, 8 GB or Intel Arc B580, 12 GB",
+      "storage": "50 GB available space"
+    }
+  },
+  "luna-abyss": {
+    "minimum": {
+      "os": "Windows 11 64-bit",
+      "cpu": "Intel Core i5-8600K / AMD Ryzen 5 2600",
+      "ram": "8 GB RAM",
+      "gpu": "Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 580",
+      "storage": "15 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11 64-bit",
+      "cpu": "Intel Core i5-10600K / AMD Ryzen 5 3600",
+      "ram": "8 GB RAM",
+      "gpu": "Nvidia GeForce GTX 1660 / AMD Radeon RX 590",
+      "storage": "15 GB available space"
+    }
+  },
+  "phonopolis": {
+    "minimum": {
+      "os": "Windows 7 (64-bit) or better",
+      "cpu": "Unknown",
+      "ram": "4 GB RAM",
+      "gpu": "DirectX 11 compatible GPU",
+      "storage": "15 GB available space"
+    },
+    "recommended": null
+  },
+  "black-jacket": {
+    "minimum": {
+      "os": "Windows 10 64-bit",
+      "cpu": "Unknown",
+      "ram": "4 GB RAM",
+      "gpu": "Dedicated GPU with base frequency 400 MHz or greater",
+      "storage": "1 GB available space"
+    },
+    "recommended": {
+      "os": "Requires a 64-bit processor and operating system",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "Intel Core i5 with release date 2014 or later OR AMD FX with release date 2015 or later",
+      "storage": "1 GB available space"
+    }
+  },
+  "the-dark-pictures-directive-8020": {
+    "minimum": {
+      "os": "Windows 10/11 64-bit",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 2060 / AMD Radeon RX 5700",
+      "storage": "40 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10/11 64-bit",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 3070 Ti / AMD Radeon RX 6800",
+      "storage": "40 GB available space"
+    }
+  },
+  "mixtape": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "Nvidia GeForce GTX 1650, 4GB or AMD Radeon RX 580, 8GB or Intel Arc A580, 8GB",
+      "storage": "12 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "GeForce RTX 3080, 10GB or AMD Radeon RX 7600 XT, 16GB.",
+      "storage": "12 GB available space"
+    }
+  },
+  "dungeon-clawler": {
+    "minimum": {
+      "os": "Windows® 7, Windows® 10",
+      "cpu": "Unknown",
+      "ram": "4 GB RAM",
+      "gpu": "GeForce GTX 660, Radeon RX 460 or similar dedicated graphics card",
+      "storage": "2 GB available space"
+    },
+    "recommended": null
+  },
+  "librarian-tidy-up-the-arcane-library": {
+    "minimum": {
+      "os": "64-bit Windows 10",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 980 Ti 6GB / AMD Radeon RX 6500XT",
+      "storage": "2 GB available space"
+    },
+    "recommended": {
+      "os": "64-bit Windows 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1080 / AMD Radeon RX 5700 XT",
+      "storage": "2 GB available space"
+    }
+  },
+  "heroes-of-might-magic-olden-era": {
+    "minimum": {
+      "os": "Windows® 10 (64-bit)",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "NVIDIA® GeForce® GTX 1650 (4 GB) / AMD® Radeon™ RX 5500 XT (4 GB) / Intel® Arc™ A580 (8 GB)",
+      "storage": "8 GB available space"
+    },
+    "recommended": {
+      "os": "Windows® 11 (64-bit)",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA® GeForce® GTX 1660 (6 GB) / AMD® Radeon™ RX 5600 OEM (6 GB) / Intel® Arc™ A750 (8 GB)",
+      "storage": "8 GB available space"
+    }
+  },
+  "the-last-gas-station": {
+    "minimum": {
+      "os": "Windows 10 64 bit",
+      "cpu": "Intel® Core™ i5-6402p CPU/AMD Ryzen 5 1600 or higher",
+      "ram": "8 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 960/AMD Radeon RX550",
+      "storage": "800 MB available space"
+    },
+    "recommended": null
+  },
+  "aphelion-2": {
+    "minimum": {
+      "os": "Windows 10 64-bit",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "GTX 1660",
+      "storage": "Unknown"
+    },
+    "recommended": null
+  },
+  "vampire-crawlers": {
+    "minimum": {
+      "os": "Windows 10 64bit",
+      "cpu": "Unknown",
+      "ram": "4 GB RAM",
+      "gpu": "DX11, DX12 capable",
+      "storage": "2 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10 64bit",
+      "cpu": "Unknown",
+      "ram": "4 GB RAM",
+      "gpu": "DX11, DX12 capable",
+      "storage": "2 GB available space"
+    }
+  },
+  "pragmata": {
+    "minimum": {
+      "os": "Windows 11 (64 bit)",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1660 6 GB / Radeon RX 5500 XT 8 GB",
+      "storage": "40 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11 (64 bit)",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 2060 Super 8GB / Radeon RX 6600 8GB",
+      "storage": "40 GB available space"
+    }
+  },
+  "mouse-pi-for-hire": {
+    "minimum": {
+      "os": "Windows 10 64-bit",
+      "cpu": "Unknown",
+      "ram": "12 GB RAM",
+      "gpu": "GeForce GTX 960 / Intel Xe 2 Graphics / Radeon RX 580",
+      "storage": "11 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "GeForce RTX 3060 / Intel Arc B570 / Radeon RX 7600",
+      "storage": "11 GB available space"
+    }
+  },
+  "replaced": {
+    "minimum": {
+      "os": "Windows 7 (64-bit)",
+      "cpu": "Unknown",
+      "ram": "4 GB RAM",
+      "gpu": "Nvidia Geforce GTX 550/equivalent or higher*",
+      "storage": "1 GB available space"
+    },
+    "recommended": null
+  },
+  "hozy": {
+    "minimum": {
+      "os": "Windows 10 64-bit",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1050 Ti / AMD Radeon RX 560",
+      "storage": "5 GB available space"
+    },
+    "recommended": null
+  },
+  "life-is-strange-reunion": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "12 GB RAM",
+      "gpu": "AMD Radeon RX 480, 8 GB / NVIDIA GeForce GTX 1660, 6 GB / Intel Arc A750, 8GB",
+      "storage": "30 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "AMD Radeon RX 6650 XT, 8 GB / NVIDIA GeForce RTX 3060 Ti, 8 GB",
+      "storage": "30 GB available space"
+    }
+  },
+  "crimson-desert": {
+    "minimum": {
+      "os": "Windows 10 64-bit",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "RX 5500 XT / GTX 1060",
+      "storage": "180 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10 64-bit",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "RX 6700 XT / RTX 2080",
+      "storage": "180 GB available space"
+    }
+  },
+  "scritchy-scratchy": {
+    "minimum": {
+      "os": "TBD",
+      "cpu": "TBD",
+      "ram": "8 GB RAM",
+      "gpu": "TBD",
+      "storage": "Unknown"
+    },
+    "recommended": {
+      "os": "TBD",
+      "cpu": "TBD",
+      "ram": "8 GB RAM",
+      "gpu": "TBD",
+      "storage": "Unknown"
+    }
+  },
+  "monster-hunter-stories-3-twisted-reflection": {
+    "minimum": {
+      "os": "Windows®11 (64-bit Required)",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1660(VRAM 6GB) or AMD Radeon RX 5500 XT(VRAM 8GB)",
+      "storage": "50 GB available space"
+    },
+    "recommended": {
+      "os": "Windows®11 (64-bit Required)",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 2060 Super(VRAM 8GB) or AMD Radeon RX 5700 XT(VRAM 8GB)",
+      "storage": "50 GB available space"
+    }
+  },
+  "greedfall-ii-the-dying-world": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1060, 6GB or AMD Radeon RX 5500 XT, 8GB",
+      "storage": "30 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDA GeForce RTX 3060 Ti, 8GB or AMD Radeon 6700XT, 12GB",
+      "storage": "30 GB available space"
+    }
+  },
+  "fatal-frame-ii-crimson-butterfly-remake": {
+    "minimum": {
+      "os": "Windows 11, 64bit",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "GeForce RTX 1050 Ti 4GB, Radeon R9 380X 4GB or higher",
+      "storage": "30 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11, 64bit",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "GeForce RTX 2060 6GB, Radeon RX 5700XT 8GB or higher",
+      "storage": "30 GB available space"
+    }
+  },
+  "marathon-2": {
+    "minimum": {
+      "os": "Windows 10 64-bit (latest Service Pack)",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1050 Ti (4 GB) / AMD Radeon RX 5500 XT (4 GB) / Intel Arc A580 (8 GB, with ReBAR on)",
+      "storage": "Version 12"
+    },
+    "recommended": {
+      "os": "Windows 10 64-bit (latest Service Pack)",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 2060 (6 GB) / AMD Radeon RX 5700 XT (8 GB) / Intel Arc A770 (16 GB, with ReBAR on)",
+      "storage": "Version 12"
+    }
+  },
+  "legacy-of-kain-defiance-remastered": {
+    "minimum": {
+      "os": "Windows 10 or later (64-Bit)",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "NVIDIA GTX 750 Ti / AMD RX 550 / Intel Iris Xe",
+      "storage": "20 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10 or later (64-Bit)",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA RTX 2080 / AMD RX 6750",
+      "storage": "20 GB available space"
+    }
+  },
+  "esoteric-ebb": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "NVIDIA GTX 1050 / AMD RX 560",
+      "storage": "8 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10/11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GTX 1060 / AMD RX 580",
+      "storage": "8 GB available space"
+    }
+  },
+  "horripilant": {
+    "minimum": {
+      "os": "Windows 7",
+      "cpu": "Unknown",
+      "ram": "2 GB RAM",
+      "gpu": "Integrated graphics with full Vulkan 1.0 support",
+      "storage": "400 MB available space"
+    },
+    "recommended": null
+  },
+  "kletka": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "6 GB RAM",
+      "gpu": "GeForce GTX 650",
+      "storage": "3 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "Geforce GTX 1080",
+      "storage": "4 GB available space"
+    }
+  },
+  "styx-blades-of-greed": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "12 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1060, 6 GB or AMD Radeon RX 590, 8 GB or Intel Arc A750, 8 GB",
+      "storage": "25 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 3070, 8GB or AMD Radeon RX 6800, 16 GB",
+      "storage": "25 GB available space"
+    }
+  },
+  "high-on-life-2": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1060 6 GB / AMD Radeon RX 5600 XT 6 GB / Intel Arc A380 6 GB",
+      "storage": "115 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "32 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 4080 16 GB",
+      "storage": "115 GB available space"
+    }
+  },
+  "reanimal": {
+    "minimum": {
+      "os": "Windows 10/11",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "GeForce GTX 1060 / Radeon RX 480",
+      "storage": "18 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10/11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "GeForce RTX 2060 / Radeon RX 6600XTTBD",
+      "storage": "18 GB available space"
+    }
+  },
+  "romeo-is-a-dead-man": {
+    "minimum": {
+      "os": "Windows11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "Nvidia GeForce GTX 1080, AMD Radeon RX 5600 XT",
+      "storage": "60 GB available space"
+    },
+    "recommended": {
+      "os": "Windows11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 3060Ti, AMD Radeon RX 7600",
+      "storage": "60 GB available space"
+    }
+  },
+  "crisol-theater-of-idols": {
+    "minimum": {
+      "os": "Windows 10 64-bit",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA® GeForce® RTX 2060 or AMD Radeon™ RX 6600",
+      "storage": "18 GB available space"
+    },
+    "recommended": null
+  },
+  "mewgenics": {
+    "minimum": {
+      "os": "Windows 10 64-bit",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "2GB VRAM, OpenGL 4.4 or better",
+      "storage": "6 GB available space"
+    },
+    "recommended": null
+  },
+  "nioh-3": {
+    "minimum": {
+      "os": "Windows® 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1060 VRAM 6GB, AMD Radeon RX 5600 XT (Rev. 2.0) VRAM 6GB",
+      "storage": "125 GB available space"
+    },
+    "recommended": {
+      "os": "Windows® 11",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 3060 Ti VRAM 8GB, AMD Radeon RX 6700 XT VRAM 12GB",
+      "storage": "125 GB available space"
+    }
+  },
+  "creature-kitchen": {
+    "minimum": {
+      "os": "Windows 10/11",
+      "cpu": "Unknown",
+      "ram": "3 GB RAM",
+      "gpu": "Nvidia GTX 960",
+      "storage": "1 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10/11",
+      "cpu": "Unknown",
+      "ram": "4 GB RAM",
+      "gpu": "Nvidia GTX 1060",
+      "storage": "1 GB available space"
+    }
+  },
+  "half-sword": {
+    "minimum": {
+      "os": "Windows 10 (64Bit)",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1060 (6GB), AMD Radeon RX 580",
+      "storage": "15 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10/11 (64Bit)",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 4070, AMD Radeon RX 7800 XT",
+      "storage": "15 GB available space"
+    }
+  },
+  "cairn": {
+    "minimum": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "GeForce GTX 1050 Ti (4096 MB), Radeon RX 570 (8192 MB)",
+      "storage": "10 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "Geforce RTX 2060 Super (6144 MB), Radeon RX 5700 (8192 MB)",
+      "storage": "10 GB available space"
+    }
+  },
+  "arknights-endfield": {
+    "minimum": {
+      "os": "Windows 10 64-bit",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 1060",
+      "storage": "60 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10 64-bit",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "storage": "60 GB available space"
+    }
+  },
+  "mio-memories-in-orbit": {
+    "minimum": {
+      "os": "Windows 10/11 64-bit",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "AMD Radeon RX 460 / Nvidia GeForce GTX 1050 Ti",
+      "storage": "4 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 10/11 64-bit",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "AMD Radeon RX 570 / Nvidia GeForce GTX 1650",
+      "storage": "4 GB available space"
+    }
+  },
+  "quarantine-zone-the-last-check": {
+    "minimum": {
+      "os": "Windows 10 x64 Bit",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "GeForce GeForce GTX 980 / Radeon RX 470 / Arc A380",
+      "storage": "12 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 11 x64 Bit",
+      "cpu": "Unknown",
+      "ram": "16 GB RAM",
+      "gpu": "GeForce RTX 2080 / Radeon RX 5700",
+      "storage": "12 GB available space"
+    }
+  },
+  "pathologic-3": {
+    "minimum": {
+      "os": "Windows 7/8/10/11 (64-bit)",
+      "cpu": "i3 / Ryzen 5",
+      "ram": "8 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 960",
+      "storage": "25 GB available space"
+    },
+    "recommended": {
+      "os": "Windows 7/8/10 (64-bit)",
+      "cpu": "i7 / Ryzen 7",
+      "ram": "16 GB RAM",
+      "gpu": "NVIDIA GeForce GTX 2070",
+      "storage": "25 GB available space"
+    }
+  },
+  "terminator-2d-no-fate": {
+    "minimum": {
+      "os": "Windows 10 version 21H1 (build 19043) or newer",
+      "cpu": "Intel Core i5 (x86, x64 architecture with SSE2 instruction set support, ARM64)",
+      "ram": "4 GB RAM",
+      "gpu": "1GB VRAM",
+      "storage": "1 GB available space"
+    },
+    "recommended": null
   }
 }
