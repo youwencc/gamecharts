@@ -1277,7 +1277,7 @@
     "releaseYear": 2025,
     "developer": "Warhorse Studios",
     "publisher": "Deep Silver",
-    "rawgRating": 4.34,
+    "rawgRating": 4.35,
     "metacritic": 90,
     "steamPositivePct": 94,
     "steamCcu": 48600,
@@ -4187,7 +4187,7 @@
     "releaseYear": 1998,
     "developer": "Valve Software",
     "publisher": "Valve",
-    "rawgRating": 4.38,
+    "rawgRating": 4.37,
     "metacritic": 96,
     "steamPositivePct": 88,
     "steamCcu": 0,
@@ -4480,7 +4480,7 @@
     "releaseYear": 2005,
     "developer": "Kojima Productions",
     "publisher": "Konami",
-    "rawgRating": 4.34,
+    "rawgRating": 4.33,
     "metacritic": 94,
     "steamPositivePct": 87,
     "steamCcu": 0,
@@ -5766,7 +5766,7 @@
     "releaseYear": 2004,
     "developer": "Criterion Games",
     "publisher": "Electronic Arts",
-    "rawgRating": 4.38,
+    "rawgRating": 4.39,
     "metacritic": 94,
     "steamPositivePct": 88,
     "steamCcu": 0,
@@ -10178,7 +10178,7 @@
     "releaseYear": 2001,
     "developer": "Square",
     "publisher": "Square",
-    "rawgRating": 4.38,
+    "rawgRating": 4.37,
     "metacritic": 92,
     "steamPositivePct": 88,
     "steamCcu": 0,
@@ -16556,7 +16556,7 @@
     "releaseYear": 2004,
     "developer": "Insomniac Games",
     "publisher": "Sony Computer Entertainment",
-    "rawgRating": 4.42,
+    "rawgRating": 4.43,
     "metacritic": 91,
     "steamPositivePct": 88,
     "steamCcu": 0,
@@ -18674,7 +18674,7 @@
     "releaseYear": 2018,
     "developer": "Playground Games",
     "publisher": "Microsoft Studios",
-    "rawgRating": 4.37,
+    "rawgRating": 4.36,
     "metacritic": 90,
     "steamPositivePct": 87,
     "steamCcu": 0,
@@ -35515,7 +35515,12 @@
       "city",
       "Gay"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/grand-theft-auto-iv-complete-edition-2189842.jpg",
+      "/images/screenshots/grand-theft-auto-iv-complete-edition-2189843.jpg",
+      "/images/screenshots/grand-theft-auto-iv-complete-edition-2189844.jpg",
+      "/images/screenshots/grand-theft-auto-iv-complete-edition-2189845.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 95,
@@ -35528,5 +35533,65 @@
     "wishlistCount": 257,
     "createdAt": "2026-12-11T10:55:34.761Z",
     "updatedAt": "2026-12-11T10:55:34.761Z"
+  },
+  {
+    "id": 520,
+    "slug": "the-legend-of-zelda-collectors-edition",
+    "titleZh": "The Legend of Zelda: Collector's Edition",
+    "titleEn": "The Legend of Zelda: Collector's Edition",
+    "coverImage": "/images/covers/the-legend-of-zelda-collectors-edition.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2003-11-07",
+    "releaseYear": 2003,
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "rawgRating": 4.27,
+    "metacritic": 95,
+    "steamPositivePct": 85,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《The Legend of Zelda: Collector's Edition》于 2003-11-07 发售，动作冒险、叙事冒险、角色扮演 RPG品类作品。RAWG 玩家评分 4.27/5（41 人收藏，11 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.27/5，Metacritic 95。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.27/5（11 条评分）",
+      "Metacritic 媒体均分 95",
+      "动作冒险品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "action",
+      "adventure",
+      "rpg"
+    ],
+    "genresZhJson": [
+      "动作冒险",
+      "叙事冒险",
+      "角色扮演 RPG"
+    ],
+    "platformsJson": [
+      "pc"
+    ],
+    "tagsJson": [
+      "demo",
+      "zelda"
+    ],
+    "screenshotsJson": [],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 95,
+      "visuals": 93,
+      "story": 91,
+      "replayability": 92,
+      "audio": 93,
+      "value": 94
+    },
+    "wishlistCount": 41,
+    "createdAt": "2026-12-12T11:25:23.834Z",
+    "updatedAt": "2026-12-12T11:25:23.834Z"
   }
 ]
