@@ -106,6 +106,9 @@ function getDealsWithGames(options?: {
   const sort = options?.sort ?? "popular";
 
   let rows: DealWithGame[] = dealsJson
+    // Orphan deals whose game vanished from games.json (CI refresh may drop
+    // entries) would crash every deals page — drop them at the data layer.
+    .filter((d) => gamesById.has(d.gameId))
     .filter((d) => (atlOnly ? d.isHistoricalLow : true))
     .filter((d) => (store ? d.storeSlug === store : true))
     .map((d) => {
