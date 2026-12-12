@@ -194,6 +194,8 @@ export function DealsTableClient({ initialDeals, lockedStore }: DealsTableClient
                             <img
                               src={deal.game.coverImage}
                               alt={title}
+                              loading="lazy"
+                              decoding="async"
                               className="h-10 w-[72px] rounded-lg object-cover border border-slate-200"
                             />
                           </Link>

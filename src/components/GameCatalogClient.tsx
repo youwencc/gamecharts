@@ -263,6 +263,8 @@ export function GameCatalogClient({
                   <img
                     src={game.coverImage}
                     alt={title}
+                    loading="lazy"
+                    decoding="async"
                     style={{ objectPosition: game.coverPosition }}
                     className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                   />
