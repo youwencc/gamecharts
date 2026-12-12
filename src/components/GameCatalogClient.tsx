@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import type { GameWithBestDeal } from "@/lib/queries";
 import { GENRES, PLATFORMS, YEARS, getPlatformLabel, getScoreBadgeClasses } from "@/lib/constants";
@@ -39,6 +39,13 @@ export function GameCatalogClient({
   const [atlOnly, setAtlOnly] = useState(false);
   const [newOnly, setNewOnly] = useState(false);
   const [sortBy, setSortBy] = useState<"rating" | "ccu" | "newest" | "price" | "discount">("rating");
+  const PAGE_SIZE = 50;
+  const [page, setPage] = useState(1);
+
+  // Any filter/sort change invalidates the current page
+  useEffect(() => {
+    setPage(1);
+  }, [query, genre, platform, year, atlOnly, newOnly, sortBy]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -81,6 +88,15 @@ export function GameCatalogClient({
     year !== "all" ||
     atlOnly ||
     newOnly;
+
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const safePage = Math.min(page, totalPages);
+  const pageGames = filtered.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE);
+
+  const gotoPage = (next: number) => {
+    setPage(Math.min(Math.max(1, next), totalPages));
+    document.getElementById("games-grid")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
 
   const resetAll = () => {
     setQuery("");
@@ -205,11 +221,13 @@ export function GameCatalogClient({
           <span className="text-xs text-slate-500 tabular-nums">
             {isEn ? (
               <>
+                Page <strong className="text-slate-900">{safePage}</strong> / {totalPages} ·{" "}
                 <strong className="text-slate-900">{filtered.length}</strong> indexed games
               </>
             ) : (
               <>
-                共匹配 <strong className="text-slate-900">{filtered.length}</strong> 款已入库游戏
+                第 <strong className="text-slate-900">{safePage}</strong> / {totalPages} 页 · 共匹配{" "}
+                <strong className="text-slate-900">{filtered.length}</strong> 款已入库游戏
               </>
             )}
           </span>
@@ -230,8 +248,8 @@ export function GameCatalogClient({
           </button>
         </div>
       ) : (
-        <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {filtered.map((game) => {
+        <div id="games-grid" className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {pageGames.map((game) => {
             const title = gameTitleLoc(game, locale);
             return (
               <article
@@ -312,6 +330,63 @@ export function GameCatalogClient({
           })}
         </div>
       )}
+
+      {totalPages > 1 && (
+        <nav
+          aria-label={isEn ? "Pagination" : "分页"}
+          className="mt-6 flex items-center justify-center gap-1.5"
+        >
+          <button
+            type="button"
+            onClick={() => gotoPage(safePage - 1)}
+            disabled={safePage === 1}
+            className="h-9 rounded-lg border border-slate-200 px-3 text-xs font-semibold text-slate-600 enabled:hover:border-indigo-200 enabled:hover:text-indigo-600 disabled:opacity-40"
+          >
+            {isEn ? "Prev" : "上一页"}
+          </button>
+          {paginationRange(safePage, totalPages).map((p, i) =>
+            p === "…" ? (
+              <span key={`gap-${i}`} className="px-1 text-xs text-slate-400">…</span>
+            ) : (
+              <button
+                key={p}
+                type="button"
+                onClick={() => gotoPage(p)}
+                aria-current={p === safePage ? "page" : undefined}
+                className={`h-9 min-w-9 rounded-lg border px-2.5 text-xs font-bold tabular-nums transition ${
+                  p === safePage
+                    ? "border-indigo-600 bg-indigo-600 text-white"
+                    : "border-slate-200 text-slate-600 enabled:hover:border-indigo-200 enabled:hover:text-indigo-600"
+                }`}
+              >
+                {p}
+              </button>
+            )
+          )}
+          <button
+            type="button"
+            onClick={() => gotoPage(safePage + 1)}
+            disabled={safePage === totalPages}
+            className="h-9 rounded-lg border border-slate-200 px-3 text-xs font-semibold text-slate-600 enabled:hover:border-indigo-200 enabled:hover:text-indigo-600 disabled:opacity-40"
+          >
+            {isEn ? "Next" : "下一页"}
+          </button>
+        </nav>
+      )}
     </div>
   );
+}
+
+// Compact page list with ellipsis: 1 … around(current) … last
+function paginationRange(current: number, total: number): Array<number | "…"> {
+  const set = new Set<number>([1, total, current - 1, current, current + 1].filter((p) => p >= 1 && p <= total));
+  const nums = [...set].sort((a, b) => a - b);
+  const out: Array<number | "…"> = [];
+  let prev = 0;
+  for (const n of nums) {
+    if (n - prev > 1) out.push("…");
+    out.push(n);
+    prev = n;
+  }
+  return out;
 }
