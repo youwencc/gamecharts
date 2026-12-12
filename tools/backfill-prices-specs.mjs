@@ -1,9 +1,26 @@
-// Cloud-side data completion: real prices (CheapShark) + PC specs (Steam appdetails,
+// Cloud-side data completion: real prices (CheapShark, Steam appdetails fallback) + PC specs (Steam appdetails,
 // PCGamingWiki fallback) for all games missing them.
 // Designed to run on GitHub Actions (direct internet). Local dev may need proxy.
 // Usage: node tools/backfill-prices-specs.mjs [--dry-run]
 import "dotenv/config";
 import { readFileSync, writeFileSync } from "node:fs";
+
+// store search page builders (mirror of src/lib/constants.ts storeSearchUrl, keyed by CheapShark storeID)
+const CS_STORE_SEARCH = {
+  "1": (q) => `https://store.steampowered.com/search/?term=${q}`,
+  "3": (q) => `https://www.greenmangaming.com/search?query=${q}`,
+  "6": (q) => `https://www.gog.com/en/search?query=${q}`,
+  "8": (q) => `https://www.nuuvem.com.br/search?q=${q}`,
+  "13": (q) => `https://www.winstore.com.br/search?q=${q}`,
+  "15": (q) => `https://www.epicgames.com/store/zh-CN/search?q=${q}`,
+  "25": (q) => `https://www.humblebundle.com/search?query=${q}`,
+  "30": (q) => `https://www.gamebillet.com/search?q=${q}`,
+  "31": (q) => `https://www.gamesplanet.com/search?q=${q}`,
+};
+const csStoreUrl = (storeID, title) => (CS_STORE_SEARCH[storeID] || CS_STORE_SEARCH["1"])(encodeURIComponent(title));
+const STORE_URL_BY_SLUG = {
+  steam: (t) => `https://store.steampowered.com/search/?term=${encodeURIComponent(t)}`,
+};
 
 const args = process.argv.slice(2);
 const DRY = args.includes("--dry-run");
@@ -21,7 +38,10 @@ const specTargets = new Set(
   Object.keys(specs).filter((k) => k !== "_comment")
 );
 const targets = games.filter((g) => !withDeal.has(g.id) || !specTargets.has(g.slug));
-console.log(`backfill-prices-specs: ${targets.length} games to complete`);
+const limitArg = args.find((a) => a.startsWith("--limit="));
+const LIMIT = limitArg ? parseInt(limitArg.split("=")[1], 10) : 0;
+const runList = LIMIT > 0 ? targets.slice(0, LIMIT) : targets;
+console.log(`backfill-prices-specs: ${runList.length}/${targets.length} games to complete`);
 
 // steam appid cache lookup via store search
 const steamSearch = async (term) => {
@@ -72,20 +92,24 @@ const STORE_NAMES = { "1": "Steam", "2": "GamersGate", "3": "GreenManGaming", "4
 let addedDeals = 0, addedSpecs = 0, noData = 0, failed = 0;
 let nextDealId = Math.max(0, ...deals.map((d) => d.id)) + 1;
 
-for (const g of targets) {
+for (const g of runList) {
   try {
     const items = await steamSearch(g.titleEn);
     await sleep(350);
-    const cs = await cheapsharkSearch(g.titleEn);
+    const cs = await cheapsharkSearch(g.titleEn).catch(() => []);
     await sleep(350);
     const top = items[0];
     const csHit = cs.find((h) => top && h.steamAppID === String(top.id)) || cs[0];
+    // one appdetails call per game, shared by price fallback + specs
+    const app = top ? await steamAppDetails(top.id) : null;
+    await sleep(350);
+    const dealBefore = deals.length;
 
     // --- price row ---
     if (!withDeal.has(g.id) && csHit) {
-      const dRes = await fetch(`https://www.cheapshark.com/api/1.0/games?id=${csHit.gameID}`, { signal: AbortSignal.timeout(15000) });
+      const dRes = await fetch(`https://www.cheapshark.com/api/1.0/games?id=${csHit.gameID}`, { signal: AbortSignal.timeout(15000) }).catch(() => null);
       await sleep(350);
-      if (dRes.ok) {
+      if (dRes && dRes.ok) {
         const info = await dRes.json();
         const best = (info.deals || []).slice().sort((a, b) => a.price - b.price)[0];
         if (best) {
@@ -104,7 +128,7 @@ for (const g of targets) {
             historicalLowPrice: info.cheapestPrice ? Math.round(parseFloat(info.cheapestPrice.price) * USD2CNY) : price,
             regionNote: "国际区参考价（USD 折算）",
             drm: "Steam Key",
-            affiliateUrl: csHit.steamAppID ? `https://store.steampowered.com/app/${csHit.steamAppID}` : "",
+            affiliateUrl: csHit.steamAppID && best.storeID === "1" ? `https://store.steampowered.com/app/${csHit.steamAppID}` : csStoreUrl(best.storeID, g.titleEn),
             clickCount: 0,
             expiresAt: "",
             updatedAt: new Date().toISOString(),
@@ -114,16 +138,40 @@ for (const g of targets) {
       }
     }
 
-    // --- specs from Steam appdetails ---
-    if (!specTargets.has(g.slug) && top) {
-      const app = await steamAppDetails(top.id);
-      await sleep(350);
+    // --- specs from the shared appdetails payload ---
+    if (!specTargets.has(g.slug) && app) {
       const min = parseSpec(app?.pc_requirements?.minimum || "");
       const rec = parseSpec(app?.pc_requirements?.recommended || "");
       if (min) {
         specs[g.slug] = { minimum: min, recommended: rec };
         addedSpecs++;
       }
+    }
+
+    // --- Steam price_overview fallback when CheapShark had nothing ---
+    if (!withDeal.has(g.id) && deals.length === dealBefore && app?.price_overview) {
+      const ov = app.price_overview;
+      const price = Math.round(ov.final / 100 * USD2CNY);
+      const retail = Math.round(ov.initial / 100 * USD2CNY);
+      deals.push({
+        id: nextDealId++,
+        gameId: g.id,
+        storeSlug: "steam",
+        storeName: "Steam",
+        currency: "CNY",
+        originalPrice: Math.max(retail, price),
+        currentPrice: price,
+        discountPct: ov.initial > 0 ? Math.round((1 - ov.final / ov.initial) * 100) : 0,
+        isHistoricalLow: false,
+        historicalLowPrice: price,
+        regionNote: "国际区参考价（USD 折算）",
+        drm: "Steam",
+        affiliateUrl: STORE_URL_BY_SLUG.steam(g.titleEn),
+        clickCount: 0,
+        expiresAt: "",
+        updatedAt: new Date().toISOString(),
+      });
+      addedDeals++;
     }
 
     if (!withDeal.has(g.id) && !deals.some((d) => d.gameId === g.id)) noData++;

@@ -498,17 +498,17 @@ export function ChartView({
             </div>
           ) : (
             <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xs">
-              <div className="overflow-x-auto">
-                <table className="w-full min-w-[760px] border-collapse text-left">
+              <div className="hidden lg:block">
+                <table className="w-full border-collapse text-left">
                   <thead>
                     <tr className="border-b border-slate-200 bg-slate-50/90 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
-                      <th className="w-16 py-3 pl-4 pr-2 text-center">{isEn ? "Rank" : "名次"}</th>
+                      <th className="w-14 py-3 pl-4 pr-2 text-center">{isEn ? "Rank" : "名次"}</th>
                       <th className="px-3 py-3">{isEn ? "Game" : "游戏"}</th>
                       {isNew100 || isUpcomingChart ? (
                         <th className="w-28 px-3 py-3">{isEn ? "Release" : "发售日期"}</th>
                       ) : null}
-                      <th className="w-24 px-3 py-3 text-center">{isEn ? "Score" : "综合评分"}</th>
-                      <th className="w-36 px-3 py-3">
+                      <th className="w-20 px-3 py-3 text-center">{isEn ? "Score" : "评分"}</th>
+                      <th className="w-32 px-3 py-3">
                         {isUpcomingChart
                           ? isEn
                             ? "Follows"
@@ -516,19 +516,19 @@ export function ChartView({
                           : isNew100
                           ? isEn
                             ? "30d / Online"
-                            : "首月增速 / 在线"
+                            : <><span className="xl:hidden">增速/在线</span><span className="hidden xl:inline">首月增速/在线</span></>
                           : isEn
                           ? "Steam CCU"
                           : "Steam 在线"}
                       </th>
-                      <th className="w-40 px-3 py-3 text-right">
+                      <th className="w-36 px-3 py-3 text-right">
                         {isUpcomingChart
                           ? isEn
                             ? "Pre-Order"
                             : "预购参考"
                           : isEn
                           ? "Best Price"
-                          : "当前最低价"}
+                          : <><span className="xl:hidden">最低价</span><span className="hidden xl:inline">当前最低价</span></>}
                       </th>
                       <th className="w-28 py-3 pl-2 pr-4 text-right">{isEn ? "Actions" : "操作"}</th>
                     </tr>
@@ -561,6 +561,7 @@ export function ChartView({
                                 <img
                                   src={game.coverImage}
                                   alt={title}
+                                  loading="lazy"
                                   style={{ objectPosition: game.coverPosition }}
                                   className="h-10 w-[72px] rounded-lg object-cover border border-slate-200/80 transition group-hover:scale-[1.03]"
                                 />
@@ -658,7 +659,7 @@ export function ChartView({
                             <div className="flex flex-col items-end">
                               <DealCtaButton deal={bestDeal} isUpcoming={game.isUpcoming} />
                               {bestDeal && bestDeal.discountPct > 0 && (
-                                <span className="mt-0.5 text-[10px] text-slate-400 tabular-nums">
+                                <span className="mt-0.5 max-w-full truncate text-[10px] text-slate-400 tabular-nums">
                                   {isEn ? "MSRP " : "原价 "}
                                   <s className="mr-1">{formatPriceLoc(bestDeal.originalPrice, locale)}</s>
                                   {bestDeal.storeName}
@@ -696,6 +697,50 @@ export function ChartView({
                   </tbody>
                 </table>
               </div>
+              {/* Compact responsive cards below lg — no horizontal scroll */}
+              <ul className="divide-y divide-slate-100 lg:hidden">
+                {tableRows.map((entry) => {
+                  const { game, bestDeal } = entry;
+                  const title = gameTitleLoc(game, locale);
+                  return (
+                    <li key={entry.id} className="flex items-center gap-3 px-3 py-3 sm:px-4">
+                      <span
+                        className={`inline-flex h-7 w-8 shrink-0 items-center justify-center rounded-md text-xs font-extrabold tabular-nums ${
+                          entry.rank === 1
+                            ? "bg-amber-100 text-amber-700"
+                            : entry.rank === 2
+                            ? "bg-slate-200 text-slate-600"
+                            : entry.rank === 3
+                            ? "bg-orange-100 text-orange-700"
+                            : "bg-slate-50 text-slate-500"
+                        }`}
+                      >
+                        {entry.rank}
+                      </span>
+                      <img
+                        src={game.coverImage}
+                        alt=""
+                        loading="lazy"
+                        className="h-12 w-9 shrink-0 rounded-md object-cover"
+                      />
+                      <div className="min-w-0 flex-1">
+                        <Link
+                          href={`/games/${game.slug}`}
+                          className="block truncate text-sm font-semibold text-slate-900 hover:text-indigo-600"
+                        >
+                          {title}
+                        </Link>
+                        <div className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-slate-500 tabular-nums">
+                          {(isNew100 || isUpcomingChart) && <span>{game.releaseDate}</span>}
+                          {isNew100 && <span>{isEn ? "30d " : "首月 "}{formatGrowth(game.growthRate30d)}</span>}
+                          <span>MC {game.metacritic ?? "—"}</span>
+                        </div>
+                      </div>
+                      <DealCtaButton deal={bestDeal} isUpcoming={game.isUpcoming} />
+                    </li>
+                  );
+                })}
+              </ul>
             </div>
           )}
         </section>

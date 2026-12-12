@@ -15,6 +15,10 @@
 
 html {
   scroll-behavior: smooth;
+  /* Chromium 121+ on Win11 defaults to auto-hiding overlay scrollbars;
+     custom scrollbar styling opts the page out of overlay mode so the
+     scrollbar stays visible. */
+  scrollbar-color: #cbd5e1 transparent;
 }
 
 .tabular-nums {

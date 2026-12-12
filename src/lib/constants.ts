@@ -126,6 +126,50 @@ export function getStoreInfo(slug: string) {
   );
 }
 
+// Store search page (fallback when a deal row has no real store URL)
+export function storeSearchUrl(slug: string, title: string): string {
+  const q = encodeURIComponent(title);
+  switch (slug) {
+    case "steam":
+      return `https://store.steampowered.com/search/?term=${q}`;
+    case "epic":
+      return `https://store.epicgames.com/zh-CN/search?q=${q}`;
+    case "gmg":
+      return `https://www.greenmangaming.com/search?query=${q}`;
+    case "cdkeys":
+      return `https://www.cdkeys.com/search?q=${q}`;
+    case "humble":
+      return `https://www.humblebundle.com/store/search?sort=bestselling&search=${q}`;
+    case "fanatical":
+      return `https://www.fanatical.com/en/search?search=${q}`;
+    default:
+      return `https://www.google.com/search?q=${q}`;
+  }
+}
+
+// Official first-party store deep links, derived from game platforms — real URLs,
+// no fabricated data. Used by the game detail "official stores" block.
+export function officialStoreLinks(
+  platformsJson: string | string[],
+  titleEn: string
+): Array<{ name: string; url: string; badgeClass: string }> {
+  const q = encodeURIComponent(titleEn);
+  const out: Array<{ name: string; url: string; badgeClass: string }> = [];
+  try {
+    const plats: string[] = typeof platformsJson === "string" ? JSON.parse(platformsJson || "[]") : platformsJson;
+    for (const p of plats) {
+      if (p.includes("pc")) out.push({ name: "Steam", url: `https://store.steampowered.com/search/?term=${q}`, badgeClass: "bg-slate-900 text-white" });
+      else if (p.includes("playstation")) out.push({ name: "PlayStation Store", url: `https://store.playstation.com/zh-hans-cn/search/${q}`, badgeClass: "bg-blue-600 text-white" });
+      else if (p.includes("xbox")) out.push({ name: "Xbox Store", url: `https://www.xbox.com/zh-CN/games/all-games?q=${q}`, badgeClass: "bg-green-600 text-white" });
+      else if (p.includes("switch") || p.includes("nintendo")) out.push({ name: "任天堂 eShop", url: `https://store-jp.nintendo.com/list/software/?q=${q}`, badgeClass: "bg-red-600 text-white" });
+    }
+  } catch {
+    /* ignore malformed platforms */
+  }
+  if (out.length === 0) out.push({ name: "Steam", url: `https://store.steampowered.com/search/?term=${q}`, badgeClass: "bg-slate-900 text-white" });
+  return out.slice(0, 4);
+}
+
 export function chartHrefFromSlug(slug: string): string {
   if (slug.startsWith("genre-")) {
     return `/charts/genre/${slug.slice(6)}`;
