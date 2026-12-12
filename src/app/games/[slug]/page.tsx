@@ -50,6 +50,8 @@ import {
   getPlatformLabel,
   getScoreBadgeClasses,
   getStoreInfo,
+  officialStoreLinks,
+  storeSearchUrl,
 } from "@/lib/constants";
 import {
   RADAR_LABELS_LOC,
@@ -551,8 +553,8 @@ export default async function GameDetailPage({
                             ? "Standard price"
                             : "常态零售价"}
                         </span>
-                        <a
-                          href={`/api/out/${deal.id}`}
+                          <a
+                          href={deal.affiliateUrl || storeSearchUrl(deal.storeSlug, title)}
                           target="_blank"
                           rel="sponsored noopener noreferrer"
                           className={`inline-flex items-center gap-1 rounded-lg px-3 py-1.5 text-xs font-semibold text-white transition ${
@@ -573,6 +575,43 @@ export default async function GameDetailPage({
                 {isEn
                   ? "* Affiliate links may earn a small commission at no extra cost to you. Verify DRM & region before checkout."
                   : "* 购买链接含联盟追踪参数，不会增加您的购入成本。实际价格与区服限制请以商店结算页为准。"}
+              </p>
+            </section>
+
+            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-2xs">
+              <h2 className="text-sm font-bold text-slate-900 mb-3">
+                {isEn ? "Official Stores" : "官方商店"}
+              </h2>
+              {deals.length === 0 && (
+                <p className="mb-3 text-xs leading-5 text-slate-500">
+                  {isEn
+                    ? "No price snapshot indexed for this title yet — jump to an official store below to check the current price."
+                    : "本作暂未收录价格快照——通过下方官方商店直达链接查询实时价格。"}
+                </p>
+              )}
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                {officialStoreLinks(game.platformsJson, game.titleEn).map((s) => (
+                  <a
+                    key={s.name}
+                    href={s.url}
+                    target="_blank"
+                    rel="sponsored noopener noreferrer"
+                    className="flex items-center justify-between gap-2 rounded-xl border border-slate-200 px-3 py-2.5 text-xs font-semibold text-slate-700 transition hover:border-indigo-300 hover:bg-indigo-50/40"
+                  >
+                    <span className="flex items-center gap-2">
+                      <span className={`rounded px-1.5 py-0.5 text-[10px] font-bold ${s.badgeClass}`}>{s.name}</span>
+                    </span>
+                    <span className="flex items-center gap-1 text-[10px] font-medium text-indigo-600">
+                      {isEn ? "Visit store" : "进入商店"}
+                      <ExternalLink className="h-3 w-3" />
+                    </span>
+                  </a>
+                ))}
+              </div>
+              <p className="mt-2.5 text-[10px] leading-4 text-slate-400">
+                {isEn
+                  ? "Links go to official store search for this title. Availability varies by region."
+                  : "链接指向各官方商店的本作搜索页，商品 availability 因区服而异。"}
               </p>
             </section>
 
