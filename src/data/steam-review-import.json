@@ -1,0 +1,870 @@
+{
+  "stellar-horizon-rebirth": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:45:55.484Z"
+  },
+  "iron-vanguard-protocol": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:46:14.351Z"
+  },
+  "starlight-meadows": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:46:16.158Z"
+  },
+  "chronicles-of-ash-blade": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:46:17.895Z"
+  },
+  "apex-drift-touge": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:46:19.655Z"
+  },
+  "wild-frontier-wyverns": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:46:24.285Z"
+  },
+  "neon-syndicate-zero": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:46:33.104Z"
+  },
+  "zelda-tears-kingdom-switch2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:02.189Z"
+  },
+  "aether-rift-survivors": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:06.167Z"
+  },
+  "verdant-rails-tycoon": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:07.967Z"
+  },
+  "valkyrie-tactics-crown": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:09.931Z"
+  },
+  "grand-prix-apex-2026": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:11.676Z"
+  },
+  "the-legend-of-zelda-ocarina-of-time": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:26.849Z"
+  },
+  "soulcalibur-1998": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:28.607Z"
+  },
+  "metroid-prime": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:32.653Z"
+  },
+  "super-mario-odyssey": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:36.624Z"
+  },
+  "super-mario-galaxy-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:38.398Z"
+  },
+  "super-mario-galaxy": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:40.147Z"
+  },
+  "the-legend-of-zelda-breath-of-the-wild": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:41.936Z"
+  },
+  "the-legend-of-zelda-breath-of-the-wild-sequel": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:45.886Z"
+  },
+  "goldeneye-007-1997": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:49.852Z"
+  },
+  "uncharted-2-among-thieves": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:47:56.178Z"
+  },
+  "metal-gear-solid-3-subsistence": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:48:07.085Z"
+  },
+  "divinity-original-sin-ii-definitive-edition": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:48:17.380Z"
+  },
+  "god-of-war-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:48:19.460Z"
+  },
+  "super-mario-64-1996": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:48:33.690Z"
+  },
+  "jet-set-radio-2012": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:48:42.483Z"
+  },
+  "the-elder-scrolls-v-skyrim-legendary-edition": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:48:49.945Z"
+  },
+  "resident-evil-code-veronica": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:48:52.329Z"
+  },
+  "sid-meiers-civilization-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:48:56.863Z"
+  },
+  "the-orange-box": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:49:07.813Z"
+  },
+  "burnout-3-takedown": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:49:09.553Z"
+  },
+  "the-legend-of-zelda-ocarina-of-time-3d": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:49:11.299Z"
+  },
+  "super-mario-advance-4-super-mario-bros-3": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:49:13.044Z"
+  },
+  "divinity-original-sin-enhanced-edition": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:49:14.784Z"
+  },
+  "pro-evolution-soccer-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:49:39.810Z"
+  },
+  "ssx-2000": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:49:41.736Z"
+  },
+  "super-smash-bros-ultimate": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:49:45.706Z"
+  },
+  "skies-of-arcadia": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:49:49.790Z"
+  },
+  "ssx-3": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:49:51.536Z"
+  },
+  "mario-kart-super-circuit": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:49:53.281Z"
+  },
+  "gran-turismo-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:49:55.050Z"
+  },
+  "castlevania-sotn": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:49:56.792Z"
+  },
+  "starcraft-ii-wings-of-liberty": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:03.052Z"
+  },
+  "unreal-tournament-2004": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:04.793Z"
+  },
+  "maniac-mansion-day-of-the-tentacle": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:06.537Z"
+  },
+  "gears-of-war-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:10.597Z"
+  },
+  "super-mario-3d-world": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:12.328Z"
+  },
+  "the-legend-of-zelda-skyward-sword": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:14.072Z"
+  },
+  "super-smash-bros-brawl": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:18.152Z"
+  },
+  "paper-mario": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:19.890Z"
+  },
+  "starcraft-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:23.863Z"
+  },
+  "unreal-tournament-2004-editors-choice-edition": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:25.669Z"
+  },
+  "uncharted-4-a-thiefs-end": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:29.667Z"
+  },
+  "cut-the-rope": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:31.407Z"
+  },
+  "demons-souls-remake": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:39.889Z"
+  },
+  "soulcalibur-ii": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:43.938Z"
+  },
+  "soul-caliber-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:45.772Z"
+  },
+  "forza-motorsport": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:47.510Z"
+  },
+  "the-witcher-3-game-of-the-year": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:51.608Z"
+  },
+  "vagrant-story": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:53.372Z"
+  },
+  "parappa-the-rapper": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:57.324Z"
+  },
+  "super-smash-bros-melee-2001": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:50:59.073Z"
+  },
+  "metroid-prime-2-echoes": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:00.814Z"
+  },
+  "eternal-darkness": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:02.556Z"
+  },
+  "wave-race-64": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:04.305Z"
+  },
+  "conkers-bad-fur-day": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:06.036Z"
+  },
+  "medal-of-honor-1999": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:07.775Z"
+  },
+  "ssx-tricky": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:09.611Z"
+  },
+  "super-mario-sunshine": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:11.369Z"
+  },
+  "the-witcher-3-wild-hunt-blood-and-wine": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:15.409Z"
+  },
+  "age-of-empires-ii-age-of-kings": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:28.608Z"
+  },
+  "unreal-tournament": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:31.277Z"
+  },
+  "warcraft-3-reign-of-chaos": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:47.733Z"
+  },
+  "sid-meiers-gettysburg": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:49.797Z"
+  },
+  "banjo-kazooie": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:56.470Z"
+  },
+  "fire-emblem-awakening": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:58.217Z"
+  },
+  "metroid-fusion": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:51:59.954Z"
+  },
+  "age-of-empires-the-age-of-kings": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:52:01.716Z"
+  },
+  "super-mario-world": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:52:03.461Z"
+  },
+  "super-mario-world-super-mario-advance-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:52:05.199Z"
+  },
+  "bayonetta-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:52:06.930Z"
+  },
+  "mario-kart-8-deluxe": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:52:08.665Z"
+  },
+  "the-walking-dead": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:52:10.730Z"
+  },
+  "unreal-tournament-game-of-the-year-edition": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:52:12.488Z"
+  },
+  "out-of-the-park-baseball-17": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:52:18.721Z"
+  },
+  "rome-total-war-collection": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:52:20.492Z"
+  },
+  "uncharted-3-drakes-deception": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:52:31.748Z"
+  },
+  "rock-band-3": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:52:33.520Z"
+  },
+  "bloodborne": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:52:42.340Z"
+  },
+  "altos-adventure": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:52:53.361Z"
+  },
+  "dragon-quest-xi-s-echoes-of-an-elusive-age-definit": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:02.340Z"
+  },
+  "nier-automata-game-of-the-yorha-edition": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:04.074Z"
+  },
+  "klonoa-2-lunateas-veil": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:05.820Z"
+  },
+  "ninja-gaiden-2004": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:09.793Z"
+  },
+  "shadow-of-the-colossus-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:11.532Z"
+  },
+  "spyro-year-of-the-dragon": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:17.743Z"
+  },
+  "yoshis-island": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:19.500Z"
+  },
+  "mario-tennis-2000": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:21.237Z"
+  },
+  "castlevania-circle-of-the-moon-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:22.986Z"
+  },
+  "castlevania-aria-of-sorrow-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:24.730Z"
+  },
+  "shadow-of-the-colossus-2018": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:26.466Z"
+  },
+  "cinco-paus": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:30.464Z"
+  },
+  "killzone-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:32.195Z"
+  },
+  "world-of-warcraft-wrath-of-the-lich-king": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:33.934Z"
+  },
+  "world-of-warcraft-the-burning-crusade": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:35.669Z"
+  },
+  "no-one-lives-forever-2-a-spy-in-harms-way": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:41.946Z"
+  },
+  "medal-of-honor-allied-assault": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:48.281Z"
+  },
+  "myth-the-fallen-lords": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:50.020Z"
+  },
+  "gears-of-war-3": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:53:51.758Z"
+  },
+  "the-legend-of-zelda-a-link-between-worlds": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:54:02.404Z"
+  },
+  "metroid-prime-trilogy": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:54:06.480Z"
+  },
+  "mario-kart-ds": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:54:08.421Z"
+  },
+  "batman-arkham-city-goty": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:54:25.764Z"
+  },
+  "god-of-war-chains-of-olympus": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:54:36.486Z"
+  },
+  "crash-bandicoot-warped": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:54:40.439Z"
+  },
+  "shadow-of-the-colossus": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:54:48.893Z"
+  },
+  "ratchet-clank-up-your-arsenal": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:54:50.633Z"
+  },
+  "deus-ex-human-revolution-directors-cut": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:54:56.826Z"
+  },
+  "twisted-metal-black": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:55:09.768Z"
+  },
+  "asphalt-8-airborne": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:55:40.049Z"
+  },
+  "animal-crossing-2019": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:00.778Z"
+  },
+  "nierautomata-become-as-gods-edition": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:02.561Z"
+  },
+  "n-o-v-a-2-near-orbit-vanguard-alliance": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:06.749Z"
+  },
+  "rayman-revolution": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:14.503Z"
+  },
+  "astro-bot-rescue-mission": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:18.679Z"
+  },
+  "panzer-dragoon-orta": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:27.242Z"
+  },
+  "viewtiful-joe-2003": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:28.975Z"
+  },
+  "timesplitters-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:30.734Z"
+  },
+  "donkey-kong-64": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:32.484Z"
+  },
+  "beetle-adventure-racing": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:34.563Z"
+  },
+  "tony-hawks-underground": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:36.301Z"
+  },
+  "the-witcher-3-wild-hunt-hearts-of-stone": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:48.844Z"
+  },
+  "world-of-warcraft-cataclysm": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:50.767Z"
+  },
+  "the-chronicles-of-riddick-escape-from-butcher-bay": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:56:52.509Z"
+  },
+  "portal-still-alive": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:57:03.579Z"
+  },
+  "banjo-tooie": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:57:07.528Z"
+  },
+  "the-legend-of-zelda-the-wind-waker-hd": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:57:09.271Z"
+  },
+  "mario-luigi-superstar-saga": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:57:11.005Z"
+  },
+  "pushmo": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:57:12.755Z"
+  },
+  "super-mario-3d-land": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:57:14.599Z"
+  },
+  "the-legend-of-zelda-phantom-hourglass": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:57:16.374Z"
+  },
+  "mario-and-luigi-bowsers-inside-story": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:57:18.120Z"
+  },
+  "the-world-ends-with-you": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:57:19.896Z"
+  },
+  "metroid-prime-3-corruption": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:57:21.648Z"
+  },
+  "mlb-11-the-show": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:05.349Z"
+  },
+  "syphon-filter": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:07.177Z"
+  },
+  "gta-chinatown-wars": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:10.373Z"
+  },
+  "jak-and-daxter-the-precursor-legacy": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:18.904Z"
+  },
+  "ratchet-clank-going-commando": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:22.907Z"
+  },
+  "metal-gear-solid-hd-collection": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:24.667Z"
+  },
+  "shin-megami-tensei-persona-4": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:28.640Z"
+  },
+  "odin-sphere-leifthrasir": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:34.876Z"
+  },
+  "wheres-my-water": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:38.846Z"
+  },
+  "nba-2k17": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:40.587Z"
+  },
+  "jetpack-joyride": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:44.555Z"
+  },
+  "modern-combat-2-black-pegasus": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:46.301Z"
+  },
+  "hearthstone": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:48.049Z"
+  },
+  "the-world-ends-with-you-solo-remix-for-ipad": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:49.854Z"
+  },
+  "mirrors-edge-mobile": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:51.588Z"
+  },
+  "dark-souls-artorias-of-the-abyss": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:55.561Z"
+  },
+  "super-mario-3d-world-bowsers-fury": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:58:57.325Z"
+  },
+  "league-of-legends-wild-rift": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:59:01.281Z"
+  },
+  "xenoblade-chronicles-definitive-edition": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:59:03.023Z"
+  },
+  "espn-nba-basketball": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:59:11.890Z"
+  },
+  "super-street-fighter-iv-3d-edition": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:59:13.635Z"
+  },
+  "fire-emblem-three-houses": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:59:22.065Z"
+  },
+  "gran-turismo-4": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:59:28.281Z"
+  },
+  "tekken-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:59:32.265Z"
+  },
+  "f-zero-gx": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:59:34.370Z"
+  },
+  "railroad-tycoon-ii": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:59:36.101Z"
+  },
+  "wwf-no-mercy": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:59:37.834Z"
+  },
+  "einhander": {
+    "appid": 0,
+    "importedAt": "2026-12-12T10:59:39.561Z"
+  },
+  "the-legend-of-zelda-ocarina-of-time-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:00:00.560Z"
+  },
+  "descent-2-1996": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:00:29.313Z"
+  },
+  "frost-a-dream-odyssey": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:00:31.187Z"
+  },
+  "star-control-kessari-quadrant": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:00:32.915Z"
+  },
+  "motorsport-manager-mobile-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:00:36.876Z"
+  },
+  "grand-theft-auto-iv-the-lost-and-damned": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:00:38.618Z"
+  },
+  "homeworld-cataclysm": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:00:42.565Z"
+  },
+  "battlefield-1942": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:00:44.323Z"
+  },
+  "railroad-tycoon-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:00:46.079Z"
+  },
+  "silent-hill-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:00:54.555Z"
+  },
+  "framed-2": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:00:56.351Z"
+  },
+  "burnout-revenge": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:01:02.681Z"
+  },
+  "pikmin": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:01:04.412Z"
+  },
+  "metroid-zero-mission": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:01:06.166Z"
+  },
+  "castlevania-dawn-of-sorrow": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:01:08.006Z"
+  },
+  "new-super-mario-bros": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:01:09.906Z"
+  },
+  "new-play-control-pikmin": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:01:11.664Z"
+  },
+  "warioware-inc-mega-microgame": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:01:13.397Z"
+  },
+  "xenoblade-chronicles": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:01:15.133Z"
+  },
+  "the-legend-of-zelda-majoras-mask-3d": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:01:16.868Z"
+  },
+  "railroad-tycoon-ii-platinum": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:01:23.074Z"
+  },
+  "guild-warssup-sup-game-of-the-year-edition": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:01:27.064Z"
+  },
+  "demons-souls": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:02:02.453Z"
+  },
+  "ratchet-and-clank-future-tod": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:02:08.672Z"
+  },
+  "counter-strike-global-offensive": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:02:46.556Z"
+  },
+  "doom": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:03:02.220Z"
+  },
+  "rocket-league": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:03:08.494Z"
+  },
+  "bioshock-remastered": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:03:37.117Z"
+  },
+  "playerunknowns-battlegrounds": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:03:50.132Z"
+  },
+  "spec-ops-the-line": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:04:08.311Z"
+  },
+  "bioshock-2-remastered": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:05:06.096Z"
+  },
+  "fall-guys": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:05:22.229Z"
+  },
+  "the-legend-of-zelda-collectors-edition": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:05:44.662Z"
+  },
+  "wolverine-2022": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:06:02.044Z"
+  },
+  "mafia-the-old-country-man-of-honor": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:06:24.038Z"
+  },
+  "assassins-creed-back-flag-resynced": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:06:48.301Z"
+  },
+  "zero-parades-for-dead-spies": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:07:02.330Z"
+  },
+  "mixtape-2025": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:07:34.967Z"
+  },
+  "saros": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:07:46.050Z"
+  },
+  "mouse-3": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:08:18.271Z"
+  },
+  "pokemon-pokopia": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:08:56.610Z"
+  },
+  "planet-of-lana-2-children-of-the-leaf": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:08:58.512Z"
+  },
+  "resident-evil-9-requiem": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:09:05.697Z"
+  },
+  "baldurs-gate-ii-shadows-of-amn": {
+    "appid": 0,
+    "importedAt": "2026-12-12T11:09:47.920Z"
+  }
+}
