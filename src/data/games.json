@@ -25299,7 +25299,7 @@
     "titleEn": "Valor Mortis",
     "coverImage": "/images/covers/valor-mortis.jpg",
     "coverPosition": "center center",
-    "releaseDate": "2026-10-13",
+    "releaseDate": "2026-10-12",
     "releaseYear": 2026,
     "developer": "One More Level",
     "publisher": "ONE MORE LEVEL",
@@ -35580,7 +35580,12 @@
       "demo",
       "zelda"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/the-legend-of-zelda-collectors-edition-2536894.jpg",
+      "/images/screenshots/the-legend-of-zelda-collectors-edition-3290865.jpg",
+      "/images/screenshots/the-legend-of-zelda-collectors-edition-3290866.jpg",
+      "/images/screenshots/the-legend-of-zelda-collectors-edition-3290867.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 95,
@@ -35593,5 +35598,68 @@
     "wishlistCount": 41,
     "createdAt": "2026-12-12T11:25:23.834Z",
     "updatedAt": "2026-12-12T11:25:23.834Z"
+  },
+  {
+    "id": 521,
+    "slug": "xcom-2-war-of-the-chosen",
+    "titleZh": "XCOM 2: War of the Chosen",
+    "titleEn": "XCOM 2: War of the Chosen",
+    "coverImage": "/images/covers/xcom-2-war-of-the-chosen.jpg",
+    "coverPosition": "center center",
+    "releaseDate": "2017-08-29",
+    "releaseYear": 2017,
+    "developer": "Firaxis",
+    "publisher": "2K Games",
+    "rawgRating": 4.4,
+    "metacritic": 95,
+    "steamPositivePct": 88,
+    "steamCcu": 0,
+    "steamPeak24h": 0,
+    "growthRate30d": 0,
+    "isNewRelease": false,
+    "isUpcoming": false,
+    "summaryZh": "《XCOM 2: War of the Chosen》于 2017-08-29 发售，策略战棋品类作品。RAWG 玩家评分 4.4/5（433 人收藏，233 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
+    "editorialVerdict": "RAWG 玩家口碑 4.4/5，Metacritic 95。中文编辑点评待补全。【待编辑】",
+    "prosJson": [
+      "RAWG 玩家评分 4.4/5（233 条评分）",
+      "Metacritic 媒体均分 95",
+      "策略战棋品类代表作"
+    ],
+    "consJson": [
+      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
+    ],
+    "genresJson": [
+      "strategy"
+    ],
+    "genresZhJson": [
+      "策略战棋"
+    ],
+    "platformsJson": [
+      "playstation",
+      "pc",
+      "xbox"
+    ],
+    "tagsJson": [
+      "Singleplayer",
+      "Steam Achievements",
+      "Multiplayer",
+      "Steam Cloud",
+      "Tactical",
+      "Turn-Based",
+      "Aliens"
+    ],
+    "screenshotsJson": [],
+    "playtimeHours": 30,
+    "scoresRadarJson": {
+      "gameplay": 95,
+      "visuals": 93,
+      "story": 91,
+      "replayability": 92,
+      "audio": 93,
+      "value": 94
+    },
+    "wishlistCount": 433,
+    "createdAt": "2026-12-12T11:56:05.422Z",
+    "updatedAt": "2026-12-12T11:56:05.422Z"
   }
 ]

@@ -4385,5 +4385,21 @@
       "storage": "DirectX 9.0c Compliant Card"
     },
     "recommended": null
+  },
+  "xcom-2-war-of-the-chosen": {
+    "minimum": {
+      "os": "Windows® 7 x64-bit",
+      "cpu": "Unknown",
+      "ram": "4 GB RAM",
+      "gpu": "1GB ATI Radeon HD 5770, 1GB NVIDIA GeForce GTX 460 or better",
+      "storage": "65 GB available space"
+    },
+    "recommended": {
+      "os": "Windows® 7 x64-bit",
+      "cpu": "Unknown",
+      "ram": "8 GB RAM",
+      "gpu": "2GB ATI Radeon HD 7970, 2GB NVIDIA GeForce GTX 770 or better",
+      "storage": "70 GB available space"
+    }
   }
 }
