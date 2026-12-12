@@ -97,6 +97,9 @@ jobs:
       - name: Backfill real prices + PC specs (CheapShark / Steam)
         run: node tools/backfill-prices-specs.mjs
 
+      - name: Backfill zh player reviews (Steam appreviews)
+        run: node tools/backfill-steam-reviews.mjs
+
       - name: Backfill gameplay screenshots (RAWG short_screenshots)
         env:
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
