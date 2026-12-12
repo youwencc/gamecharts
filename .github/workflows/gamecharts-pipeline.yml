@@ -75,7 +75,8 @@ jobs:
             # Multi-segment refill: year pools + weak genres, until each hits 100 in pool
             node tools/expand-catalog.mjs --count=110 --min-meta=78 --order=-metacritic --dates=2024-01-01,2024-12-31
             node tools/expand-catalog.mjs --count=110 --min-meta=78 --order=-metacritic --dates=2025-01-01,2025-12-31
-            node tools/expand-catalog.mjs --count=110 --min-meta=75 --order=-metacritic --dates=2026-01-01,2026-08-31
+            node tools/expand-catalog.mjs --count=110 --min-meta=75 --order=-released --dates=2026-01-01,2026-12-12
+            node tools/expand-catalog.mjs --count=130 --min-meta=55 --order=-released --dates=2025-12-12,2026-12-12
             node tools/expand-catalog.mjs --count=100 --min-meta=70 --order=-added --genre=racing
             node tools/expand-catalog.mjs --count=100 --min-meta=70 --order=-added --genre=roguelike
             node tools/expand-catalog.mjs --count=100 --min-meta=70 --order=-added --genre=simulation
@@ -89,6 +90,9 @@ jobs:
             if [ -n "$IN_GENRE" ] && [ "$IN_GENRE" != "-" ]; then EXTRA="$EXTRA --genre=$IN_GENRE"; fi
             node tools/expand-catalog.mjs --count="$IN_COUNT" --min-meta="$IN_MIN" --max-meta="$IN_MAX" $EXTRA
           fi
+
+      - name: Rebuild top-100 & new-100 chart entries from game pool
+        run: node tools/rebuild-charts.mjs
 
       - name: Backfill real prices + PC specs (CheapShark / Steam)
         run: node tools/backfill-prices-specs.mjs
