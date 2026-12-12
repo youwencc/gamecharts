@@ -111,15 +111,13 @@ export function AppProvider({
       if (next === locale) return;
       // Locale lives in the URL directory (/en/ mirror), not cookies — each
       // language is a distinct crawlable URL set. Navigate to the counterpart.
-      const raw = window.location.pathname;
-      const targetPrefix = next === "en" ? "/en" : "";
-      let rest = raw;
-      if (locale === "en") rest = raw.replace(/^\/en/, "") || "/";
-      let target = `${targetPrefix}${rest}`;
-      if (target.endsWith("/index.html")) target = target.slice(0, -"/index.html".length) || "/";
-      window.location.href = target.endsWith(".html")
-        ? target
-        : `${targetPrefix}${rest.replace(/\/$/, "") || ""}.html`.replace("//", "/");
+      // Cloudflare Pages serves foo.html at /foo and dir/index.html at /dir,
+      // so targets stay extension-less (old code appended ".html", turning
+      // the homepage pair into /en.html and ".html" — both dead links).
+      let rest = window.location.pathname.replace(/\/$/, "");
+      if (rest === "/en" || rest.startsWith("/en/")) rest = rest.slice(3);
+      rest = rest.replace(/\.html$/, "").replace(/\/index$/, "");
+      window.location.href = next === "en" ? `/en${rest}` : rest || "/";
     },
     [locale]
   );
