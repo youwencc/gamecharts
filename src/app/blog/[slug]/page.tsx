@@ -156,7 +156,7 @@ export default async function BlogDetailPage({
                     <div key={g.id} className="rounded-xl border border-slate-100 bg-slate-50/80 p-3">
                       <div className="flex items-center gap-2.5">
                         <Link href={`/games/${g.slug}`} className="shrink-0">
-                          <img src={g.coverImage} alt={gameTitleLoc(g, locale)} className="h-11 w-16 rounded-md object-cover" />
+                          <img src={g.coverImage} alt={gameTitleLoc(g, locale)} loading="lazy" className="h-11 w-16 rounded-md object-cover" />
                         </Link>
                         <div className="min-w-0 flex-1">
                           <Link href={`/games/${g.slug}`} className="block truncate text-xs font-bold text-slate-900 hover:text-indigo-600">

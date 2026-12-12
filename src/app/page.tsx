@@ -312,11 +312,12 @@ export default async function HomePage() {
                   className="flex flex-col gap-3 px-4 py-3 transition-colors hover:bg-rose-50/30 sm:flex-row sm:items-center sm:justify-between"
                 >
                   <div className="flex items-center gap-3.5 min-w-0">
-                    <Link href={`/games/${deal.game.slug}`} className="shrink-0">
-                      <img
-                        src={deal.game.coverImage}
-                        alt={title}
-                        style={{ objectPosition: deal.game.coverPosition }}
+                            <Link href={`/games/${deal.game.slug}`} className="shrink-0">
+                            <img
+                              src={deal.game.coverImage}
+                              alt={title}
+                              loading="lazy"
+                              style={{ objectPosition: deal.game.coverPosition }}
                         className="h-11 w-20 rounded-lg object-cover border border-slate-200/80"
                       />
                     </Link>
@@ -435,6 +436,7 @@ export default async function HomePage() {
                     <img
                       src={game.coverImage}
                       alt={title}
+                      loading="lazy"
                       style={{ objectPosition: game.coverPosition }}
                       className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                     />

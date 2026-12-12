@@ -60,10 +60,11 @@ export function BlogListClient({ posts, locale }: { posts: BlogPost[]; locale: L
           >
             <div className="relative aspect-[16/9] overflow-hidden bg-slate-100">
               <img
-                src={post.coverImage}
-                alt={blogTitleLoc(post, locale)}
-                className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-              />
+                  src={post.coverImage}
+                  alt={blogTitleLoc(post, locale)}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                />
               <span className="absolute left-3 top-3 rounded-md bg-white/95 px-2.5 py-0.5 text-[11px] font-bold text-indigo-700 shadow-2xs">
                 {blogCategoryLoc(post.category, locale)}
               </span>
