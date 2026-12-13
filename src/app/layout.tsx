@@ -32,6 +32,13 @@ function rootMetadata(): Metadata {
   const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
   return {
     metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://gamecharts.cc"),
+    icons: {
+      icon: [
+        { url: "/favicon.svg", type: "image/svg+xml" },
+        { url: "/favicon.ico", sizes: "any", type: "image/x-icon" },
+      ],
+      apple: "/apple-touch-icon.png",
+    },
     title: {
       default: isEn
         ? "Global Game Charts gamecharts — Top 100 · New Releases · Price Tracker"
