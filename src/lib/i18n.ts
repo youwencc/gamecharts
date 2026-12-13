@@ -280,7 +280,7 @@ export function chartSubtitleLoc(
     case "steam":
       return "Live concurrent Steam player counts (CCU), 24-hour peaks, and approval rates synced via Steam Web API.";
     case "new":
-      return "Curated recently unlocked PC and console releases sorted from newest launch date, filtering out low-effort shovelware.";
+      return "Recently unlocked PC and console releases sorted from newest launch date, filtering out low-effort shovelware.";
     case "upcoming":
       return "Track countdowns, wishlist demand, and early pre-order discounts for major upcoming releases.";
     default:

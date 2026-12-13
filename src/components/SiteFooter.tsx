@@ -107,7 +107,7 @@ export function SiteFooter() {
         <div className="mt-6 flex flex-col gap-2 border-t border-slate-100 pt-6 text-[11px] text-slate-400 sm:flex-row sm:items-center sm:justify-between">
           <span>
             {isEn
-              ? "© 2026 gamecharts.cc · Global Video Game Rankings & Curated Deals"
+              ? "© 2026 gamecharts.cc · Global Video Game Rankings & Deals"
               : "© 2026 gamecharts.cc · 全球游戏排行榜与史低价格索引"}
           </span>
           <div className="flex items-center gap-4">

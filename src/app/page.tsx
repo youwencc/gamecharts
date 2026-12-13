@@ -129,7 +129,7 @@ export default async function HomePage() {
                 {isEn ? (
                   <>
                     Global Game Rankings,{" "}
-                    <span className="text-indigo-600">Data-Backed</span> · Editor-Curated
+                    <span className="text-indigo-600">Data-Backed</span> · Editor-Selected
                   </>
                 ) : (
                   <>全球游戏排行榜</>
@@ -253,7 +253,7 @@ export default async function HomePage() {
                         {isFeatured
                           ? isEn
                             ? "Featured"
-                            : "差异化重磅"
+                            : "重点榜单"
                           : cadenceLoc(chart.updateCadence, locale)}
                       </span>
                     </div>

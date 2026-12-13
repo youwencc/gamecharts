@@ -57,7 +57,7 @@ export default async function ToolsIndexPage() {
             </h2>
             <p className="mt-2 text-sm leading-6 text-slate-600">
               {isEn
-                ? "Not sure what to play tonight? Filter by platform, genre, max budget, and minimum Metacritic score, then roll from our curated pool."
+                ? "Not sure what to play tonight? Filter by platform, genre, max budget, and minimum Metacritic score, then roll from our game pool."
                 : "不知道今晚玩什么？自由设定游玩平台、偏好题材、预算上限与最低 Metacritic 分数，一键摇出命运好游并分享抽签文案。"}
             </p>
           </div>

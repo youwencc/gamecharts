@@ -77,7 +77,7 @@ export default async function ChartsIndexPage() {
       key: "platform",
       title: isEn ? "Charts by Platform" : "分平台必玩榜单",
       desc: isEn
-        ? "Curated top picks for PC, PlayStation 5, Xbox Series X|S, and Nintendo Switch 2"
+        ? "Top picks for PC, PlayStation 5, Xbox Series X|S, and Nintendo Switch 2"
         : "为 PC、PlayStation 5、Xbox Series X|S 与 Switch 2 精准聚合",
       icon: <Monitor className="h-4 w-4 text-slate-700" />,
       items: allCharts.filter((c) => c.category === "platform"),
