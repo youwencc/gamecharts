@@ -1,0 +1,990 @@
+﻿2026-12-12T11:17:13.6021846Z Current runner version: '2.338.2'
+2026-12-12T11:17:13.6037611Z ##[group]Runner Image Provisioner
+2026-12-12T11:17:13.6038156Z Hosted Compute Agent
+2026-12-12T11:17:13.6038626Z Version: 20261111.635
+2026-12-12T11:17:13.6039003Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-12T11:17:13.6039511Z Build Date: 2026-11-11T01:49:01Z
+2026-12-12T11:17:13.6039960Z Worker ID: {6d6c03df-2b83-46a5-b7e4-a6728ac80c48}
+2026-12-12T11:17:13.6040438Z Region: centralus
+2026-12-12T11:17:13.6040807Z Cloud: Azure
+2026-12-12T11:17:13.6041139Z ##[endgroup]
+2026-12-12T11:17:13.6041860Z ##[group]Operating System
+2026-12-12T11:17:13.6042273Z Ubuntu
+2026-12-12T11:17:13.6042642Z 26.04.1
+2026-12-12T11:17:13.6043193Z LTS
+2026-12-12T11:17:13.6043504Z ##[endgroup]
+2026-12-12T11:17:13.6043824Z ##[group]Runner Image
+2026-12-12T11:17:13.6044376Z Image: ubuntu-26.04
+2026-12-12T11:17:13.6044751Z Version: 20261129.15.1
+2026-12-12T11:17:13.6045516Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-12T11:17:13.6046392Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-12T11:17:13.6046974Z ##[endgroup]
+2026-12-12T11:17:13.6047651Z ##[group]GITHUB_TOKEN Permissions
+2026-12-12T11:17:13.6048999Z Contents: write
+2026-12-12T11:17:13.6049341Z Metadata: read
+2026-12-12T11:17:13.6049734Z ##[endgroup]
+2026-12-12T11:17:13.6051311Z Secret source: Actions
+2026-12-12T11:17:13.6051919Z Cache mode: write
+2026-12-12T11:17:13.6052325Z Prepare workflow directory
+2026-12-12T11:17:13.6256211Z Prepare all required actions
+2026-12-12T11:17:13.6298356Z Getting action download info
+2026-12-12T11:17:13.9269420Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-12T11:17:13.9897611Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-12-12T11:17:14.1324385Z Complete job name: refresh
+2026-12-12T11:17:14.1836122Z ##[group]Run actions/checkout@v4
+2026-12-12T11:17:14.1836540Z with:
+2026-12-12T11:17:14.1836787Z   repository: youwencc/gamecharts
+2026-12-12T11:17:14.1838736Z   token: ***
+2026-12-12T11:17:14.1838972Z   ssh-strict: true
+2026-12-12T11:17:14.1839209Z   ssh-user: git
+2026-12-12T11:17:14.1839455Z   persist-credentials: true
+2026-12-12T11:17:14.1839726Z   clean: true
+2026-12-12T11:17:14.1839976Z   sparse-checkout-cone-mode: true
+2026-12-12T11:17:14.1840255Z   fetch-depth: 1
+2026-12-12T11:17:14.1840490Z   fetch-tags: false
+2026-12-12T11:17:14.1840732Z   show-progress: true
+2026-12-12T11:17:14.1840982Z   lfs: false
+2026-12-12T11:17:14.1841210Z   submodules: false
+2026-12-12T11:17:14.1841456Z   set-safe-directory: true
+2026-12-12T11:17:14.1841734Z   allow-unsafe-pr-checkout: false
+2026-12-12T11:17:14.1842081Z ##[endgroup]
+2026-12-12T11:17:14.3888962Z Syncing repository: youwencc/gamecharts
+2026-12-12T11:17:14.3889961Z ##[group]Getting Git version info
+2026-12-12T11:17:14.3890463Z Working directory is '/home/runner/work/gamecharts/gamecharts'
+2026-12-12T11:17:14.3891031Z [command]/usr/bin/git version
+2026-12-12T11:17:14.3917089Z git version 2.56.1
+2026-12-12T11:17:14.3934430Z ##[endgroup]
+2026-12-12T11:17:14.3939343Z Temporarily overriding HOME='/home/runner/work/_temp/79a3d0f9-b6dd-4f63-b549-79dccce09ebf' before making global git config changes
+2026-12-12T11:17:14.3940551Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T11:17:14.3942893Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/gamecharts/gamecharts
+2026-12-12T11:17:14.3997918Z Deleting the contents of '/home/runner/work/gamecharts/gamecharts'
+2026-12-12T11:17:14.4000643Z ##[group]Initializing the repository
+2026-12-12T11:17:14.4004224Z [command]/usr/bin/git init /home/runner/work/gamecharts/gamecharts
+2026-12-12T11:17:14.4076454Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-12T11:17:14.4077043Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-12T11:17:14.4077732Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-12T11:17:14.4078197Z hint: call:
+2026-12-12T11:17:14.4078432Z hint:
+2026-12-12T11:17:14.4078730Z hint: 	git config --global init.defaultBranch <name>
+2026-12-12T11:17:14.4079078Z hint:
+2026-12-12T11:17:14.4079398Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-12T11:17:14.4079906Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-12T11:17:14.4080304Z hint:
+2026-12-12T11:17:14.4080547Z hint: 	git branch -m <name>
+2026-12-12T11:17:14.4080814Z hint:
+2026-12-12T11:17:14.4081164Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-12T11:17:14.4088453Z Initialized empty Git repository in /home/runner/work/gamecharts/gamecharts/.git/
+2026-12-12T11:17:14.4096712Z [command]/usr/bin/git remote add origin https://github.com/youwencc/gamecharts
+2026-12-12T11:17:14.4146253Z ##[endgroup]
+2026-12-12T11:17:14.4146983Z ##[group]Disabling automatic garbage collection
+2026-12-12T11:17:14.4148902Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-12T11:17:14.4177951Z ##[endgroup]
+2026-12-12T11:17:14.4178551Z ##[group]Setting up auth
+2026-12-12T11:17:14.4183697Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T11:17:14.4232772Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T11:17:14.4600098Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T11:17:14.4626027Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T11:17:14.4829845Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T11:17:14.4855242Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T11:17:14.5057047Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-12T11:17:14.5086964Z ##[endgroup]
+2026-12-12T11:17:14.5087634Z ##[group]Fetching the repository
+2026-12-12T11:17:14.5093489Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +2fbcdf08477fec5e067dedeb710ce1653070a635:refs/remotes/origin/master
+2026-12-12T11:17:36.1309339Z From https://github.com/youwencc/gamecharts
+2026-12-12T11:17:36.1309967Z  * [new ref]         2fbcdf08477fec5e067dedeb710ce1653070a635 -> origin/master
+2026-12-12T11:17:36.1312486Z ##[endgroup]
+2026-12-12T11:17:36.1313087Z ##[group]Determining the checkout info
+2026-12-12T11:17:36.1314662Z ##[endgroup]
+2026-12-12T11:17:36.1319592Z [command]/usr/bin/git sparse-checkout disable
+2026-12-12T11:17:36.1364074Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-12T11:17:36.1387018Z ##[group]Checking out the ref
+2026-12-12T11:17:36.1389738Z [command]/usr/bin/git checkout --progress --force -B master refs/remotes/origin/master
+2026-12-12T11:17:37.1483654Z Updating files:  47% (1403/2942)
+2026-12-12T11:17:37.1569849Z Updating files:  48% (1413/2942)
+2026-12-12T11:17:37.1745057Z Updating files:  49% (1442/2942)
+2026-12-12T11:17:37.1936477Z Updating files:  50% (1471/2942)
+2026-12-12T11:17:37.2044957Z Updating files:  51% (1501/2942)
+2026-12-12T11:17:37.2205884Z Updating files:  52% (1530/2942)
+2026-12-12T11:17:37.2310605Z Updating files:  53% (1560/2942)
+2026-12-12T11:17:37.2486605Z Updating files:  54% (1589/2942)
+2026-12-12T11:17:37.2600476Z Updating files:  55% (1619/2942)
+2026-12-12T11:17:37.2807520Z Updating files:  56% (1648/2942)
+2026-12-12T11:17:37.3002376Z Updating files:  57% (1677/2942)
+2026-12-12T11:17:37.3081717Z Updating files:  58% (1707/2942)
+2026-12-12T11:17:37.3202326Z Updating files:  59% (1736/2942)
+2026-12-12T11:17:37.3252196Z Updating files:  60% (1766/2942)
+2026-12-12T11:17:37.3411187Z Updating files:  61% (1795/2942)
+2026-12-12T11:17:37.3556766Z Updating files:  62% (1825/2942)
+2026-12-12T11:17:37.3679354Z Updating files:  63% (1854/2942)
+2026-12-12T11:17:37.3774795Z Updating files:  64% (1883/2942)
+2026-12-12T11:17:37.3854385Z Updating files:  65% (1913/2942)
+2026-12-12T11:17:37.4059346Z Updating files:  66% (1942/2942)
+2026-12-12T11:17:37.4233496Z Updating files:  67% (1972/2942)
+2026-12-12T11:17:37.4400840Z Updating files:  68% (2001/2942)
+2026-12-12T11:17:37.4577878Z Updating files:  69% (2030/2942)
+2026-12-12T11:17:37.4653394Z Updating files:  70% (2060/2942)
+2026-12-12T11:17:37.4775710Z Updating files:  71% (2089/2942)
+2026-12-12T11:17:37.4987095Z Updating files:  72% (2119/2942)
+2026-12-12T11:17:37.5127575Z Updating files:  73% (2148/2942)
+2026-12-12T11:17:37.5244356Z Updating files:  74% (2178/2942)
+2026-12-12T11:17:37.5406532Z Updating files:  75% (2207/2942)
+2026-12-12T11:17:37.5555176Z Updating files:  76% (2236/2942)
+2026-12-12T11:17:37.5641534Z Updating files:  77% (2266/2942)
+2026-12-12T11:17:37.5771290Z Updating files:  78% (2295/2942)
+2026-12-12T11:17:37.5867249Z Updating files:  79% (2325/2942)
+2026-12-12T11:17:37.5974377Z Updating files:  80% (2354/2942)
+2026-12-12T11:17:37.6167009Z Updating files:  81% (2384/2942)
+2026-12-12T11:17:37.6240558Z Updating files:  82% (2413/2942)
+2026-12-12T11:17:37.6295188Z Updating files:  83% (2442/2942)
+2026-12-12T11:17:37.6460038Z Updating files:  84% (2472/2942)
+2026-12-12T11:17:37.6577561Z Updating files:  85% (2501/2942)
+2026-12-12T11:17:37.6832918Z Updating files:  86% (2531/2942)
+2026-12-12T11:17:37.6958409Z Updating files:  87% (2560/2942)
+2026-12-12T11:17:37.7036578Z Updating files:  88% (2589/2942)
+2026-12-12T11:17:37.7166770Z Updating files:  89% (2619/2942)
+2026-12-12T11:17:37.7278104Z Updating files:  90% (2648/2942)
+2026-12-12T11:17:37.7361885Z Updating files:  91% (2678/2942)
+2026-12-12T11:17:37.7445323Z Updating files:  92% (2707/2942)
+2026-12-12T11:17:37.7545003Z Updating files:  93% (2737/2942)
+2026-12-12T11:17:37.7695255Z Updating files:  94% (2766/2942)
+2026-12-12T11:17:37.7867120Z Updating files:  95% (2795/2942)
+2026-12-12T11:17:37.7925899Z Updating files:  96% (2825/2942)
+2026-12-12T11:17:37.7940715Z Updating files:  97% (2854/2942)
+2026-12-12T11:17:37.7979210Z Updating files:  98% (2884/2942)
+2026-12-12T11:17:37.7990147Z Updating files:  99% (2913/2942)
+2026-12-12T11:17:37.7990544Z Updating files: 100% (2942/2942)
+2026-12-12T11:17:37.7990946Z Updating files: 100% (2942/2942), done.
+2026-12-12T11:17:37.8016898Z Reset branch 'master'
+2026-12-12T11:17:37.8021873Z branch 'master' set up to track 'origin/master'.
+2026-12-12T11:17:37.8160802Z ##[endgroup]
+2026-12-12T11:17:37.8206274Z [command]/usr/bin/git log -1 --format=%H
+2026-12-12T11:17:37.8227319Z 2fbcdf08477fec5e067dedeb710ce1653070a635
+2026-12-12T11:17:37.8485207Z ##[group]Run actions/setup-node@v4
+2026-12-12T11:17:37.8485377Z with:
+2026-12-12T11:17:37.8485489Z   node-version: 22
+2026-12-12T11:17:37.8485605Z   cache: npm
+2026-12-12T11:17:37.8485717Z   always-auth: false
+2026-12-12T11:17:37.8485840Z   check-latest: false
+2026-12-12T11:17:37.8487084Z   token: ***
+2026-12-12T11:17:37.8487202Z ##[endgroup]
+2026-12-12T11:17:37.9356740Z Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+2026-12-12T11:17:37.9359290Z (node:2206) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-12T11:17:37.9359809Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-12T11:17:37.9360809Z ##[group]Environment details
+2026-12-12T11:17:38.2168369Z node: v22.23.5
+2026-12-12T11:17:38.2168726Z npm: 10.9.9
+2026-12-12T11:17:38.2168903Z yarn: 1.22.22
+2026-12-12T11:17:38.2169558Z ##[endgroup]
+2026-12-12T11:17:38.2183748Z [command]/opt/hostedtoolcache/node/22.23.5/x64/bin/npm config get cache
+2026-12-12T11:17:38.2926231Z /home/runner/.npm
+2026-12-12T11:17:38.4382952Z npm cache is not found
+2026-12-12T11:17:38.4496471Z ##[group]Run npm ci
+2026-12-12T11:17:38.4496684Z [36;1mnpm ci[0m
+2026-12-12T11:17:38.4531518Z shell: /usr/bin/bash -e {0}
+2026-12-12T11:17:38.4531673Z ##[endgroup]
+2026-12-12T11:17:45.7087094Z npm warn deprecated @esbuild-kit/esm-loader@2.6.5: Merged into tsx: https://tsx.hirok.io
+2026-12-12T11:17:45.7547823Z npm warn deprecated @esbuild-kit/core-utils@3.3.2: Merged into tsx: https://tsx.hirok.io
+2026-12-12T11:17:47.2438271Z 
+2026-12-12T11:17:47.2438995Z added 404 packages, and audited 405 packages in 9s
+2026-12-12T11:17:47.2439272Z 
+2026-12-12T11:17:47.2439424Z 151 packages are looking for funding
+2026-12-12T11:17:47.2439709Z   run `npm fund` for details
+2026-12-12T11:17:47.2481385Z 
+2026-12-12T11:17:47.2481701Z 4 moderate severity vulnerabilities
+2026-12-12T11:17:47.2481894Z 
+2026-12-12T11:17:47.2482113Z To address all issues (including breaking changes), run:
+2026-12-12T11:17:47.2482428Z   npm audit fix --force
+2026-12-12T11:17:47.2482560Z 
+2026-12-12T11:17:47.2482777Z Run `npm audit` for details.
+2026-12-12T11:17:47.3002790Z ##[group]Run git pull --rebase --autostash origin master
+2026-12-12T11:17:47.3003144Z [36;1mgit pull --rebase --autostash origin master[0m
+2026-12-12T11:17:47.3031229Z shell: /usr/bin/bash -e {0}
+2026-12-12T11:17:47.3031373Z ##[endgroup]
+2026-12-12T11:17:47.5275689Z From https://github.com/youwencc/gamecharts
+2026-12-12T11:17:47.5276071Z  * branch            master     -> FETCH_HEAD
+2026-12-12T11:17:47.5316503Z Already up to date.
+2026-12-12T11:17:47.5399001Z ##[group]Run npm run refresh-data
+2026-12-12T11:17:47.5399178Z [36;1mnpm run refresh-data[0m
+2026-12-12T11:17:47.5425289Z shell: /usr/bin/bash -e {0}
+2026-12-12T11:17:47.5425427Z env:
+2026-12-12T11:17:47.5425674Z   RAWG_API_KEY: ***
+2026-12-12T11:17:47.5425792Z ##[endgroup]
+2026-12-12T11:17:47.6066892Z 
+2026-12-12T11:17:47.6067465Z > refresh-data
+2026-12-12T11:17:47.6067692Z > node tools/refresh-data.mjs
+2026-12-12T11:17:47.6067797Z 
+2026-12-12T11:17:47.6382124Z refresh-data: 519/519 games | mode=APPLY
+2026-12-12T11:17:48.7242522Z OK    black-myth-wukong (Black Myth: Wukong): cover -> /images/covers/black-myth-wukong.jpg (376KB)
+2026-12-12T11:17:49.7402842Z SKIP  baldurs-gate-3 (Baldur's Gate 3): no exact RAWG match (fictional/seed title)
+2026-12-12T11:17:50.4884526Z OK    clair-obscur-expedition-33 (Clair Obscur: Expedition 33): cover -> /images/covers/clair-obscur-expedition-33.jpg (746KB)
+2026-12-12T11:17:51.1451961Z OK    cyberpunk-2077-phantom-liberty (Cyberpunk 2077: Phantom Liberty): cover -> /images/covers/cyberpunk-2077-phantom-liberty.jpg (283KB)
+2026-12-12T11:17:51.8513799Z OK    monster-hunter-wilds (Monster Hunter Wilds): cover -> /images/covers/monster-hunter-wilds.jpg (779KB)
+2026-12-12T11:17:52.5309469Z SKIP  stellar-horizon-rebirth (Stellar Horizon: Rebirth): no exact RAWG match (fictional/seed title)
+2026-12-12T11:17:53.1320752Z OK    forza-horizon-6 (Forza Horizon 6): cover -> /images/covers/forza-horizon-6.jpg (1793KB)
+2026-12-12T11:17:53.7125854Z SKIP  armored-core-vi (ARMORED CORE VI FIRES OF RUBICON): no exact RAWG match (fictional/seed title)
+2026-12-12T11:17:54.3684057Z OK    stardew-valley (Stardew Valley): cover -> /images/covers/stardew-valley.jpg (247KB)
+2026-12-12T11:17:55.0465443Z OK    hollow-knight-silksong (Hollow Knight: Silksong): cover -> /images/covers/hollow-knight-silksong.jpg (787KB)
+2026-12-12T11:17:55.6445887Z OK    hades-ii (Hades II): cover -> /images/covers/hades-ii.jpg (230KB)
+2026-12-12T11:17:56.3925354Z OK    blue-prince (Blue Prince): cover -> /images/covers/blue-prince.jpg (694KB)
+2026-12-12T11:17:57.0003309Z OK    split-fiction (Split Fiction): cover -> /images/covers/split-fiction.jpg (242KB)
+2026-12-12T11:17:57.9954254Z SKIP  iron-vanguard-protocol (Iron Vanguard Protocol): no exact RAWG match (fictional/seed title)
+2026-12-12T11:17:58.8708188Z SKIP  starlight-meadows (Starlight Meadows): no exact RAWG match (fictional/seed title)
+2026-12-12T11:17:59.5835894Z SKIP  chronicles-of-ash-blade (Chronicles of Ash & Blade): no exact RAWG match (fictional/seed title)
+2026-12-12T11:18:00.1555789Z SKIP  apex-drift-touge (Apex Drift: 4AM Touge): no exact RAWG match (fictional/seed title)
+2026-12-12T11:18:00.9342522Z OK    death-stranding-2 (Death Stranding 2: On The Beach): cover -> /images/covers/death-stranding-2.jpg (391KB)
+2026-12-12T11:18:01.6356960Z SKIP  wild-frontier-wyverns (Skybound Hunters: Lost Canopy): no exact RAWG match (fictional/seed title)
+2026-12-12T11:18:02.3823716Z OK    kingdom-come-deliverance-2 (Kingdom Come: Deliverance II): rawgRating 4.34 -> 4.35; cover -> /images/covers/kingdom-come-deliverance-2.jpg (136KB)
+2026-12-12T11:18:03.2774905Z OK    doom-the-dark-ages (DOOM: The Dark Ages): cover -> /images/covers/doom-the-dark-ages.jpg (44KB)
+2026-12-12T11:18:04.5087208Z OK    elden-ring-nightreign (Elden Ring Nightreign): cover -> /images/covers/elden-ring-nightreign.jpg (138KB)
+2026-12-12T11:18:05.2212895Z SKIP  neon-syndicate-zero (Neon Syndicate: Zero): no exact RAWG match (fictional/seed title)
+2026-12-12T11:18:05.9333913Z SKIP  civilization-vii (Sid Meier's Civilization VII): no exact RAWG match (fictional/seed title)
+2026-12-12T11:18:06.7055090Z OK    balatro (Balatro): cover -> /images/covers/balatro.jpg (47KB)
+2026-12-12T11:18:08.0994107Z OK    metaphor-refantazio (Metaphor: ReFantazio): cover -> /images/covers/metaphor-refantazio.jpg (318KB)
+2026-12-12T11:18:08.8688066Z OK    final-fantasy-vii-rebirth (FINAL FANTASY VII REBIRTH): cover -> /images/covers/final-fantasy-vii-rebirth.jpg (203KB)
+2026-12-12T11:18:10.0634296Z OK    sekiro-shadows-die-twice (Sekiro: Shadows Die Twice): cover -> /images/covers/sekiro-shadows-die-twice.jpg (372KB)
+2026-12-12T11:18:11.1788983Z OK    helldivers-2 (HELLDIVERS 2): cover -> /images/covers/helldivers-2.jpg (92KB)
+2026-12-12T11:18:11.9837158Z OK    manor-lords (Manor Lords): cover -> /images/covers/manor-lords.jpg (4694KB)
+2026-12-12T11:18:12.8083707Z OK    dave-the-diver (DAVE THE DIVER): cover -> /images/covers/dave-the-diver.jpg (172KB)
+2026-12-12T11:18:13.5943341Z OK    frostpunk-2 (Frostpunk 2): cover -> /images/covers/frostpunk-2.jpg (343KB)
+2026-12-12T11:18:14.4592566Z OK    persona-3-reload (Persona 3 Reload): cover -> /images/covers/persona-3-reload.jpg (395KB)
+2026-12-12T11:18:15.7725753Z OK    astro-bot (ASTRO BOT): cover -> /images/covers/astro-bot.jpg (235KB)
+2026-12-12T11:18:16.4254892Z OK    palworld (Palworld): cover -> /images/covers/palworld.jpg (461KB)
+2026-12-12T11:18:17.6547332Z SKIP  zelda-tears-kingdom-switch2 (The Legend of Zelda: Tears of the Kingdom NS2 Edition): no exact RAWG match (fictional/seed title)
+2026-12-12T11:18:18.3790876Z OK    stalker-2-heart-of-chornobyl (S.T.A.L.K.E.R. 2: Heart of Chornobyl): cover -> /images/covers/stalker-2-heart-of-chornobyl.jpg (176KB)
+2026-12-12T11:18:19.4539514Z SKIP  aether-rift-survivors (Aether Rift: Starborn): no exact RAWG match (fictional/seed title)
+2026-12-12T11:18:20.1150700Z SKIP  verdant-rails-tycoon (Verdant Rails Co.): no exact RAWG match (fictional/seed title)
+2026-12-12T11:18:21.2735874Z SKIP  valkyrie-tactics-crown (Valkyrie Tactics: Crown Oath): no exact RAWG match (fictional/seed title)
+2026-12-12T11:18:21.9377438Z SKIP  grand-prix-apex-2026 (Grand Prix Apex 26): no exact RAWG match (fictional/seed title)
+2026-12-12T11:18:22.6818017Z OK    grand-theft-auto-vi (Grand Theft Auto VI): cover -> /images/covers/grand-theft-auto-vi.jpg (3994KB)
+2026-12-12T11:18:23.7557374Z SKIP  the-witcher-iv (The Witcher IV): no exact RAWG match (fictional/seed title)
+2026-12-12T11:18:24.7625918Z OK    fable-reboot (Fable): cover -> /images/covers/fable-reboot.jpg (137KB)
+2026-12-12T11:18:25.5892668Z OK    phantom-blade-zero (Phantom Blade Zero): cover -> /images/covers/phantom-blade-zero.jpg (97KB)
+2026-12-12T11:18:26.7250116Z OK    slay-the-spire-2 (Slay the Spire 2): cover -> /images/covers/slay-the-spire-2.jpg (380KB)
+2026-12-12T11:18:28.1314184Z OK    elden-ring-shadow-of-the-erdtree (Elden Ring: Shadow of the Erdtree): cover -> /images/covers/elden-ring-shadow-of-the-erdtree.jpg (357KB)
+2026-12-12T11:18:28.9027534Z OK    the-legend-of-zelda-ocarina-of-time (The Legend of Zelda: Ocarina of Time (1998)): cover -> /images/covers/the-legend-of-zelda-ocarina-of-time.jpg (279KB)
+2026-12-12T11:18:29.6351093Z OK    soulcalibur-1998 (Soulcalibur (1998)): already up to date
+2026-12-12T11:18:30.2793166Z OK    soulcalibur (Soulcalibur): cover -> /images/covers/soulcalibur.jpg (229KB)
+2026-12-12T11:18:30.9173648Z OK    metroid-prime (Metroid Prime): cover -> /images/covers/metroid-prime.jpg (195KB)
+2026-12-12T11:18:31.9090814Z OK    perfect-dark (Perfect Dark): cover -> /images/covers/perfect-dark.jpg (129KB)
+2026-12-12T11:18:32.6191611Z OK    super-mario-odyssey (Super Mario Odyssey): cover -> /images/covers/super-mario-odyssey.jpg (263KB)
+2026-12-12T11:18:33.2530049Z OK    super-mario-galaxy-2 (Super Mario Galaxy 2): cover -> /images/covers/super-mario-galaxy-2.jpg (131KB)
+2026-12-12T11:18:33.9096770Z OK    super-mario-galaxy (Super Mario Galaxy): cover -> /images/covers/super-mario-galaxy.jpg (432KB)
+2026-12-12T11:18:34.7034588Z OK    the-legend-of-zelda-breath-of-the-wild (The Legend of Zelda: Breath of the Wild): cover -> /images/covers/the-legend-of-zelda-breath-of-the-wild.jpg (8491KB)
+2026-12-12T11:18:35.3971367Z OK    half-life-2-update (Half-Life 2: Update): cover -> /images/covers/half-life-2-update.jpg (1384KB)
+2026-12-12T11:18:36.0566884Z OK    the-legend-of-zelda-breath-of-the-wild-sequel (The Legend of Zelda: Tears of the Kingdom): cover -> /images/covers/the-legend-of-zelda-breath-of-the-wild-sequel.jpg (78KB)
+2026-12-12T11:18:36.6476688Z OK    tekken-3 (Tekken 3): cover -> /images/covers/tekken-3.jpg (1043KB)
+2026-12-12T11:18:37.2514290Z OK    goldeneye-007-1997 (GoldenEye 007 (1997)): cover -> /images/covers/goldeneye-007-1997.jpg (145KB)
+2026-12-12T11:18:37.8245803Z OK    gran-turismo (Gran Turismo): cover -> /images/covers/gran-turismo.jpg (150KB)
+2026-12-12T11:18:38.5474830Z OK    metal-gear-solid-2-sons-of-liberty (Metal Gear Solid 2: Sons of Liberty): cover -> /images/covers/metal-gear-solid-2-sons-of-liberty.jpg (247KB)
+2026-12-12T11:18:39.5477539Z OK    uncharted-2-among-thieves (Uncharted 2: Among Thieves): cover -> /images/covers/uncharted-2-among-thieves.jpg (737KB)
+2026-12-12T11:18:40.3222538Z OK    half-life (Half-Life): rawgRating 4.38 -> 4.37; cover -> /images/covers/half-life.jpg (905KB)
+2026-12-12T11:18:41.0339217Z OK    half-life-2 (Half-Life 2): cover -> /images/covers/half-life-2.jpg (346KB)
+2026-12-12T11:18:41.7473246Z OK    bioshock (BioShock): cover -> /images/covers/bioshock.jpg (777KB)
+2026-12-12T11:18:42.3682111Z OK    red-dead-redemption-2 (Red Dead Redemption 2): cover -> /images/covers/red-dead-redemption-2.jpg (3694KB)
+2026-12-12T11:18:42.9567851Z OK    metal-gear-solid-3-subsistence (Metal Gear Solid 3: Subsistence): rawgRating 4.34 -> 4.33; cover -> /images/covers/metal-gear-solid-3-subsistence.jpg (281KB)
+2026-12-12T11:18:43.5732063Z OK    persona-5-royal (Persona 5 Royal): cover -> /images/covers/persona-5-royal.jpg (133KB)
+2026-12-12T11:18:44.3618782Z OK    divinity-original-sin-ii-definitive-edition (Divinity: Original Sin 2 - Definitive Edition): cover -> /images/covers/divinity-original-sin-ii-definitive-edition.jpg (370KB)
+2026-12-12T11:18:44.9898076Z OK    god-of-war-2 (God of War (2018)): cover -> /images/covers/god-of-war-2.jpg (242KB)
+2026-12-12T11:18:45.6795784Z OK    metal-gear-solid-1 (Metal Gear Solid): cover -> /images/covers/metal-gear-solid-1.jpg (419KB)
+2026-12-12T11:18:46.3452326Z OK    super-mario-64-1996 (Super Mario 64): cover -> /images/covers/super-mario-64-1996.jpg (131KB)
+2026-12-12T11:18:46.9327825Z OK    quake (Quake): cover -> /images/covers/quake.jpg (190KB)
+2026-12-12T11:18:47.5760589Z OK    jet-set-radio-2012 (Jet Set Radio): cover -> /images/covers/jet-set-radio-2012.jpg (129KB)
+2026-12-12T11:18:48.1400963Z OK    command-conquer-old (Command & Conquer): cover -> /images/covers/command-conquer-old.jpg (194KB)
+2026-12-12T11:18:48.8224757Z OK    chrono-cross-2011 (Chrono Cross): cover -> /images/covers/chrono-cross-2011.jpg (608KB)
+2026-12-12T11:18:49.4388853Z OK    the-elder-scrolls-v-skyrim-legendary-edition (The Elder Scrolls V: Skyrim Legendary Edition): cover -> /images/covers/the-elder-scrolls-v-skyrim-legendary-edition.jpg (3025KB)
+2026-12-12T11:18:50.1145925Z OK    resident-evil-code-veronica (Resident Evil Code: Veronica): cover -> /images/covers/resident-evil-code-veronica.jpg (53KB)
+2026-12-12T11:18:50.8306917Z OK    tony-hawks-pro-skater-3 (Tony Hawk's Pro Skater 3): cover -> /images/covers/tony-hawks-pro-skater-3.jpg (491KB)
+2026-12-12T11:18:51.7504313Z OK    sid-meiers-civilization-2 (Sid Meier's Civilization 2): cover -> /images/covers/sid-meiers-civilization-2.jpg (106KB)
+2026-12-12T11:18:52.4212689Z OK    diablo (Diablo): cover -> /images/covers/diablo.jpg (70KB)
+2026-12-12T11:18:53.1795090Z OK    grim-fandango (Grim Fandango): cover -> /images/covers/grim-fandango.jpg (69KB)
+2026-12-12T11:18:54.0026195Z OK    god-of-war (God of War I): cover -> /images/covers/god-of-war.jpg (300KB)
+2026-12-12T11:18:54.6971768Z OK    batman-arkham-city-2 (Batman: Arkham City): cover -> /images/covers/batman-arkham-city-2.jpg (116KB)
+2026-12-12T11:18:55.3593613Z OK    the-orange-box (The Orange Box): cover -> /images/covers/the-orange-box.jpg (255KB)
+2026-12-12T11:18:57.1984500Z OK    burnout-3-takedown (Burnout 3: Takedown): rawgRating 4.38 -> 4.39; cover -> /images/covers/burnout-3-takedown.jpg (314KB)
+2026-12-12T11:19:00.7855786Z OK    the-legend-of-zelda-ocarina-of-time-3d (The Legend of Zelda: Ocarina of Time 3D): cover -> /images/covers/the-legend-of-zelda-ocarina-of-time-3d.jpg (176KB)
+2026-12-12T11:19:03.0221546Z OK    super-mario-advance-4-super-mario-bros-3 (Super Mario Advance 4: Super Mario Bros. 3): cover -> /images/covers/super-mario-advance-4-super-mario-bros-3.jpg (130KB)
+2026-12-12T11:19:05.0296691Z OK    divinity-original-sin-enhanced-edition (Divinity: Original Sin - Enhanced Edition): cover -> /images/covers/divinity-original-sin-enhanced-edition.jpg (197KB)
+2026-12-12T11:19:07.0838086Z OK    the-elder-scrolls-iv-oblivion-game-of-the-year-edi (The Elder Scrolls IV: Oblivion Game of the Year Edition): cover -> /images/covers/the-elder-scrolls-iv-oblivion-game-of-the-year-edi.jpg (380KB)
+2026-12-12T11:19:08.8523558Z OK    sid-meiers-civilization-iv (Sid Meier's Civilization IV): cover -> /images/covers/sid-meiers-civilization-iv.jpg (196KB)
+2026-12-12T11:19:23.1129471Z OK    the-elder-scrolls-v-skyrim (The Elder Scrolls V: Skyrim): cover -> /images/covers/the-elder-scrolls-v-skyrim.jpg (289KB)
+2026-12-12T11:19:25.1737112Z OK    the-elder-scrolls-iv-oblivion (The Elder Scrolls IV: Oblivion): cover -> /images/covers/the-elder-scrolls-iv-oblivion.jpg (294KB)
+2026-12-12T11:19:27.5415181Z OK    nova (N.O.V.A.): cover -> /images/covers/nova.jpg (98KB)
+2026-12-12T11:19:29.0089372Z OK    mass-effect-2 (Mass Effect 2): cover -> /images/covers/mass-effect-2.jpg (443KB)
+2026-12-12T11:19:29.6484096Z OK    bioshock-infinite (BioShock Infinite): cover -> /images/covers/bioshock-infinite.jpg (288KB)
+2026-12-12T11:19:30.4373107Z OK    metal-gear-solid-4-guns-of-the-patriots (Metal Gear Solid 4: Guns of the Patriots): cover -> /images/covers/metal-gear-solid-4-guns-of-the-patriots.jpg (430KB)
+2026-12-12T11:19:31.0618454Z OK    grand-theft-auto-vice-city (Grand Theft Auto: Vice City): cover -> /images/covers/grand-theft-auto-vice-city.jpg (195KB)
+2026-12-12T11:19:31.7484797Z OK    half-life-alyx (Half-Life: Alyx): cover -> /images/covers/half-life-alyx.jpg (141KB)
+2026-12-12T11:19:32.5481930Z OK    pro-evolution-soccer-2 (Pro Evolution Soccer 2): cover -> /images/covers/pro-evolution-soccer-2.jpg (53KB)
+2026-12-12T11:19:33.4053438Z OK    ssx-2000 (SSX (2000)): cover -> /images/covers/ssx-2000.jpg (252KB)
+2026-12-12T11:19:34.1504991Z OK    hades-2018 (Hades): cover -> /images/covers/hades-2018.jpg (352KB)
+2026-12-12T11:19:34.9576177Z OK    super-smash-bros-ultimate (Super Smash Bros. Ultimate): cover -> /images/covers/super-smash-bros-ultimate.jpg (1327KB)
+2026-12-12T11:19:35.6219732Z OK    dwarf-fortress (Dwarf Fortress): cover -> /images/covers/dwarf-fortress.jpg (113KB)
+2026-12-12T11:19:36.2052407Z OK    skies-of-arcadia (Skies of Arcadia): cover -> /images/covers/skies-of-arcadia.jpg (246KB)
+2026-12-12T11:19:36.9424738Z OK    ssx-3 (SSX 3): cover -> /images/covers/ssx-3.jpg (160KB)
+2026-12-12T11:19:37.6910661Z OK    mario-kart-super-circuit (Mario Kart: Super Circuit (2001)): cover -> /images/covers/mario-kart-super-circuit.jpg (50KB)
+2026-12-12T11:19:38.4186262Z OK    gran-turismo-2 (Gran Turismo 2): cover -> /images/covers/gran-turismo-2.jpg (42KB)
+2026-12-12T11:19:39.2594790Z OK    castlevania-sotn (Castlevania: Symphony of the Night): cover -> /images/covers/castlevania-sotn.jpg (563KB)
+2026-12-12T11:19:39.9905273Z OK    the-last-of-us-part-2 (The Last of Us Part II): cover -> /images/covers/the-last-of-us-part-2.jpg (285KB)
+2026-12-12T11:19:40.8830262Z OK    god-of-war-ii (God of War II): cover -> /images/covers/god-of-war-ii.jpg (289KB)
+2026-12-12T11:19:41.5677890Z OK    starcraft-ii-wings-of-liberty (StarCraft II: Wings of Liberty): cover -> /images/covers/starcraft-ii-wings-of-liberty.jpg (314KB)
+2026-12-12T11:19:42.1458066Z OK    unreal-tournament-2004 (Unreal Tournament 2004): cover -> /images/covers/unreal-tournament-2004.jpg (106KB)
+2026-12-12T11:19:42.8860257Z OK    maniac-mansion-day-of-the-tentacle (Maniac Mansion: Day of the Tentacle): cover -> /images/covers/maniac-mansion-day-of-the-tentacle.jpg (35KB)
+2026-12-12T11:19:43.4692230Z OK    homeworld (Homeworld): cover -> /images/covers/homeworld.jpg (44KB)
+2026-12-12T11:19:44.1994382Z OK    gears-of-war-2 (Gears of War 2): cover -> /images/covers/gears-of-war-2.jpg (670KB)
+2026-12-12T11:19:45.0932248Z OK    super-mario-3d-world (Super Mario 3D World): cover -> /images/covers/super-mario-3d-world.jpg (197KB)
+2026-12-12T11:19:45.8869724Z OK    the-legend-of-zelda-skyward-sword (The Legend of Zelda: Skyward Sword): cover -> /images/covers/the-legend-of-zelda-skyward-sword.jpg (509KB)
+2026-12-12T11:19:46.6635644Z OK    okami (Okami): cover -> /images/covers/okami.jpg (187KB)
+2026-12-12T11:19:47.3277213Z OK    super-smash-bros-brawl (Super Smash Bros. Brawl): cover -> /images/covers/super-smash-bros-brawl.jpg (149KB)
+2026-12-12T11:19:47.9065276Z OK    paper-mario (Paper Mario (2000)): cover -> /images/covers/paper-mario.jpg (73KB)
+2026-12-12T11:19:48.5836048Z OK    world-of-warcraft (World of Warcraft): cover -> /images/covers/world-of-warcraft.jpg (909KB)
+2026-12-12T11:19:49.1941274Z OK    starcraft-2 (StarCraft II): cover -> /images/covers/starcraft-2.jpg (1568KB)
+2026-12-12T11:19:49.8332591Z OK    unreal-tournament-2004-editors-choice-edition (Unreal Tournament 2004: Editor's Choice Edition): cover -> /images/covers/unreal-tournament-2004-editors-choice-edition.jpg (736KB)
+2026-12-12T11:19:50.5701786Z OK    company-of-heroes (Company of Heroes): cover -> /images/covers/company-of-heroes.jpg (196KB)
+2026-12-12T11:19:51.1937114Z OK    uncharted-4-a-thiefs-end (Uncharted 4: A Thief’s End): cover -> /images/covers/uncharted-4-a-thiefs-end.jpg (715KB)
+2026-12-12T11:19:51.9246265Z OK    cut-the-rope (Cut the Rope): cover -> /images/covers/cut-the-rope.jpg (162KB)
+2026-12-12T11:19:52.7380351Z OK    grand-theft-auto-iii (Grand Theft Auto III): cover -> /images/covers/grand-theft-auto-iii.jpg (380KB)
+2026-12-12T11:19:53.3339119Z OK    grand-theft-auto-san-andreas (Grand Theft Auto: San Andreas): cover -> /images/covers/grand-theft-auto-san-andreas.jpg (251KB)
+2026-12-12T11:19:53.9119069Z OK    persona-5 (Persona 5): cover -> /images/covers/persona-5.jpg (872KB)
+2026-12-12T11:19:54.5178766Z OK    demons-souls-remake (Demon's Souls (2020)): cover -> /images/covers/demons-souls-remake.jpg (10789KB)
+2026-12-12T11:19:55.2783180Z OK    a-monsters-expedition (A Monster's Expedition): cover -> /images/covers/a-monsters-expedition.jpg (218KB)
+2026-12-12T11:19:56.0266657Z OK    soulcalibur-ii (Soul Calibur II): cover -> /images/covers/soulcalibur-ii.jpg (43KB)
+2026-12-12T11:19:56.7508898Z OK    soul-caliber-2 (Soul Caliber 2): already up to date
+2026-12-12T11:19:57.3434172Z OK    forza-motorsport (Forza Motorsport (2005)): cover -> /images/covers/forza-motorsport.jpg (301KB)
+2026-12-12T11:19:57.9659017Z OK    final-fantasy-xii (Final Fantasy XII): cover -> /images/covers/final-fantasy-xii.jpg (141KB)
+2026-12-12T11:19:58.6817552Z OK    the-witcher-3-game-of-the-year (The Witcher 3 Wild Hunt - Complete Edition): cover -> /images/covers/the-witcher-3-game-of-the-year.jpg (187KB)
+2026-12-12T11:19:59.4629916Z OK    vagrant-story (Vagrant Story (2000)): cover -> /images/covers/vagrant-story.jpg (405KB)
+2026-12-12T11:20:00.1114540Z OK    tony-hawks-pro-skater (Tony Hawk's Pro Skater): cover -> /images/covers/tony-hawks-pro-skater.jpg (44KB)
+2026-12-12T11:20:00.9401094Z OK    parappa-the-rapper (PaRappa the Rapper): cover -> /images/covers/parappa-the-rapper.jpg (88KB)
+2026-12-12T11:20:02.0695574Z OK    super-smash-bros-melee-2001 (Super Smash Bros. Melee): cover -> /images/covers/super-smash-bros-melee-2001.jpg (175KB)
+2026-12-12T11:20:02.9233771Z OK    metroid-prime-2-echoes (Metroid Prime 2: Echoes): cover -> /images/covers/metroid-prime-2-echoes.jpg (184KB)
+2026-12-12T11:20:03.5806532Z OK    eternal-darkness (Eternal Darkness: Sanity's Requiem): cover -> /images/covers/eternal-darkness.jpg (17KB)
+2026-12-12T11:20:04.1757555Z OK    wave-race-64 (Wave Race 64: Kawasaki Jet Ski): cover -> /images/covers/wave-race-64.jpg (684KB)
+2026-12-12T11:20:05.0382085Z OK    conkers-bad-fur-day (Conker's Bad Fur Day): cover -> /images/covers/conkers-bad-fur-day.jpg (14KB)
+2026-12-12T11:20:05.8892666Z OK    medal-of-honor-1999 (Medal of Honor (1999)): cover -> /images/covers/medal-of-honor-1999.jpg (73KB)
+2026-12-12T11:20:06.5494309Z OK    ssx-tricky (SSX Tricky): cover -> /images/covers/ssx-tricky.jpg (103KB)
+2026-12-12T11:20:07.2710045Z OK    super-mario-sunshine (Super Mario Sunshine): cover -> /images/covers/super-mario-sunshine.jpg (349KB)
+2026-12-12T11:20:08.0083256Z OK    okami-hd-da-shen-jue-jing-ban (OKAMI HD): cover -> /images/covers/okami-hd-da-shen-jue-jing-ban.jpg (475KB)
+2026-12-12T11:20:08.7154581Z OK    the-witcher-3-wild-hunt-blood-and-wine (The Witcher 3: Wild Hunt – Blood and Wine): cover -> /images/covers/the-witcher-3-wild-hunt-blood-and-wine.jpg (1465KB)
+2026-12-12T11:20:09.3861729Z OK    final-fantasy-10 (Final Fantasy X): rawgRating 4.38 -> 4.37; cover -> /images/covers/final-fantasy-10.jpg (46KB)
+2026-12-12T11:20:10.4147791Z OK    god-of-war-iii (God of War III): cover -> /images/covers/god-of-war-iii.jpg (525KB)
+2026-12-12T11:20:11.1239939Z OK    age-of-empires-ii-age-of-kings (Age of Empires II: Age of Kings): cover -> /images/covers/age-of-empires-ii-age-of-kings.jpg (636KB)
+2026-12-12T11:20:11.7333544Z OK    unreal-tournament (Unreal Tournament): cover -> /images/covers/unreal-tournament.jpg (117KB)
+2026-12-12T11:20:12.6714621Z OK    thief-the-dark-project (Thief: The Dark Project): cover -> /images/covers/thief-the-dark-project.jpg (143KB)
+2026-12-12T11:20:13.3144689Z OK    warcraft-3-reign-of-chaos (Warcraft 3: Reign of Chaos): cover -> /images/covers/warcraft-3-reign-of-chaos.jpg (311KB)
+2026-12-12T11:20:14.0100444Z OK    sid-meiers-gettysburg (Sid Meier's Gettysburg!): cover -> /images/covers/sid-meiers-gettysburg.jpg (131KB)
+2026-12-12T11:20:14.6294444Z OK    sid-meiers-alpha-centauri (Sid Meier's Alpha Centauri): cover -> /images/covers/sid-meiers-alpha-centauri.jpg (81KB)
+2026-12-12T11:20:15.7831590Z OK    forza-motorsport-3 (Forza Motorsport 3): cover -> /images/covers/forza-motorsport-3.jpg (463KB)
+2026-12-12T11:20:16.4307879Z OK    banjo-kazooie (Banjo-Kazooie): cover -> /images/covers/banjo-kazooie.jpg (72KB)
+2026-12-12T11:20:17.2510565Z OK    fire-emblem-awakening (Fire Emblem Awakening): cover -> /images/covers/fire-emblem-awakening.jpg (96KB)
+2026-12-12T11:20:17.8133471Z OK    metroid-fusion (Metroid Fusion): cover -> /images/covers/metroid-fusion.jpg (26KB)
+2026-12-12T11:20:18.8123505Z OK    age-of-empires-the-age-of-kings (Age of Empires: The Age of Kings): cover -> /images/covers/age-of-empires-the-age-of-kings.jpg (43KB)
+2026-12-12T11:20:19.4934139Z OK    super-mario-world (Super Mario World): cover -> /images/covers/super-mario-world.jpg (82KB)
+2026-12-12T11:20:20.1448095Z OK    super-mario-world-super-mario-advance-2 (Super Mario World: Super Mario Advance 2): cover -> /images/covers/super-mario-world-super-mario-advance-2.jpg (60KB)
+2026-12-12T11:20:20.7397771Z OK    bayonetta-2 (Bayonetta 2): cover -> /images/covers/bayonetta-2.jpg (753KB)
+2026-12-12T11:20:21.4753522Z OK    mario-kart-8-deluxe (Mario Kart 8 Deluxe): cover -> /images/covers/mario-kart-8-deluxe.jpg (686KB)
+2026-12-12T11:20:22.2315824Z OK    the-walking-dead (The Walking Dead: Season 1): cover -> /images/covers/the-walking-dead.jpg (314KB)
+2026-12-12T11:20:22.9292115Z OK    unreal-tournament-game-of-the-year-edition (Unreal Tournament: Game of the Year Edition): cover -> /images/covers/unreal-tournament-game-of-the-year-edition.jpg (67KB)
+2026-12-12T11:20:23.5093434Z OK    splinter-cell-chaos-theory (Tom Clancy's Splinter Cell Chaos Theory): cover -> /images/covers/splinter-cell-chaos-theory.jpg (182KB)
+2026-12-12T11:20:24.2906103Z OK    galactic-civilizations-ii-ultimate-edition (Galactic Civilizations II: Ultimate Edition): cover -> /images/covers/galactic-civilizations-ii-ultimate-edition.jpg (115KB)
+2026-12-12T11:20:25.0448576Z OK    out-of-the-park-baseball-17 (Out of the Park Baseball 17): cover -> /images/covers/out-of-the-park-baseball-17.jpg (246KB)
+2026-12-12T11:20:25.7058247Z OK    rome-total-war-collection (Rome: Total War - Collection): cover -> /images/covers/rome-total-war-collection.jpg (27KB)
+2026-12-12T11:20:26.3609202Z OK    undertale (Undertale): cover -> /images/covers/undertale.jpg (448KB)
+2026-12-12T11:20:36.8810350Z OK    team-fortress-2 (Team Fortress 2): cover -> /images/covers/team-fortress-2.jpg (227KB)
+2026-12-12T11:20:40.3755724Z OK    system-shock-2 (System Shock 2): cover -> /images/covers/system-shock-2.jpg (301KB)
+2026-12-12T11:20:42.8172779Z OK    thief-gold (Thief Gold): cover -> /images/covers/thief-gold.jpg (224KB)
+2026-12-12T11:20:43.5344895Z OK    uncharted-3-drakes-deception (Uncharted 3: Drake's Deception): cover -> /images/covers/uncharted-3-drakes-deception.jpg (318KB)
+2026-12-12T11:20:44.4952678Z OK    rock-band-3 (Rock Band 3): cover -> /images/covers/rock-band-3.jpg (275KB)
+2026-12-12T11:20:45.4331568Z OK    braid (Braid): cover -> /images/covers/braid.jpg (93KB)
+2026-12-12T11:20:46.7461462Z OK    modern-warfare (Call of Duty 4: Modern Warfare): cover -> /images/covers/modern-warfare.jpg (281KB)
+2026-12-12T11:20:48.0880289Z OK    grand-theft-auto-v (Grand Theft Auto V): cover -> /images/covers/grand-theft-auto-v.jpg (217KB)
+2026-12-12T11:20:49.6500924Z OK    bloodborne (Bloodborne): cover -> /images/covers/bloodborne.jpg (131KB)
+2026-12-12T11:20:50.7020093Z OK    the-witcher-3-wild-hunt (The Witcher 3: Wild Hunt): cover -> /images/covers/the-witcher-3-wild-hunt.jpg (241KB)
+2026-12-12T11:20:51.5263527Z OK    journey (Journey): cover -> /images/covers/journey.jpg (56KB)
+2026-12-12T11:20:52.3195588Z OK    prune (Prune): cover -> /images/covers/prune.jpg (8KB)
+2026-12-12T11:20:53.1334607Z OK    final-fantasy-vi (FINAL FANTASY VI): cover -> /images/covers/final-fantasy-vi.jpg (384KB)
+2026-12-12T11:20:53.8209565Z OK    altos-adventure (Alto's Adventure): cover -> /images/covers/altos-adventure.jpg (10KB)
+2026-12-12T11:20:54.6087425Z OK    threes (Threes!): cover -> /images/covers/threes.jpg (47KB)
+2026-12-12T11:20:55.4138474Z OK    dragon-quest-xi-s-echoes-of-an-elusive-age-definit (DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition): cover -> /images/covers/dragon-quest-xi-s-echoes-of-an-elusive-age-definit.jpg (202KB)
+2026-12-12T11:20:56.2607529Z OK    nier-automata-game-of-the-yorha-edition (NieR:Automata Game of the YoRHa Edition): cover -> /images/covers/nier-automata-game-of-the-yorha-edition.jpg (351KB)
+2026-12-12T11:20:57.0249412Z OK    klonoa-2-lunateas-veil (Klonoa 2: Lunatea's Veil): cover -> /images/covers/klonoa-2-lunateas-veil.jpg (46KB)
+2026-12-12T11:20:57.9260885Z OK    disco-elysium (Disco Elysium): cover -> /images/covers/disco-elysium.jpg (171KB)
+2026-12-12T11:20:58.5485072Z OK    ninja-gaiden-2004 (Ninja Gaiden (2004)): cover -> /images/covers/ninja-gaiden-2004.jpg (184KB)
+2026-12-12T11:20:59.4802061Z OK    shadow-of-the-colossus-2 (Shadow of the Colossus): cover -> /images/covers/shadow-of-the-colossus-2.jpg (130KB)
+2026-12-12T11:21:00.1751978Z OK    resident-evil-2-2019 (Resident Evil 2): cover -> /images/covers/resident-evil-2-2019.jpg (224KB)
+2026-12-12T11:21:01.0029460Z OK    dragon-quest-xi (DRAGON QUEST XI: Echoes of an Elusive Age): cover -> /images/covers/dragon-quest-xi.jpg (332KB)
+2026-12-12T11:21:01.8780891Z OK    spyro-year-of-the-dragon (Spyro: Year of the Dragon): cover -> /images/covers/spyro-year-of-the-dragon.jpg (263KB)
+2026-12-12T11:21:02.7091481Z OK    yoshis-island (Super Mario World 2: Yoshi's Island): cover -> /images/covers/yoshis-island.jpg (67KB)
+2026-12-12T11:21:03.4864212Z OK    mario-tennis-2000 (Mario Tennis (2000)): cover -> /images/covers/mario-tennis-2000.jpg (60KB)
+2026-12-12T11:21:04.3192277Z OK    castlevania-circle-of-the-moon-2 (Castlevania: Circle of the Moon): cover -> /images/covers/castlevania-circle-of-the-moon-2.jpg (283KB)
+2026-12-12T11:21:04.9248877Z OK    castlevania-aria-of-sorrow-2 (Castlevania: Aria of Sorrow): cover -> /images/covers/castlevania-aria-of-sorrow-2.jpg (156KB)
+2026-12-12T11:21:05.7762229Z OK    shadow-of-the-colossus-2018 (Shadow of the Colossus  (2018)): cover -> /images/covers/shadow-of-the-colossus-2018.jpg (5395KB)
+2026-12-12T11:21:11.6688284Z OK    guitar-hero (Guitar Hero): cover -> /images/covers/guitar-hero.jpg (120KB)
+2026-12-12T11:21:13.2100131Z OK    cinco-paus (Cinco Paus): cover -> /images/covers/cinco-paus.jpg (74KB)
+2026-12-12T11:21:14.0404332Z OK    killzone-2 (Killzone 2): cover -> /images/covers/killzone-2.jpg (1052KB)
+2026-12-12T11:21:14.8099829Z OK    world-of-warcraft-wrath-of-the-lich-king (World of Warcraft: Wrath of the Lich King): cover -> /images/covers/world-of-warcraft-wrath-of-the-lich-king.jpg (921KB)
+2026-12-12T11:21:15.6101651Z OK    world-of-warcraft-the-burning-crusade (World of Warcraft: The Burning Crusade): cover -> /images/covers/world-of-warcraft-the-burning-crusade.jpg (1016KB)
+2026-12-12T11:21:16.3079106Z OK    battlefield-2 (Battlefield 2): cover -> /images/covers/battlefield-2.jpg (331KB)
+2026-12-12T11:21:17.1103441Z OK    tony-hawks-pro-skater-4 (Tony Hawk's Pro Skater 4): cover -> /images/covers/tony-hawks-pro-skater-4.jpg (56KB)
+2026-12-12T11:21:17.9358109Z OK    no-one-lives-forever-2-a-spy-in-harms-way (No One Lives Forever 2: A Spy in H.A.R.M.'s Way): cover -> /images/covers/no-one-lives-forever-2-a-spy-in-harms-way.jpg (106KB)
+2026-12-12T11:21:18.5250924Z OK    tony-hawks-pro-skater-2 (Tony Hawk's Pro Skater 2): cover -> /images/covers/tony-hawks-pro-skater-2.jpg (93KB)
+2026-12-12T11:21:19.3358657Z OK    baldurs-gate (Baldur's Gate): cover -> /images/covers/baldurs-gate.jpg (280KB)
+2026-12-12T11:21:19.9168188Z OK    medal-of-honor-allied-assault (Medal of Honor: Allied Assault): cover -> /images/covers/medal-of-honor-allied-assault.jpg (121KB)
+2026-12-12T11:21:20.4815497Z OK    myth-the-fallen-lords (Myth: The Fallen Lords): cover -> /images/covers/myth-the-fallen-lords.jpg (64KB)
+2026-12-12T11:21:21.2402978Z OK    gears-of-war-3 (Gears of War 3): cover -> /images/covers/gears-of-war-3.jpg (332KB)
+2026-12-12T11:21:21.8373588Z OK    halo-reach (Halo: Reach): cover -> /images/covers/halo-reach.jpg (153KB)
+2026-12-12T11:21:22.5894057Z OK    halo-3 (Halo 3): cover -> /images/covers/halo-3.jpg (591KB)
+2026-12-12T11:21:23.1506546Z OK    forza-motorsport-4 (Forza Motorsport 4): cover -> /images/covers/forza-motorsport-4.jpg (619KB)
+2026-12-12T11:21:23.7562773Z OK    ori-and-the-will-of-the-wisps (Ori and the Will of the Wisps): cover -> /images/covers/ori-and-the-will-of-the-wisps.jpg (514KB)
+2026-12-12T11:21:24.3670911Z OK    the-legend-of-zelda-a-link-between-worlds (The Legend of Zelda: A Link Between Worlds): cover -> /images/covers/the-legend-of-zelda-a-link-between-worlds.jpg (320KB)
+2026-12-12T11:21:24.9045736Z OK    golden-sun (Golden Sun): cover -> /images/covers/golden-sun.jpg (124KB)
+2026-12-12T11:21:25.4674589Z OK    metroid-prime-trilogy (Metroid Prime: Trilogy): cover -> /images/covers/metroid-prime-trilogy.jpg (67KB)
+2026-12-12T11:21:26.0371884Z OK    mario-kart-ds (Mario Kart DS): cover -> /images/covers/mario-kart-ds.jpg (146KB)
+2026-12-12T11:21:26.7895338Z OK    overwatch (Overwatch): cover -> /images/covers/overwatch.jpg (201KB)
+2026-12-12T11:21:27.3853731Z OK    celeste (Celeste): cover -> /images/covers/celeste.jpg (1514KB)
+2026-12-12T11:21:28.0817760Z OK    planescape-torment (Planescape: Torment): cover -> /images/covers/planescape-torment.jpg (325KB)
+2026-12-12T11:21:28.7244843Z OK    freespace-2 (Freespace 2): cover -> /images/covers/freespace-2.jpg (108KB)
+2026-12-12T11:21:29.4396147Z OK    splinter-cell (Tom Clancy's Splinter Cell): cover -> /images/covers/splinter-cell.jpg (210KB)
+2026-12-12T11:21:30.1426438Z OK    fallout-3-game-of-the-year-edition (Fallout 3: Game of the Year Edition): cover -> /images/covers/fallout-3-game-of-the-year-edition.jpg (1431KB)
+2026-12-12T11:21:30.7520629Z OK    call-of-duty (Call of Duty): cover -> /images/covers/call-of-duty.jpg (438KB)
+2026-12-12T11:21:31.4767835Z OK    batman-arkham-city-goty (Batman: Arkham City - Game of the Year Edition): cover -> /images/covers/batman-arkham-city-goty.jpg (630KB)
+2026-12-12T11:21:32.1633134Z OK    batman-aa-goty (Batman: Arkham Asylum Game of the Year Edition): cover -> /images/covers/batman-aa-goty.jpg (421KB)
+2026-12-12T11:21:33.6994506Z OK    the-longest-journey (The Longest Journey): cover -> /images/covers/the-longest-journey.jpg (57KB)
+2026-12-12T11:21:34.4055952Z OK    star-wars-jedi-knight-dark-forces-ii (STAR WARS Jedi Knight: Dark Forces II): cover -> /images/covers/star-wars-jedi-knight-dark-forces-ii.jpg (123KB)
+2026-12-12T11:21:35.0252123Z OK    mark-of-the-ninja (Mark of the Ninja): cover -> /images/covers/mark-of-the-ninja.jpg (289KB)
+2026-12-12T11:21:35.8221516Z OK    god-of-war-chains-of-olympus (God of War: Chains of Olympus): cover -> /images/covers/god-of-war-chains-of-olympus.jpg (477KB)
+2026-12-12T11:21:36.4625940Z OK    fallout-3 (Fallout 3): cover -> /images/covers/fallout-3.jpg (604KB)
+2026-12-12T11:21:37.0753658Z OK    crash-bandicoot-warped (Crash Bandicoot 3: Warped): cover -> /images/covers/crash-bandicoot-warped.jpg (142KB)
+2026-12-12T11:21:37.6813902Z OK    legacy-of-kain-soul-reaver (Legacy of Kain: Soul Reaver): cover -> /images/covers/legacy-of-kain-soul-reaver.jpg (77KB)
+2026-12-12T11:21:38.2495902Z OK    dragon-age-origins (Dragon Age: Origins): cover -> /images/covers/dragon-age-origins.jpg (188KB)
+2026-12-12T11:21:38.8088260Z OK    crysis (Crysis): cover -> /images/covers/crysis.jpg (462KB)
+2026-12-12T11:21:39.5217024Z OK    shadow-of-the-colossus (Shadow of the Colossus (2011)): cover -> /images/covers/shadow-of-the-colossus.jpg (204KB)
+2026-12-12T11:21:40.1716731Z OK    ratchet-clank-up-your-arsenal (Ratchet & Clank: Up Your Arsenal): rawgRating 4.42 -> 4.43; cover -> /images/covers/ratchet-clank-up-your-arsenal.jpg (197KB)
+2026-12-12T11:21:40.8882154Z OK    dishonored (Dishonored): cover -> /images/covers/dishonored.jpg (5481KB)
+2026-12-12T11:21:41.5244475Z OK    batman-arkham-asylum (Batman: Arkham Asylum): cover -> /images/covers/batman-arkham-asylum.jpg (653KB)
+2026-12-12T11:21:42.1996159Z OK    deus-ex-human-revolution-directors-cut (Deus Ex: Human Revolution - Director's Cut): cover -> /images/covers/deus-ex-human-revolution-directors-cut.jpg (996KB)
+2026-12-12T11:21:42.8624121Z OK    dark-souls-ii (Dark Souls II): cover -> /images/covers/dark-souls-ii.jpg (469KB)
+2026-12-12T11:21:43.4157561Z OK    fez (FEZ): cover -> /images/covers/fez.jpg (21KB)
+2026-12-12T11:21:44.0122178Z OK    resident-evil (Resident Evil): cover -> /images/covers/resident-evil.jpg (324KB)
+2026-12-12T11:21:44.6248884Z OK    shovel-knight-treasure-trove (Shovel Knight: Treasure Trove): cover -> /images/covers/shovel-knight-treasure-trove.jpg (295KB)
+2026-12-12T11:21:45.3570271Z OK    metal-gear-solid-v-the-phantom-pain (Metal Gear Solid V: The Phantom Pain): cover -> /images/covers/metal-gear-solid-v-the-phantom-pain.jpg (278KB)
+2026-12-12T11:21:45.9119565Z OK    twisted-metal-black (Twisted Metal: Black): cover -> /images/covers/twisted-metal-black.jpg (373KB)
+2026-12-12T11:21:46.6294761Z OK    badland-2 (BADLAND 2): cover -> /images/covers/badland-2.jpg (40KB)
+2026-12-12T11:21:47.2110127Z OK    tumblestone (Tumblestone): cover -> /images/covers/tumblestone.jpg (227KB)
+2026-12-12T11:21:47.7776197Z OK    rez-infinite (Rez Infinite): cover -> /images/covers/rez-infinite.jpg (130KB)
+2026-12-12T11:21:48.4335910Z OK    ticket-to-ride (Ticket to Ride): cover -> /images/covers/ticket-to-ride.jpg (222KB)
+2026-12-12T11:21:49.0709402Z OK    death-road-to-canada (Death Road to Canada): cover -> /images/covers/death-road-to-canada.jpg (41KB)
+2026-12-12T11:21:49.8576976Z OK    asphalt-8-airborne (Asphalt 8: Airborne): cover -> /images/covers/asphalt-8-airborne.jpg (66KB)
+2026-12-12T11:21:50.4810824Z OK    street-fighter-4 (Street Fighter IV): cover -> /images/covers/street-fighter-4.jpg (452KB)
+2026-12-12T11:21:51.2569894Z OK    disco-elysium-final-cut (Disco Elysium: Final Cut): cover -> /images/covers/disco-elysium-final-cut.jpg (462KB)
+2026-12-12T11:21:51.9230190Z OK    tetris-effect-connected (Tetris Effect: Connected): cover -> /images/covers/tetris-effect-connected.jpg (170KB)
+2026-12-12T11:21:52.7908423Z OK    sea-of-stars-2 (Sea of Stars): cover -> /images/covers/sea-of-stars-2.jpg (269KB)
+2026-12-12T11:21:53.4708563Z OK    animal-crossing-2019 (Animal Crossing: New Horizons): cover -> /images/covers/animal-crossing-2019.jpg (1135KB)
+2026-12-12T11:21:54.5121950Z OK    nierautomata-become-as-gods-edition (NieR:Automata BECOME AS GODS Edition): cover -> /images/covers/nierautomata-become-as-gods-edition.jpg (242KB)
+2026-12-12T11:21:55.2992183Z OK    diablo-iv (Diablo IV): cover -> /images/covers/diablo-iv.jpg (140KB)
+2026-12-12T11:21:55.9685681Z OK    n-o-v-a-2-near-orbit-vanguard-alliance (N.O.V.A. 2: Near Orbit Vanguard Alliance): cover -> /images/covers/n-o-v-a-2-near-orbit-vanguard-alliance.jpg (72KB)
+2026-12-12T11:21:56.7230588Z OK    microsoft-flight-simulator (Microsoft Flight Simulator 2020): cover -> /images/covers/microsoft-flight-simulator.jpg (376KB)
+2026-12-12T11:21:57.5007893Z OK    the-stanley-parable-ultra-deluxe (The Stanley Parable: Ultra Deluxe): cover -> /images/covers/the-stanley-parable-ultra-deluxe.jpg (208KB)
+2026-12-12T11:21:58.0412184Z OK    rayman-revolution (Rayman: Revolution): cover -> /images/covers/rayman-revolution.jpg (153KB)
+2026-12-12T11:21:58.7308186Z OK    spelunky-2 (Spelunky 2): cover -> /images/covers/spelunky-2.jpg (562KB)
+2026-12-12T11:21:59.3228222Z OK    astro-bot-rescue-mission (Astro Bot Rescue Mission): cover -> /images/covers/astro-bot-rescue-mission.jpg (638KB)
+2026-12-12T11:21:59.8638671Z OK    tetris-effect (Tetris Effect): cover -> /images/covers/tetris-effect.jpg (93KB)
+2026-12-12T11:22:00.6793154Z OK    forza-horizon-4 (Forza Horizon 4): rawgRating 4.37 -> 4.36; cover -> /images/covers/forza-horizon-4.jpg (225KB)
+2026-12-12T11:22:01.3220151Z OK    beat-saber (Beat Saber): cover -> /images/covers/beat-saber.jpg (71KB)
+2026-12-12T11:22:01.9135176Z OK    panzer-dragoon-orta (Panzer Dragoon Orta): cover -> /images/covers/panzer-dragoon-orta.jpg (160KB)
+2026-12-12T11:22:02.5317123Z OK    viewtiful-joe-2003 (Viewtiful Joe (2003)): cover -> /images/covers/viewtiful-joe-2003.jpg (58KB)
+2026-12-12T11:22:03.3485734Z OK    timesplitters-2 (TimeSplitters 2): cover -> /images/covers/timesplitters-2.jpg (576KB)
+2026-12-12T11:22:03.9348491Z OK    donkey-kong-64 (Donkey Kong 64): cover -> /images/covers/donkey-kong-64.jpg (81KB)
+2026-12-12T11:22:04.5920950Z OK    beetle-adventure-racing (Beetle Adventure Racing): cover -> /images/covers/beetle-adventure-racing.jpg (34KB)
+2026-12-12T11:22:05.2518795Z OK    tony-hawks-underground (Tony Hawk's Underground): cover -> /images/covers/tony-hawks-underground.jpg (135KB)
+2026-12-12T11:22:05.8197828Z OK    ape-escape (Ape Escape): cover -> /images/covers/ape-escape.jpg (73KB)
+2026-12-12T11:22:06.9031842Z OK    shadows-die-twice (Sekiro: Shadows Die Twice): cover -> /images/covers/shadows-die-twice.jpg (372KB)
+2026-12-12T11:22:07.5892642Z OK    the-witcher-3-wild-hunt-hearts-of-stone (The Witcher 3: Wild Hunt – Hearts of Stone): cover -> /images/covers/the-witcher-3-wild-hunt-hearts-of-stone.jpg (2462KB)
+2026-12-12T11:22:08.4630403Z OK    world-of-warcraft-cataclysm (World of Warcraft: Cataclysm): cover -> /images/covers/world-of-warcraft-cataclysm.jpg (471KB)
+2026-12-12T11:22:09.4619218Z OK    the-chronicles-of-riddick-escape-from-butcher-bay (The Chronicles of Riddick: Escape from Butcher Bay): cover -> /images/covers/the-chronicles-of-riddick-escape-from-butcher-bay.jpg (329KB)
+2026-12-12T11:22:10.0934247Z OK    splinter-cell-pandora-tomorrow (Tom Clancy's Splinter Cell: Pandora Tomorrow): cover -> /images/covers/splinter-cell-pandora-tomorrow.jpg (198KB)
+2026-12-12T11:22:10.6572676Z OK    black-white (Black & White): cover -> /images/covers/black-white.jpg (95KB)
+2026-12-12T11:22:11.3916193Z OK    deus-ex (Deus Ex): cover -> /images/covers/deus-ex.jpg (67KB)
+2026-12-12T11:22:12.3962608Z OK    gears-of-war (Gears of War): cover -> /images/covers/gears-of-war.jpg (432KB)
+2026-12-12T11:22:13.0685929Z OK    portal-still-alive (Portal: Still Alive): cover -> /images/covers/portal-still-alive.jpg (160KB)
+2026-12-12T11:22:13.7195782Z OK    halo-combat-evolved (Halo: Combat Evolved): cover -> /images/covers/halo-combat-evolved.jpg (208KB)
+2026-12-12T11:22:14.3544620Z OK    banjo-tooie (Banjo-Tooie): cover -> /images/covers/banjo-tooie.jpg (66KB)
+2026-12-12T11:22:15.3336096Z OK    the-legend-of-zelda-the-wind-waker-hd (The Legend of Zelda: The Wind Waker HD): cover -> /images/covers/the-legend-of-zelda-the-wind-waker-hd.jpg (29KB)
+2026-12-12T11:22:15.9779732Z OK    mario-luigi-superstar-saga (Mario & Luigi: Superstar Saga): cover -> /images/covers/mario-luigi-superstar-saga.jpg (60KB)
+2026-12-12T11:22:16.5844294Z OK    pushmo (Pushmo): cover -> /images/covers/pushmo.jpg (28KB)
+2026-12-12T11:22:17.2763527Z OK    super-mario-3d-land (Super Mario 3D Land): cover -> /images/covers/super-mario-3d-land.jpg (522KB)
+2026-12-12T11:22:17.9742381Z OK    the-legend-of-zelda-phantom-hourglass (The Legend of Zelda: Phantom Hourglass): cover -> /images/covers/the-legend-of-zelda-phantom-hourglass.jpg (31KB)
+2026-12-12T11:22:18.6272772Z OK    mario-and-luigi-bowsers-inside-story (Mario and Luigi: Bowser's Inside Story): cover -> /images/covers/mario-and-luigi-bowsers-inside-story.jpg (21KB)
+2026-12-12T11:22:19.4044726Z OK    the-world-ends-with-you (The World Ends With You DS): cover -> /images/covers/the-world-ends-with-you.jpg (83KB)
+2026-12-12T11:22:19.9542365Z OK    metroid-prime-3-corruption (Metroid Prime 3: Corruption): cover -> /images/covers/metroid-prime-3-corruption.jpg (381KB)
+2026-12-12T11:22:20.5481031Z OK    half-life-2-episode-two (Half-Life 2: Episode Two): cover -> /images/covers/half-life-2-episode-two.jpg (270KB)
+2026-12-12T11:22:21.2702942Z OK    freedom-force (Freedom Force): cover -> /images/covers/freedom-force.jpg (204KB)
+2026-12-12T11:22:21.8827087Z OK    silent-hunter-iii (Silent Hunter III): cover -> /images/covers/silent-hunter-iii.jpg (248KB)
+2026-12-12T11:22:22.6358901Z OK    tadpole-treble (Tadpole Treble): cover -> /images/covers/tadpole-treble.jpg (49KB)
+2026-12-12T11:22:23.3472096Z OK    brothers-a-tale-of-two-sons-2 (Brothers: A Tale of Two Sons): cover -> /images/covers/brothers-a-tale-of-two-sons-2.jpg (131KB)
+2026-12-12T11:22:24.1071055Z OK    sid-meiers-civilization-iii-complete (Sid Meier's Civilization III Complete): cover -> /images/covers/sid-meiers-civilization-iii-complete.jpg (183KB)
+2026-12-12T11:22:24.7276205Z OK    stephens-sausage-roll (Stephen's Sausage Roll): cover -> /images/covers/stephens-sausage-roll.jpg (17KB)
+2026-12-12T11:22:25.4412207Z OK    deus-ex-game-of-the-year-edition (Deus Ex: Game of the Year Edition): cover -> /images/covers/deus-ex-game-of-the-year-edition.jpg (188KB)
+2026-12-12T11:22:26.2777597Z OK    civilization-v (Sid Meier's Civilization V): cover -> /images/covers/civilization-v.jpg (436KB)
+2026-12-12T11:22:26.8677154Z OK    into-the-breach (Into the Breach): cover -> /images/covers/into-the-breach.jpg (69KB)
+2026-12-12T11:22:27.5046310Z OK    portal (Portal): cover -> /images/covers/portal.jpg (172KB)
+2026-12-12T11:22:28.7921937Z OK    empire-total-war (Empire: Total War): cover -> /images/covers/empire-total-war.jpg (290KB)
+2026-12-12T11:22:29.4964517Z OK    n-nplusplus (N++ (NPLUSPLUS)): cover -> /images/covers/n-nplusplus.jpg (143KB)
+2026-12-12T11:22:30.2356341Z OK    total-war-shogun-2 (Total War: SHOGUN 2): cover -> /images/covers/total-war-shogun-2.jpg (316KB)
+2026-12-12T11:22:30.9276556Z OK    dota-2 (Dota 2): cover -> /images/covers/dota-2.jpg (192KB)
+2026-12-12T11:22:31.6651198Z OK    mlb-11-the-show (MLB 11 The Show): cover -> /images/covers/mlb-11-the-show.jpg (165KB)
+2026-12-12T11:22:32.3634247Z OK    syphon-filter (Syphon Filter): cover -> /images/covers/syphon-filter.jpg (67KB)
+2026-12-12T11:22:32.9843898Z OK    gta-chinatown-wars (Grand Theft Auto: Chinatown Wars): cover -> /images/covers/gta-chinatown-wars.jpg (368KB)
+2026-12-12T11:22:33.6460807Z OK    resident-evil-2 (Resident Evil 2 (1998)): cover -> /images/covers/resident-evil-2.jpg (255KB)
+2026-12-12T11:22:34.2262383Z OK    final-fantasy-viii (FINAL FANTASY VIII): cover -> /images/covers/final-fantasy-viii.jpg (101KB)
+2026-12-12T11:22:34.9415159Z OK    ico (ICO): cover -> /images/covers/ico.jpg (340KB)
+2026-12-12T11:22:35.6299217Z OK    jak-and-daxter-the-precursor-legacy (Jak and Daxter: The Precursor Legacy): cover -> /images/covers/jak-and-daxter-the-precursor-legacy.jpg (531KB)
+2026-12-12T11:22:36.3774860Z OK    mass-effect-3 (Mass Effect 3): cover -> /images/covers/mass-effect-3.jpg (309KB)
+2026-12-12T11:22:37.0341756Z OK    ratchet-clank-going-commando (Ratchet & Clank: Going Commando): cover -> /images/covers/ratchet-clank-going-commando.jpg (289KB)
+2026-12-12T11:22:37.8306648Z OK    metal-gear-solid-hd-collection (METAL GEAR SOLID HD EDITION): cover -> /images/covers/metal-gear-solid-hd-collection.jpg (301KB)
+2026-12-12T11:22:38.5725253Z OK    bayonetta (Bayonetta): cover -> /images/covers/bayonetta.jpg (498KB)
+2026-12-12T11:22:39.5013771Z OK    shin-megami-tensei-persona-4 (Shin Megami Tensei: Persona 4): cover -> /images/covers/shin-megami-tensei-persona-4.jpg (341KB)
+2026-12-12T11:22:40.1352012Z OK    spelunky (Spelunky): cover -> /images/covers/spelunky.jpg (80KB)
+2026-12-12T11:22:40.9724724Z OK    dragon-quest-v (DRAGON QUEST V): cover -> /images/covers/dragon-quest-v.jpg (81KB)
+2026-12-12T11:22:41.7359379Z OK    odin-sphere-leifthrasir (Odin Sphere Leifthrasir): cover -> /images/covers/odin-sphere-leifthrasir.jpg (1147KB)
+2026-12-12T11:22:42.5619279Z OK    the-room-three (The Room Three): cover -> /images/covers/the-room-three.jpg (234KB)
+2026-12-12T11:22:43.2898993Z OK    wheres-my-water (Where's My Water?): cover -> /images/covers/wheres-my-water.jpg (37KB)
+2026-12-12T11:22:44.1876871Z OK    nba-2k17 (NBA 2K17): cover -> /images/covers/nba-2k17.jpg (259KB)
+2026-12-12T11:22:44.8058046Z OK    world-of-goo (World of Goo): cover -> /images/covers/world-of-goo.jpg (71KB)
+2026-12-12T11:22:45.4715622Z OK    jetpack-joyride (Jetpack Joyride): cover -> /images/covers/jetpack-joyride.jpg (110KB)
+2026-12-12T11:22:46.0408584Z OK    modern-combat-2-black-pegasus (Modern Combat 2: Black Pegasus): cover -> /images/covers/modern-combat-2-black-pegasus.jpg (16KB)
+2026-12-12T11:22:46.7829642Z OK    hearthstone (Hearthstone): cover -> /images/covers/hearthstone.jpg (280KB)
+2026-12-12T11:22:47.6673363Z OK    the-world-ends-with-you-solo-remix-for-ipad (The World Ends with You: Solo Remix): cover -> /images/covers/the-world-ends-with-you-solo-remix-for-ipad.jpg (47KB)
+2026-12-12T11:22:48.3209742Z OK    mirrors-edge-mobile (Mirror's Edge (Mobile)): cover -> /images/covers/mirrors-edge-mobile.jpg (17KB)
+2026-12-12T11:22:48.9084548Z OK    mortal-kombat-11-ultimate (Mortal Kombat 11 Ultimate): cover -> /images/covers/mortal-kombat-11-ultimate.jpg (528KB)
+2026-12-12T11:22:49.5298281Z OK    dark-souls-artorias-of-the-abyss (Dark Souls: Artorias of the Abyss): cover -> /images/covers/dark-souls-artorias-of-the-abyss.jpg (37KB)
+2026-12-12T11:22:50.4580566Z OK    super-mario-3d-world-bowsers-fury (Super Mario 3D World + Bowser’s Fury): cover -> /images/covers/super-mario-3d-world-bowsers-fury.jpg (1683KB)
+2026-12-12T11:22:51.0701311Z OK    chained-echoes (Chained Echoes): cover -> /images/covers/chained-echoes.jpg (529KB)
+2026-12-12T11:22:51.7168726Z OK    league-of-legends-wild-rift (League of Legends: Wild Rift): cover -> /images/covers/league-of-legends-wild-rift.jpg (465KB)
+2026-12-12T11:22:52.3346751Z OK    xenoblade-chronicles-definitive-edition (Xenoblade Chronicles: Definitive Edition): cover -> /images/covers/xenoblade-chronicles-definitive-edition.jpg (330KB)
+2026-12-12T11:22:53.0019753Z OK    monster-hunter-world-iceborne (Monster Hunter World: Iceborne): cover -> /images/covers/monster-hunter-world-iceborne.jpg (6201KB)
+2026-12-12T11:22:53.6751211Z OK    chicory-a-colorful-tale (Chicory: A Colorful Tale): cover -> /images/covers/chicory-a-colorful-tale.jpg (118KB)
+2026-12-12T11:22:54.3370529Z OK    sonic-adventure-2 (Sonic Adventure 2): cover -> /images/covers/sonic-adventure-2.jpg (358KB)
+2026-12-12T11:22:55.0310128Z OK    espn-nba-basketball (ESPN NBA Basketball): cover -> /images/covers/espn-nba-basketball.jpg (71KB)
+2026-12-12T11:22:55.6946864Z OK    super-street-fighter-iv-3d-edition (Super Street Fighter IV: 3D Edition): cover -> /images/covers/super-street-fighter-iv-3d-edition.jpg (212KB)
+2026-12-12T11:22:56.3628631Z OK    lone-echo (Lone Echo): cover -> /images/covers/lone-echo.jpg (746KB)
+2026-12-12T11:22:57.2269051Z OK    cuphead-the-delicious-last-course (Cuphead: The Delicious Last Course): cover -> /images/covers/cuphead-the-delicious-last-course.jpg (192KB)
+2026-12-12T11:22:57.8571980Z OK    eloh (ELOH): cover -> /images/covers/eloh.jpg (74KB)
+2026-12-12T11:22:58.5612762Z OK    fire-emblem-three-houses (Fire Emblem: Three Houses): cover -> /images/covers/fire-emblem-three-houses.jpg (154KB)
+2026-12-12T11:22:59.1120765Z OK    gravity-circuit (Gravity Circuit): cover -> /images/covers/gravity-circuit.jpg (146KB)
+2026-12-12T11:22:59.7629872Z OK    dicey-dungeons (Dicey Dungeons): cover -> /images/covers/dicey-dungeons.jpg (124KB)
+2026-12-12T11:23:00.4099638Z OK    gran-turismo-4 (Gran Turismo 4): cover -> /images/covers/gran-turismo-4.jpg (32KB)
+2026-12-12T11:23:01.3761628Z OK    mark-of-the-ninja-remastered (Mark of the Ninja: Remastered): cover -> /images/covers/mark-of-the-ninja-remastered.jpg (35KB)
+2026-12-12T11:23:02.0379422Z OK    tekken-2 (Tekken 2 (1995)): cover -> /images/covers/tekken-2.jpg (433KB)
+2026-12-12T11:23:02.5752199Z OK    f-zero-gx (F-Zero GX): cover -> /images/covers/f-zero-gx.jpg (60KB)
+2026-12-12T11:23:03.2117099Z OK    railroad-tycoon-ii (Railroad Tycoon II): cover -> /images/covers/railroad-tycoon-ii.jpg (309KB)
+2026-12-12T11:23:03.8158879Z OK    wwf-no-mercy (WWF No Mercy): cover -> /images/covers/wwf-no-mercy.jpg (61KB)
+2026-12-12T11:23:04.5394574Z OK    einhander (Einhander): cover -> /images/covers/einhander.jpg (18KB)
+2026-12-12T11:23:05.1439287Z OK    dreams (Dreams): cover -> /images/covers/dreams.jpg (166KB)
+2026-12-12T11:23:05.7059365Z OK    descent-3 (Descent 3): cover -> /images/covers/descent-3.jpg (174KB)
+2026-12-12T11:23:06.3753429Z OK    grand-theft-aito-vi (Grand Theft Auto VI): cover -> /images/covers/grand-theft-aito-vi.jpg (3994KB)
+2026-12-12T11:23:07.0789039Z OK    the-legend-of-zelda-ocarina-of-time-2 (The Legend of Zelda: Ocarina of Time): cover -> /images/covers/the-legend-of-zelda-ocarina-of-time-2.jpg (117KB)
+2026-12-12T11:23:07.9277300Z OK    call-of-duty-modern-warfare-4 (Call of Duty: Modern Warfare 4): cover -> /images/covers/call-of-duty-modern-warfare-4.jpg (540KB)
+2026-12-12T11:23:08.6033394Z OK    castlevania-belmonts-curse (Castlevania: Belmont's Curse): cover -> /images/covers/castlevania-belmonts-curse.jpg (494KB)
+2026-12-12T11:23:09.2761580Z OK    valor-mortis (Valor Mortis): cover -> /images/covers/valor-mortis.jpg (122KB)
+2026-12-12T11:23:09.9878505Z OK    silver-pines (Silver Pines): cover -> /images/covers/silver-pines.jpg (52KB)
+2026-12-12T11:23:10.6954324Z OK    clive-barkers-hellraiser-revival (Clive Barker's Hellraiser: Revival): cover -> /images/covers/clive-barkers-hellraiser-revival.jpg (125KB)
+2026-12-12T11:23:11.4179370Z OK    gears-of-war-e-day (Gears of War: E-Day): cover -> /images/covers/gears-of-war-e-day.jpg (183KB)
+2026-12-12T11:23:12.0082044Z OK    star-wars-galactic-racer (Star Wars: Galactic Racer): cover -> /images/covers/star-wars-galactic-racer.jpg (86KB)
+2026-12-12T11:23:12.5874456Z OK    control-resonant (Control Resonant): cover -> /images/covers/control-resonant.jpg (853KB)
+2026-12-12T11:23:13.3909007Z OK    well-dweller (Well Dweller): cover -> /images/covers/well-dweller.jpg (201KB)
+2026-12-12T11:23:14.0739912Z OK    descent-2-1996 (Descent 2 (1996)): cover -> /images/covers/descent-2-1996.jpg (36KB)
+2026-12-12T11:23:14.9414300Z OK    frost-a-dream-odyssey (FROST - A dream odyssey): cover -> /images/covers/frost-a-dream-odyssey.jpg (209KB)
+2026-12-12T11:23:15.7180085Z OK    star-control-kessari-quadrant (Star Control: Kessari Quadrant): cover -> /images/covers/star-control-kessari-quadrant.jpg (944KB)
+2026-12-12T11:23:16.5086455Z OK    monster-hunter-world-2 (Monster Hunter: World): cover -> /images/covers/monster-hunter-world-2.jpg (1862KB)
+2026-12-12T11:23:17.3246743Z OK    motorsport-manager-mobile-2 (Motorsport Manager Mobile 2): cover -> /images/covers/motorsport-manager-mobile-2.jpg (404KB)
+2026-12-12T11:23:18.0491252Z OK    grand-theft-auto-iv-the-lost-and-damned (Grand Theft Auto IV: The Lost and Damned): cover -> /images/covers/grand-theft-auto-iv-the-lost-and-damned.jpg (330KB)
+2026-12-12T11:23:18.7727200Z OK    world-in-conflict (World in Conflict): cover -> /images/covers/world-in-conflict.jpg (163KB)
+2026-12-12T11:23:19.6094062Z OK    homeworld-cataclysm (Homeworld: Cataclysm): cover -> /images/covers/homeworld-cataclysm.jpg (69KB)
+2026-12-12T11:23:20.2236459Z OK    battlefield-1942 (Battlefield 1942): cover -> /images/covers/battlefield-1942.jpg (107KB)
+2026-12-12T11:23:20.9211981Z OK    railroad-tycoon-2 (Railroad Tycoon 2): cover -> /images/covers/railroad-tycoon-2.jpg (136KB)
+2026-12-12T11:23:21.5762907Z OK    the-curse-of-monkey-island (The Curse of Monkey Island): cover -> /images/covers/the-curse-of-monkey-island.jpg (29KB)
+2026-12-12T11:23:22.2740408Z OK    age-of-mythology (Age of Mythology): cover -> /images/covers/age-of-mythology.jpg (100KB)
+2026-12-12T11:23:23.0462328Z OK    phantasy-star-online (Phantasy Star Online): cover -> /images/covers/phantasy-star-online.jpg (70KB)
+2026-12-12T11:23:23.6379004Z OK    silent-hill-2 (Silent Hill 2 (2001)): cover -> /images/covers/silent-hill-2.jpg (326KB)
+2026-12-12T11:23:24.2187675Z OK    framed-2 (Framed 2): cover -> /images/covers/framed-2.jpg (21KB)
+2026-12-12T11:23:24.9602119Z OK    fable-ii (Fable II): cover -> /images/covers/fable-ii.jpg (156KB)
+2026-12-12T11:23:25.6370580Z OK    assassins-creed-ii (Assassin's Creed II): cover -> /images/covers/assassins-creed-ii.jpg (604KB)
+2026-12-12T11:23:26.3476857Z OK    burnout-revenge (Burnout Revenge): cover -> /images/covers/burnout-revenge.jpg (4957KB)
+2026-12-12T11:23:27.1196222Z OK    pikmin (Pikmin): cover -> /images/covers/pikmin.jpg (284KB)
+2026-12-12T11:23:27.8320900Z OK    metroid-zero-mission (Metroid: Zero Mission): cover -> /images/covers/metroid-zero-mission.jpg (96KB)
+2026-12-12T11:23:28.5687554Z OK    castlevania-dawn-of-sorrow (Castlevania: Dawn of Sorrow): cover -> /images/covers/castlevania-dawn-of-sorrow.jpg (46KB)
+2026-12-12T11:23:29.2654942Z OK    new-super-mario-bros (New Super Mario Bros.): cover -> /images/covers/new-super-mario-bros.jpg (246KB)
+2026-12-12T11:23:30.0081846Z OK    new-play-control-pikmin (New Play Control! Pikmin): cover -> /images/covers/new-play-control-pikmin.jpg (115KB)
+2026-12-12T11:23:30.6913564Z OK    warioware-inc-mega-microgame (WarioWare, Inc.: Mega Microgame$!): cover -> /images/covers/warioware-inc-mega-microgame.jpg (133KB)
+2026-12-12T11:23:31.4027360Z OK    xenoblade-chronicles (Xenoblade Chronicles): cover -> /images/covers/xenoblade-chronicles.jpg (206KB)
+2026-12-12T11:23:32.4066961Z OK    the-legend-of-zelda-majoras-mask-3d (The Legend of Zelda: Majora's Mask 3D): cover -> /images/covers/the-legend-of-zelda-majoras-mask-3d.jpg (67KB)
+2026-12-12T11:23:33.6750208Z OK    f1-2017 (F1 2017): cover -> /images/covers/f1-2017.jpg (228KB)
+2026-12-12T11:23:34.3138688Z OK    star-control-3 (Star Control 3): cover -> /images/covers/star-control-3.jpg (139KB)
+2026-12-12T11:23:34.9767342Z OK    railroad-tycoon-ii-platinum (Railroad Tycoon II Platinum): cover -> /images/covers/railroad-tycoon-ii-platinum.jpg (295KB)
+2026-12-12T11:23:35.7515182Z OK    far-cry (Far Cry): cover -> /images/covers/far-cry.jpg (2947KB)
+2026-12-12T11:23:36.5797576Z OK    guild-warssup-sup-game-of-the-year-edition (Guild Wars - Game of the Year Edition): cover -> /images/covers/guild-warssup-sup-game-of-the-year-edition.jpg (199KB)
+2026-12-12T11:23:37.1851767Z OK    sacrifice (Sacrifice): cover -> /images/covers/sacrifice.jpg (69KB)
+2026-12-12T11:23:37.9466391Z OK    pillars-of-eternity (Pillars of Eternity): cover -> /images/covers/pillars-of-eternity.jpg (330KB)
+2026-12-12T11:23:38.6201001Z OK    xcom-enemy-unknown (XCOM: Enemy Unknown): cover -> /images/covers/xcom-enemy-unknown.jpg (319KB)
+2026-12-12T11:23:39.3796233Z OK    prince-of-persia-the-sands-of-time (Prince of Persia: The Sands of Time): cover -> /images/covers/prince-of-persia-the-sands-of-time.jpg (929KB)
+2026-12-12T11:23:40.0488196Z OK    morrowind (The Elder Scrolls III: Morrowind): cover -> /images/covers/morrowind.jpg (307KB)
+2026-12-12T11:23:40.6201283Z OK    left-4-dead (Left 4 Dead): cover -> /images/covers/left-4-dead.jpg (379KB)
+2026-12-12T11:23:41.2325650Z OK    left-4-dead-2 (Left 4 Dead 2): cover -> /images/covers/left-4-dead-2.jpg (581KB)
+2026-12-12T11:23:41.9849206Z OK    star-wars-jedi-knight-ii-jedi-outcast (Star Wars Jedi Knight II: Jedi Outcast): cover -> /images/covers/star-wars-jedi-knight-ii-jedi-outcast.jpg (497KB)
+2026-12-12T11:23:42.9024481Z OK    rise-of-nations-extended-edition (Rise of Nations: Extended Edition): cover -> /images/covers/rise-of-nations-extended-edition.jpg (688KB)
+2026-12-12T11:23:43.4980847Z OK    dark-souls (Dark Souls): cover -> /images/covers/dark-souls.jpg (1023KB)
+2026-12-12T11:23:44.1788465Z OK    flower (Flower): cover -> /images/covers/flower.jpg (373KB)
+2026-12-12T11:23:44.7694249Z OK    grandia (Grandia): cover -> /images/covers/grandia.jpg (105KB)
+2026-12-12T11:23:45.4613005Z OK    deus-ex-human-revolution (Deus Ex: Human Revolution): cover -> /images/covers/deus-ex-human-revolution.jpg (1260KB)
+2026-12-12T11:23:46.0718162Z OK    persona-4-golden (Persona 4 Golden): cover -> /images/covers/persona-4-golden.jpg (267KB)
+2026-12-12T11:23:46.6362128Z OK    mass-effect (Mass Effect): cover -> /images/covers/mass-effect.jpg (439KB)
+2026-12-12T11:23:47.2024576Z OK    demons-souls (Demon's Souls): cover -> /images/covers/demons-souls.jpg (162KB)
+2026-12-12T11:23:47.9614226Z OK    metal-gear-solid-peace-walker (Metal Gear Solid: Peace Walker): cover -> /images/covers/metal-gear-solid-peace-walker.jpg (1132KB)
+2026-12-12T11:23:48.6099051Z OK    rayman-legends (Rayman Legends): cover -> /images/covers/rayman-legends.jpg (298KB)
+2026-12-12T11:23:49.1631340Z OK    ratchet-and-clank-future-tod (Ratchet & Clank Future: Tools of Destruction): cover -> /images/covers/ratchet-and-clank-future-tod.jpg (625KB)
+2026-12-12T11:23:49.9520586Z OK    dark-souls-iii (Dark Souls III): cover -> /images/covers/dark-souls-iii.jpg (8794KB)
+2026-12-12T11:23:50.5422247Z OK    max-payne (Max Payne): cover -> /images/covers/max-payne.jpg (296KB)
+2026-12-12T11:23:51.1431362Z OK    borderlands-2 (Borderlands 2): cover -> /images/covers/borderlands-2.jpg (236KB)
+2026-12-12T11:23:52.1466118Z OK    monument-valley (Monument Valley): cover -> /images/covers/monument-valley.jpg (121KB)
+2026-12-12T11:23:52.7124646Z OK    horizon-zero-dawn (Horizon Zero Dawn): cover -> /images/covers/horizon-zero-dawn.jpg (2481KB)
+2026-12-12T11:23:53.3384711Z OK    infinity-blade-ii (Infinity Blade II): cover -> /images/covers/infinity-blade-ii.jpg (48KB)
+2026-12-12T11:23:53.9495471Z OK    labyrinth-2 (Labyrinth 2): cover -> /images/covers/labyrinth-2.jpg (17KB)
+2026-12-12T11:23:54.5832088Z OK    what-remains-of-edith-finch (What Remains of Edith Finch): cover -> /images/covers/what-remains-of-edith-finch.jpg (835KB)
+2026-12-12T11:23:55.2026422Z OK    nex-machina (Nex Machina): cover -> /images/covers/nex-machina.jpg (2927KB)
+2026-12-12T11:23:55.7409957Z OK    ratchet-clank-rift-apart (Ratchet & Clank: Rift Apart): cover -> /images/covers/ratchet-clank-rift-apart.jpg (260KB)
+2026-12-12T11:23:56.5296347Z OK    portal-2 (Portal 2): cover -> /images/covers/portal-2.jpg (327KB)
+2026-12-12T11:23:57.2143413Z OK    counter-strike-global-offensive (Counter-Strike: Global Offensive): cover -> /images/covers/counter-strike-global-offensive.jpg (137KB)
+2026-12-12T11:23:57.7650729Z OK    tomb-raider (Tomb Raider): cover -> /images/covers/tomb-raider.jpg (1871KB)
+2026-12-12T11:23:58.3852867Z OK    life-is-strange-episode-1-2 (Life is Strange): cover -> /images/covers/life-is-strange-episode-1-2.jpg (397KB)
+2026-12-12T11:23:58.9722932Z OK    destiny-2 (Destiny 2): cover -> /images/covers/destiny-2.jpg (1022KB)
+2026-12-12T11:23:59.6151898Z OK    fallout-4 (Fallout 4): cover -> /images/covers/fallout-4.jpg (920KB)
+2026-12-12T11:24:00.2378729Z OK    limbo (Limbo): cover -> /images/covers/limbo.jpg (202KB)
+2026-12-12T11:24:00.9031438Z OK    payday-2 (PAYDAY 2): cover -> /images/covers/payday-2.jpg (676KB)
+2026-12-12T11:24:01.4991903Z OK    doom (DOOM (2016)): cover -> /images/covers/doom.jpg (898KB)
+2026-12-12T11:24:02.2766984Z OK    terraria (Terraria): cover -> /images/covers/terraria.jpg (228KB)
+2026-12-12T11:24:03.0214814Z OK    grand-theft-auto-iv (Grand Theft Auto IV): cover -> /images/covers/grand-theft-auto-iv.jpg (522KB)
+2026-12-12T11:24:03.6108637Z OK    rocket-league (Rocket League): cover -> /images/covers/rocket-league.jpg (1238KB)
+2026-12-12T11:24:04.5935249Z OK    metro-2033 (Metro 2033): cover -> /images/covers/metro-2033.jpg (366KB)
+2026-12-12T11:24:05.6861025Z OK    rise-of-the-tomb-raider (Rise of the Tomb Raider): cover -> /images/covers/rise-of-the-tomb-raider.jpg (1421KB)
+2026-12-12T11:24:06.3876843Z OK    batman-arkham-knight (Batman: Arkham Knight): cover -> /images/covers/batman-arkham-knight.jpg (10539KB)
+2026-12-12T11:24:07.3166234Z OK    the-witcher-2-assassins-of-kings-enhanced-edition (The Witcher 2: Assassins of Kings Enhanced Edition): cover -> /images/covers/the-witcher-2-assassins-of-kings-enhanced-edition.jpg (1880KB)
+2026-12-12T11:24:08.1175204Z OK    apex-legends (Apex Legends): cover -> /images/covers/apex-legends.jpg (1583KB)
+2026-12-12T11:24:08.9146650Z OK    hollow-knight (Hollow Knight): cover -> /images/covers/hollow-knight.jpg (75KB)
+2026-12-12T11:24:09.8206884Z OK    the-witcher-enhanced-edition-directors-cut (The Witcher: Enhanced Edition Director's Cut): cover -> /images/covers/the-witcher-enhanced-edition-directors-cut.jpg (697KB)
+2026-12-12T11:24:10.4353450Z OK    shadow-of-mordor (Middle-earth: Shadow of Mordor): cover -> /images/covers/shadow-of-mordor.jpg (619KB)
+2026-12-12T11:24:11.3785876Z OK    little-nightmares (Little Nightmares): cover -> /images/covers/little-nightmares.jpg (3961KB)
+2026-12-12T11:24:12.1736699Z OK    bioshock-2 (BioShock 2): cover -> /images/covers/bioshock-2.jpg (766KB)
+2026-12-12T11:24:13.1581551Z OK    half-life-2-episode-one (Half-Life 2: Episode One): cover -> /images/covers/half-life-2-episode-one.jpg (608KB)
+2026-12-12T11:24:13.9806770Z OK    mirrors-edge (Mirror's Edge): cover -> /images/covers/mirrors-edge.jpg (193KB)
+2026-12-12T11:24:14.5260220Z OK    bioshock-remastered (BioShock Remastered): cover -> /images/covers/bioshock-remastered.jpg (528KB)
+2026-12-12T11:24:15.0649552Z OK    hotline-miami (Hotline Miami): cover -> /images/covers/hotline-miami.jpg (134KB)
+2026-12-12T11:24:15.6657029Z OK    outlast (Outlast): cover -> /images/covers/outlast.jpg (471KB)
+2026-12-12T11:24:16.4013372Z OK    hitman (Hitman): cover -> /images/covers/hitman.jpg (326KB)
+2026-12-12T11:24:17.1154088Z OK    far-cry-3 (Far Cry 3): cover -> /images/covers/far-cry-3.jpg (349KB)
+2026-12-12T11:24:17.9688312Z OK    deus-ex-mankind-divided (Deus Ex: Mankind Divided): cover -> /images/covers/deus-ex-mankind-divided.jpg (928KB)
+2026-12-12T11:24:18.6606080Z OK    playerunknowns-battlegrounds (PlayerUnknown’s Battlegrounds): cover -> /images/covers/playerunknowns-battlegrounds.jpg (839KB)
+2026-12-12T11:24:19.7891032Z OK    path-of-exile (Path of Exile): cover -> /images/covers/path-of-exile.jpg (163KB)
+2026-12-12T11:24:20.4911086Z OK    marvels-spider-man (Marvel's Spider-Man): cover -> /images/covers/marvels-spider-man.jpg (13128KB)
+2026-12-12T11:24:21.0364152Z OK    alan-wake (Alan Wake): cover -> /images/covers/alan-wake.jpg (85KB)
+2026-12-12T11:24:21.5893215Z OK    detroit-become-human (Detroit: Become Human): cover -> /images/covers/detroit-become-human.jpg (187KB)
+2026-12-12T11:24:22.3633770Z OK    wolfenstein-the-new-order (Wolfenstein: The New Order): cover -> /images/covers/wolfenstein-the-new-order.jpg (117KB)
+2026-12-12T11:24:23.0452929Z OK    garrys-mod (Garry's Mod): cover -> /images/covers/garrys-mod.jpg (327KB)
+2026-12-12T11:24:23.6778839Z OK    amnesia-the-dark-descent (Amnesia: The Dark Descent): cover -> /images/covers/amnesia-the-dark-descent.jpg (85KB)
+2026-12-12T11:24:24.4437243Z OK    spec-ops-the-line (Spec Ops: The Line): cover -> /images/covers/spec-ops-the-line.jpg (1162KB)
+2026-12-12T11:24:25.2439750Z OK    saints-row-the-third (Saints Row: The Third): cover -> /images/covers/saints-row-the-third.jpg (267KB)
+2026-12-12T11:24:25.7887745Z OK    fallout-new-vegas (Fallout: New Vegas): cover -> /images/covers/fallout-new-vegas.jpg (590KB)
+2026-12-12T11:24:26.6441802Z OK    prey (Prey): cover -> /images/covers/prey.jpg (843KB)
+2026-12-12T11:24:27.6487311Z OK    borderlands (Borderlands): cover -> /images/covers/borderlands.jpg (1467KB)
+2026-12-12T11:24:28.2412823Z OK    the-elder-scrolls-v-skyrim-special-edition (The Elder Scrolls V: Skyrim Special Edition): cover -> /images/covers/the-elder-scrolls-v-skyrim-special-edition.jpg (362KB)
+2026-12-12T11:24:28.7900143Z OK    dishonored-2 (Dishonored 2): cover -> /images/covers/dishonored-2.jpg (8KB)
+2026-12-12T11:24:29.6633893Z OK    dont-starve-together (Don't Starve Together): cover -> /images/covers/dont-starve-together.jpg (469KB)
+2026-12-12T11:24:30.3587462Z OK    hellblade-senuas-sacrifice (Hellblade: Senua's Sacrifice): cover -> /images/covers/hellblade-senuas-sacrifice.jpg (125KB)
+2026-12-12T11:24:31.0897224Z OK    company-of-heroes-2 (Company of Heroes 2): cover -> /images/covers/company-of-heroes-2.jpg (600KB)
+2026-12-12T11:24:31.9265013Z OK    injustice-gods-among-us-ultimate-edition (Injustice: Gods Among Us Ultimate Edition): cover -> /images/covers/injustice-gods-among-us-ultimate-edition.jpg (580KB)
+2026-12-12T11:24:32.6976535Z OK    assassins-creed-iv-black-flag (Assassin’s Creed IV: Black Flag): cover -> /images/covers/assassins-creed-iv-black-flag.jpg (2684KB)
+2026-12-12T11:24:33.3334736Z OK    hitman-absolution (Hitman: Absolution): cover -> /images/covers/hitman-absolution.jpg (384KB)
+2026-12-12T11:24:34.0123585Z OK    control (Control): cover -> /images/covers/control.jpg (1293KB)
+2026-12-12T11:24:34.6383388Z OK    la-noire (L.A. Noire): cover -> /images/covers/la-noire.jpg (576KB)
+2026-12-12T11:24:35.2952532Z OK    super-meat-boy (Super Meat Boy): cover -> /images/covers/super-meat-boy.jpg (410KB)
+2026-12-12T11:24:35.9108791Z OK    jedi-the-fallen-order (Star Wars Jedi: Fallen Order): cover -> /images/covers/jedi-the-fallen-order.jpg (201KB)
+2026-12-12T11:24:36.5209290Z OK    for-honor (For Honor): cover -> /images/covers/for-honor.jpg (752KB)
+2026-12-12T11:24:37.1206335Z OK    dead-space (Dead Space (2008)): cover -> /images/covers/dead-space.jpg (276KB)
+2026-12-12T11:24:37.7704770Z OK    counter-strike-source (Counter-Strike: Source): cover -> /images/covers/counter-strike-source.jpg (121KB)
+2026-12-12T11:24:38.3863897Z OK    death-stranding (Death Stranding): cover -> /images/covers/death-stranding.jpg (5897KB)
+2026-12-12T11:24:39.4469198Z OK    metro-last-light-redux (Metro: Last Light Redux): cover -> /images/covers/metro-last-light-redux.jpg (343KB)
+2026-12-12T11:24:40.2308109Z OK    just-cause-3 (Just Cause 3): cover -> /images/covers/just-cause-3.jpg (340KB)
+2026-12-12T11:24:40.9640756Z OK    metro-redux (Metro 2033 Redux): cover -> /images/covers/metro-redux.jpg (286KB)
+2026-12-12T11:24:41.7088272Z OK    counter-strike (Counter-Strike): cover -> /images/covers/counter-strike.jpg (95KB)
+2026-12-12T11:24:42.3828028Z OK    borderlands-the-pre-sequel (Borderlands: The Pre-Sequel): cover -> /images/covers/borderlands-the-pre-sequel.jpg (658KB)
+2026-12-12T11:24:43.2976697Z OK    bioshock-2-remastered (BioShock 2 Remastered): cover -> /images/covers/bioshock-2-remastered.jpg (289KB)
+2026-12-12T11:24:43.9341136Z OK    metal-gear-solid-v-ground-zeroes (Metal Gear Solid V: Ground Zeroes): cover -> /images/covers/metal-gear-solid-v-ground-zeroes.jpg (240KB)
+2026-12-12T11:24:44.5788398Z OK    nierautomata (NieR:Automata): cover -> /images/covers/nierautomata.jpg (6362KB)
+2026-12-12T11:24:45.1983082Z OK    minecraft (Minecraft): cover -> /images/covers/minecraft.jpg (202KB)
+2026-12-12T11:24:46.5193333Z OK    mortal-kombat-x (Mortal Kombat X): cover -> /images/covers/mortal-kombat-x.jpg (222KB)
+2026-12-12T11:24:47.1410840Z OK    the-last-of-us-remastered (The Last Of Us Remastered): cover -> /images/covers/the-last-of-us-remastered.jpg (122KB)
+2026-12-12T11:24:47.7089286Z OK    just-cause-2 (Just Cause 2): cover -> /images/covers/just-cause-2.jpg (848KB)
+2026-12-12T11:24:48.2862678Z OK    fall-guys (Fall Guys: Ultimate Knockout): cover -> /images/covers/fall-guys.jpg (128KB)
+2026-12-12T11:24:49.3956765Z OK    resident-evil-7-biohazard (Resident Evil 7: Biohazard): cover -> /images/covers/resident-evil-7-biohazard.jpg (1873KB)
+2026-12-12T11:25:05.8274431Z OK    middle-earth-shadow-of-war (Middle-earth: Shadow of War): cover -> /images/covers/middle-earth-shadow-of-war.jpg (108KB)
+2026-12-12T11:25:07.2750672Z OK    bastion (Bastion): cover -> /images/covers/bastion.jpg (242KB)
+2026-12-12T11:25:10.9045812Z OK    titanfall-2 (Titanfall 2): cover -> /images/covers/titanfall-2.jpg (8043KB)
+2026-12-12T11:25:15.2607938Z OK    paladins (Paladins): cover -> /images/covers/paladins.jpg (146KB)
+2026-12-12T11:25:16.5034849Z OK    cities-skylines (Cities: Skylines): cover -> /images/covers/cities-skylines.jpg (1328KB)
+2026-12-12T11:25:17.3584429Z OK    far-cry-5 (Far Cry 5): cover -> /images/covers/far-cry-5.jpg (1601KB)
+2026-12-12T11:25:18.0660769Z OK    warhammer-vermintide-2 (Warhammer: Vermintide 2): cover -> /images/covers/warhammer-vermintide-2.jpg (222KB)
+2026-12-12T11:25:23.4226078Z OK    grand-theft-auto-iv-complete-edition (Grand Theft Auto IV: Complete Edition): cover -> /images/covers/grand-theft-auto-iv-complete-edition.jpg (227KB); screenshots -> 4 saved
+2026-12-12T11:25:23.7795451Z games.json written (519 rows).
+2026-12-12T11:25:23.7795789Z done. applied=501 up-to-date/skipped=16 failed=0
+2026-12-12T11:25:23.7796064Z next: npm run build
+2026-12-12T11:25:23.7975095Z ##[group]Run if [ "$EVT" = "schedule" ]; then
+2026-12-12T11:25:23.7975328Z [36;1mif [ "$EVT" = "schedule" ]; then[0m
+2026-12-12T11:25:23.7975556Z [36;1m  node tools/expand-catalog.mjs --count=10 --min-meta=88 --max-meta=94[0m
+2026-12-12T11:25:23.7975778Z [36;1melif [ "$IN_BATCH" = "1" ]; then[0m
+2026-12-12T11:25:23.7976008Z [36;1m  # Multi-segment refill: year pools + weak genres, until each hits 100 in pool[0m
+2026-12-12T11:25:23.7976355Z [36;1m  node tools/expand-catalog.mjs --count=110 --min-meta=78 --order=-metacritic --dates=2024-01-01,2024-12-31[0m
+2026-12-12T11:25:23.7976732Z [36;1m  node tools/expand-catalog.mjs --count=110 --min-meta=78 --order=-metacritic --dates=2025-01-01,2025-12-31[0m
+2026-12-12T11:25:23.7977102Z [36;1m  node tools/expand-catalog.mjs --count=110 --min-meta=75 --order=-released --dates=2026-01-01,2026-12-12[0m
+2026-12-12T11:25:23.7977489Z [36;1m  node tools/expand-catalog.mjs --count=130 --min-meta=55 --order=-released --dates=2025-12-12,2026-12-12[0m
+2026-12-12T11:25:23.7977984Z [36;1m  node tools/expand-catalog.mjs --count=100 --min-meta=70 --order=-added --genre=racing[0m
+2026-12-12T11:25:23.7978309Z [36;1m  node tools/expand-catalog.mjs --count=100 --min-meta=70 --order=-added --genre=roguelike[0m
+2026-12-12T11:25:23.7978638Z [36;1m  node tools/expand-catalog.mjs --count=100 --min-meta=70 --order=-added --genre=simulation[0m
+2026-12-12T11:25:23.7978963Z [36;1m  node tools/expand-catalog.mjs --count=90 --min-meta=70 --order=-added --genre=platformer[0m
+2026-12-12T11:25:23.7979294Z [36;1m  node tools/expand-catalog.mjs --count=90 --min-meta=70 --order=-added --genre=fighting[0m
+2026-12-12T11:25:23.7979621Z [36;1m  node tools/expand-catalog.mjs --count=90 --min-meta=70 --order=-added --genre=puzzle[0m
+2026-12-12T11:25:23.7979850Z [36;1melse[0m
+2026-12-12T11:25:23.7979968Z [36;1m  EXTRA=""[0m
+2026-12-12T11:25:23.7980165Z [36;1m  if [ -n "$IN_ORDER" ] && [ "$IN_ORDER" != "-" ]; then EXTRA="$EXTRA --order=$IN_ORDER"; fi[0m
+2026-12-12T11:25:23.7980449Z [36;1m  if [ -n "$IN_DATES" ] && [ "$IN_DATES" != "-" ]; then EXTRA="$EXTRA --dates=$IN_DATES"; fi[0m
+2026-12-12T11:25:23.7980723Z [36;1m  if [ -n "$IN_GENRE" ] && [ "$IN_GENRE" != "-" ]; then EXTRA="$EXTRA --genre=$IN_GENRE"; fi[0m
+2026-12-12T11:25:23.7981038Z [36;1m  node tools/expand-catalog.mjs --count="$IN_COUNT" --min-meta="$IN_MIN" --max-meta="$IN_MAX" $EXTRA[0m
+2026-12-12T11:25:23.7981284Z [36;1mfi[0m
+2026-12-12T11:25:23.8007711Z shell: /usr/bin/bash -e {0}
+2026-12-12T11:25:23.8007851Z env:
+2026-12-12T11:25:23.8008069Z   RAWG_API_KEY: ***
+2026-12-12T11:25:23.8008191Z   EVT: workflow_dispatch
+2026-12-12T11:25:23.8008321Z   IN_COUNT: 0
+2026-12-12T11:25:23.8008426Z   IN_MIN: 70
+2026-12-12T11:25:23.8008531Z   IN_MAX: 0
+2026-12-12T11:25:23.8008640Z   IN_ORDER: -
+2026-12-12T11:25:23.8008746Z   IN_DATES: -
+2026-12-12T11:25:23.8008854Z   IN_GENRE: -
+2026-12-12T11:25:23.8008960Z   IN_BATCH: 0
+2026-12-12T11:25:23.8009067Z ##[endgroup]
+2026-12-12T11:25:23.8347292Z expand-catalog: current=519 target=+1 order=-metacritic min-meta=70 | mode=APPLY
+2026-12-12T11:25:28.4162961Z ADD   the-legend-of-zelda-collectors-edition (The Legend of Zelda: Collector's Edition): rating=4.27 meta=95 genres=[action,adventure,rpg] cover=106KB
+2026-12-12T11:25:28.4226664Z games.json written (520 rows, +1).
+2026-12-12T11:25:28.4227032Z rawg-imported-ids.json written (472 ids).
+2026-12-12T11:25:28.4227337Z done. added=1 scanned=23 failed=0 total=520
+2026-12-12T11:25:28.4227743Z next: npm run build   # sitemap and game pages pick up new rows automatically
+2026-12-12T11:25:28.4311479Z ##[group]Run node tools/rebuild-charts.mjs
+2026-12-12T11:25:28.4311681Z [36;1mnode tools/rebuild-charts.mjs[0m
+2026-12-12T11:25:28.4337834Z shell: /usr/bin/bash -e {0}
+2026-12-12T11:25:28.4337980Z ##[endgroup]
+2026-12-12T11:25:28.4643836Z pool: 520 games | top100 candidates: 100 | new100 candidates: 26
+2026-12-12T11:25:28.4655409Z top-100: 100 entries (was 100)
+2026-12-12T11:25:28.4656407Z new-100: 26 entries (was 26)
+2026-12-12T11:25:28.4672630Z latest-90: 23 entries (was 23)
+2026-12-12T11:25:28.4673063Z 2024: 14 entries (was 14)
+2026-12-12T11:25:28.4673416Z 2025: 12 entries (was 12)
+2026-12-12T11:25:28.4673809Z 2026: 26 entries (was 26)
+2026-12-12T11:25:28.4674311Z genre-rpg: 100 entries (was 95)
+2026-12-12T11:25:28.4674739Z genre-action: 100 entries (was 100)
+2026-12-12T11:25:28.4675148Z genre-indie: 71 entries (was 51)
+2026-12-12T11:25:28.4675423Z genre-open-world: 94 entries (was 50)
+2026-12-12T11:25:28.4675856Z genre-strategy: 67 entries (was 51)
+2026-12-12T11:25:28.4677291Z genre-simulation: 30 entries (was 23)
+2026-12-12T11:25:28.4680509Z genre-roguelike: 15 entries (was 14)
+2026-12-12T11:25:28.4680797Z genre-shooter: 100 entries (was 65)
+2026-12-12T11:25:28.4681410Z genre-adventure: 100 entries (was 92)
+2026-12-12T11:25:28.4682143Z genre-racing: 25 entries (was 22)
+2026-12-12T11:25:28.4684082Z platform-pc: 100 entries (was 100)
+2026-12-12T11:25:28.4685316Z platform-playstation: 100 entries (was 100)
+2026-12-12T11:25:28.4686504Z platform-xbox: 100 entries (was 100)
+2026-12-12T11:25:28.4687570Z platform-switch: 14 entries (was 14)
+2026-12-12T11:25:28.4745521Z before: top=100, new=26 | after: top=100, new=100 (if pools allow)
+2026-12-12T11:25:28.4809680Z ##[group]Run node tools/backfill-prices-specs.mjs
+2026-12-12T11:25:28.4809896Z [36;1mnode tools/backfill-prices-specs.mjs[0m
+2026-12-12T11:25:28.4834886Z shell: /usr/bin/bash -e {0}
+2026-12-12T11:25:28.4835026Z ##[endgroup]
+2026-12-12T11:25:28.5182702Z backfill-prices-specs: 241/241 games to complete
+2026-12-12T11:30:21.7602281Z done: deals +0, specs +1, noData 224, failed 0
+2026-12-12T11:30:21.7708498Z ##[group]Run node tools/backfill-steam-reviews.mjs
+2026-12-12T11:30:21.7708737Z [36;1mnode tools/backfill-steam-reviews.mjs[0m
+2026-12-12T11:30:21.7736302Z shell: /usr/bin/bash -e {0}
+2026-12-12T11:30:21.7736454Z ##[endgroup]
+2026-12-12T11:30:21.8112011Z backfill-steam-reviews: 520 games | mode=APPLY
+2026-12-12T11:30:24.7490111Z FAIL  black-myth-wukong: HTTP 403
+2026-12-12T11:30:27.0788138Z FAIL  baldurs-gate-3: HTTP 403
+2026-12-12T11:30:29.3753487Z FAIL  clair-obscur-expedition-33: HTTP 403
+2026-12-12T11:30:31.7902123Z FAIL  cyberpunk-2077-phantom-liberty: HTTP 403
+2026-12-12T11:30:34.1036102Z FAIL  monster-hunter-wilds: HTTP 403
+2026-12-12T11:43:46.9969505Z done: reviews +0, noSteam 0, failed 314
+2026-12-12T11:43:47.0065262Z ##[group]Run node tools/backfill-screenshots.mjs
+2026-12-12T11:43:47.0065598Z [36;1mnode tools/backfill-screenshots.mjs[0m
+2026-12-12T11:43:47.0096788Z shell: /usr/bin/bash -e {0}
+2026-12-12T11:43:47.0097016Z env:
+2026-12-12T11:43:47.0097521Z   RAWG_API_KEY: ***
+2026-12-12T11:43:47.0097714Z ##[endgroup]
+2026-12-12T11:43:47.0438017Z backfill-screenshots: 25/520 games need shots | mode=APPLY
+2026-12-12T11:43:48.9680223Z SKIP  baldurs-gate-3 (Baldur's Gate 3): RAWG has no screenshots
+2026-12-12T11:43:49.6599464Z SKIP  stellar-horizon-rebirth (Stellar Horizon: Rebirth): no RAWG entry
+2026-12-12T11:43:50.0218161Z SKIP  armored-core-vi (ARMORED CORE VI FIRES OF RUBICON): RAWG has no screenshots
+2026-12-12T11:43:50.6085280Z SKIP  iron-vanguard-protocol (Iron Vanguard Protocol): no RAWG entry
+2026-12-12T11:43:51.4050447Z SKIP  starlight-meadows (Starlight Meadows): no RAWG entry
+2026-12-12T11:43:52.0648233Z SKIP  chronicles-of-ash-blade (Chronicles of Ash & Blade): no RAWG entry
+2026-12-12T11:43:52.3917610Z SKIP  apex-drift-touge (Apex Drift: 4AM Touge): no RAWG entry
+2026-12-12T11:43:52.6716471Z SKIP  wild-frontier-wyverns (Skybound Hunters: Lost Canopy): no RAWG entry
+2026-12-12T11:43:52.9193694Z SKIP  neon-syndicate-zero (Neon Syndicate: Zero): no RAWG entry
+2026-12-12T11:43:53.2498826Z SKIP  civilization-vii (Sid Meier's Civilization VII): no RAWG entry
+2026-12-12T11:43:53.6848777Z SKIP  astro-bot (ASTRO BOT): RAWG has no screenshots
+2026-12-12T11:43:54.0081176Z SKIP  zelda-tears-kingdom-switch2 (The Legend of Zelda: Tears of the Kingdom NS2 Edition): no RAWG entry
+2026-12-12T11:43:54.2570276Z SKIP  aether-rift-survivors (Aether Rift: Starborn): no RAWG entry
+2026-12-12T11:43:54.5720923Z SKIP  verdant-rails-tycoon (Verdant Rails Co.): no RAWG entry
+2026-12-12T11:43:54.9197903Z SKIP  valkyrie-tactics-crown (Valkyrie Tactics: Crown Oath): no RAWG entry
+2026-12-12T11:43:55.1791855Z SKIP  grand-prix-apex-2026 (Grand Prix Apex 26): no RAWG entry
+2026-12-12T11:43:55.4197061Z SKIP  the-witcher-iv (The Witcher IV): no RAWG entry
+2026-12-12T11:43:55.6800675Z SKIP  soulcalibur-1998 (Soulcalibur (1998)): RAWG has no screenshots
+2026-12-12T11:43:55.9570522Z SKIP  super-mario-advance-4-super-mario-bros-3 (Super Mario Advance 4: Super Mario Bros. 3): RAWG has no screenshots
+2026-12-12T11:43:56.3205060Z SKIP  ssx-2000 (SSX (2000)): RAWG has no screenshots
+2026-12-12T11:43:56.5644688Z SKIP  soul-caliber-2 (Soul Caliber 2): RAWG has no screenshots
+2026-12-12T11:43:56.8017479Z SKIP  espn-nba-basketball (ESPN NBA Basketball): RAWG has no screenshots
+2026-12-12T11:43:56.9766158Z SKIP  silver-pines (Silver Pines): RAWG has no screenshots
+2026-12-12T11:43:57.1968754Z SKIP  new-play-control-pikmin (New Play Control! Pikmin): RAWG has no screenshots
+2026-12-12T11:43:57.5728331Z SKIP  the-legend-of-zelda-collectors-edition (The Legend of Zelda: Collector's Edition): RAWG has no screenshots
+2026-12-12T11:43:57.5783693Z done. applied=0 skipped=25 failed=0
+2026-12-12T11:43:57.5869589Z ##[group]Run node tools/backfill-covers.mjs
+2026-12-12T11:43:57.5869800Z [36;1mnode tools/backfill-covers.mjs[0m
+2026-12-12T11:43:57.5895666Z shell: /usr/bin/bash -e {0}
+2026-12-12T11:43:57.5895809Z ##[endgroup]
+2026-12-12T11:43:57.6231974Z backfill targets: 36 games
+2026-12-12T11:43:58.3963146Z OK    black-myth-wukong: library_600x900 (2358720, 51KB)
+2026-12-12T11:43:59.4364177Z OK    doom-the-dark-ages: library_600x900 (3017860, 75KB)
+2026-12-12T11:44:00.0315333Z FAIL  gran-turismo-2: no steam match
+2026-12-12T11:44:00.6402491Z FAIL  maniac-mansion-day-of-the-tentacle: no steam match
+2026-12-12T11:44:01.6733210Z OK    homeworld: library_600x900 (244160, 58KB)
+2026-12-12T11:44:02.3241820Z FAIL  soulcalibur-ii: no steam match
+2026-12-12T11:44:02.9410230Z FAIL  soul-caliber-2: no steam match
+2026-12-12T11:44:04.1340221Z OK    tony-hawks-pro-skater: library_600x900 (2395210, 49KB)
+2026-12-12T11:44:04.8419722Z FAIL  eternal-darkness: no steam match
+2026-12-12T11:44:05.4559561Z FAIL  conkers-bad-fur-day: no steam match
+2026-12-12T11:44:06.0829001Z FAIL  metroid-fusion: no steam match
+2026-12-12T11:44:06.7290830Z FAIL  age-of-empires-the-age-of-kings: no steam match
+2026-12-12T11:44:07.3313614Z FAIL  rome-total-war-collection: no steam match
+2026-12-12T11:44:09.8757736Z FAIL  prune: no usable steam image
+2026-12-12T11:44:10.4814189Z FAIL  altos-adventure: no steam match
+2026-12-12T11:44:11.5525710Z OK    fez: library_600x900 (224760, 72KB)
+2026-12-12T11:44:13.7240735Z FAIL  badland-2: no usable steam image
+2026-12-12T11:44:14.2253362Z FAIL  death-road-to-canada: The operation was aborted due to timeout
+2026-12-12T11:44:14.7247489Z FAIL  beetle-adventure-racing: The operation was aborted due to timeout
+2026-12-12T11:44:15.2244501Z FAIL  the-legend-of-zelda-the-wind-waker-hd: The operation was aborted due to timeout
+2026-12-12T11:44:15.7250952Z FAIL  pushmo: The operation was aborted due to timeout
+2026-12-12T11:44:16.2260663Z FAIL  the-legend-of-zelda-phantom-hourglass: The operation was aborted due to timeout
+2026-12-12T11:44:16.7257433Z FAIL  mario-and-luigi-bowsers-inside-story: The operation was aborted due to timeout
+2026-12-12T11:44:17.2263747Z FAIL  stephens-sausage-roll: The operation was aborted due to timeout
+2026-12-12T11:44:17.7272378Z FAIL  wheres-my-water: The operation was aborted due to timeout
+2026-12-12T11:44:18.2279774Z FAIL  modern-combat-2-black-pegasus: The operation was aborted due to timeout
+2026-12-12T11:44:18.7286358Z FAIL  mirrors-edge-mobile: The operation was aborted due to timeout
+2026-12-12T11:44:19.2292835Z FAIL  dark-souls-artorias-of-the-abyss: The operation was aborted due to timeout
+2026-12-12T11:44:19.7299373Z FAIL  gran-turismo-4: The operation was aborted due to timeout
+2026-12-12T11:44:20.2305977Z FAIL  mark-of-the-ninja-remastered: The operation was aborted due to timeout
+2026-12-12T11:44:20.7312333Z FAIL  einhander: The operation was aborted due to timeout
+2026-12-12T11:44:21.2318844Z FAIL  descent-2-1996: The operation was aborted due to timeout
+2026-12-12T11:44:21.7325530Z FAIL  the-curse-of-monkey-island: The operation was aborted due to timeout
+2026-12-12T11:44:22.2332132Z FAIL  framed-2: The operation was aborted due to timeout
+2026-12-12T11:44:22.7338685Z FAIL  labyrinth-2: The operation was aborted due to timeout
+2026-12-12T11:44:23.2352409Z FAIL  dishonored-2: The operation was aborted due to timeout
+2026-12-12T11:44:23.7402737Z games.json updated
+2026-12-12T11:44:23.7402990Z done: 5 ok, 31 fail
+2026-12-12T11:44:23.7490845Z ##[group]Run git config user.name "data-bot"
+2026-12-12T11:44:23.7491053Z [36;1mgit config user.name "data-bot"[0m
+2026-12-12T11:44:23.7491226Z [36;1mgit config user.email "bot@gamecharts.cc"[0m
+2026-12-12T11:44:23.7491457Z [36;1mgit add -A src/data public/images/covers public/images/screenshots[0m
+2026-12-12T11:44:23.7491877Z [36;1mgit diff --cached --quiet || git commit -m "chore(data): weekly RAWG refresh"[0m
+2026-12-12T11:44:23.7492106Z [36;1mgit pull --rebase origin master[0m
+2026-12-12T11:44:23.7492256Z [36;1mgit push[0m
+2026-12-12T11:44:23.7518040Z shell: /usr/bin/bash -e {0}
+2026-12-12T11:44:23.7518182Z ##[endgroup]
+2026-12-12T11:44:25.0332995Z [master 743b695] chore(data): weekly RAWG refresh
+2026-12-12T11:44:25.0333303Z  5 files changed, 16996 insertions(+), 15809 deletions(-)
+2026-12-12T11:44:25.2608749Z From https://github.com/youwencc/gamecharts
+2026-12-12T11:44:25.2609005Z  * branch            master     -> FETCH_HEAD
+2026-12-12T11:44:25.2666831Z Current branch master is up to date.
+2026-12-12T11:44:27.3598493Z To https://github.com/youwencc/gamecharts
+2026-12-12T11:44:27.3598838Z    2fbcdf0..743b695  master -> master
+2026-12-12T11:44:27.3661676Z ##[group]Run node tools/build-all.mjs
+2026-12-12T11:44:27.3661978Z [36;1mnode tools/build-all.mjs[0m
+2026-12-12T11:44:27.3696985Z shell: /usr/bin/bash -e {0}
+2026-12-12T11:44:27.3697222Z ##[endgroup]
+2026-12-12T11:44:27.7463578Z ▲ Next.js 16.4.6 (Turbopack)
+2026-12-12T11:44:27.7661093Z ✓ Running next.config.ts took 19ms
+2026-12-12T11:44:27.7662115Z ⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache
+2026-12-12T11:44:27.7765492Z Attention: Next.js now collects completely anonymous telemetry regarding usage.
+2026-12-12T11:44:27.7766152Z This information is used to shape Next.js' roadmap and prioritize features.
+2026-12-12T11:44:27.7766951Z You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+2026-12-12T11:44:27.7767527Z https://nextjs.org/telemetry
+2026-12-12T11:44:27.7767722Z 
+2026-12-12T11:44:27.8048753Z 
+2026-12-12T11:44:27.8346658Z   Creating an optimized production build ...
+2026-12-12T11:44:30.4685726Z ✓ Compiled successfully in 2.6s
+2026-12-12T11:44:30.4814967Z   Running TypeScript ...
+2026-12-12T11:44:34.5588597Z   Finished TypeScript in 4.1s ...
+2026-12-12T11:44:34.5617928Z   Collecting page data using 3 workers ...
+2026-12-12T11:44:35.0691644Z   Generating static pages using 3 workers (0/617) ...
+2026-12-12T11:44:37.0141644Z   Generating static pages using 3 workers (154/617) 
+2026-12-12T11:44:38.1458952Z   Generating static pages using 3 workers (308/617) 
+2026-12-12T11:44:38.5137165Z Error occurred prerendering page "/deals/steam". Read more: https://nextjs.org/docs/messages/prerender-error
+2026-12-12T11:44:38.8357752Z TypeError: Cannot read properties of undefined (reading 'metacritic')
+2026-12-12T11:44:38.8365487Z     at <unknown> (src/components/DealsTableClient.tsx:58:36)
+2026-12-12T11:44:38.8384666Z     at Array.sort (<anonymous>)
+2026-12-12T11:44:38.8385384Z     at <unknown> (src/components/DealsTableClient.tsx:51:22)
+2026-12-12T11:44:38.8386084Z     at <unknown> (src/components/DealsTableClient.tsx:34:20)
+2026-12-12T11:44:38.8386717Z   56 |         (b.isHistoricalLow ? 1 : 0) - (a.isHistoricalLow ? 1 : 0) ||
+2026-12-12T11:44:38.8387259Z   57 |         b.discountPct - a.discountPct ||
+2026-12-12T11:44:38.8387747Z > 58 |         b.game.metacritic - a.game.metacritic
+2026-12-12T11:44:38.8388175Z      |                                    ^
+2026-12-12T11:44:38.8388564Z   59 |       );
+2026-12-12T11:44:38.8388884Z   60 |     });
+2026-12-12T11:44:38.8389212Z   61 |     return list; {
+2026-12-12T11:44:38.8389566Z   digest: '4004351588'
+2026-12-12T11:44:38.8389910Z }
+2026-12-12T11:44:38.8391484Z Export encountered an error on /deals/[store]/page: /deals/steam, exiting the build.
+2026-12-12T11:44:38.9070050Z ⨯ Next.js build worker exited with code: 1 and signal: null
+2026-12-12T11:44:38.9483314Z node:internal/errors:983
+2026-12-12T11:44:38.9483809Z   const err = new Error(message);
+2026-12-12T11:44:38.9484291Z               ^
+2026-12-12T11:44:38.9484408Z 
+2026-12-12T11:44:38.9484551Z Error: Command failed: npx next build
+2026-12-12T11:44:38.9484884Z     at genericNodeError (node:internal/errors:983:15)
+2026-12-12T11:44:38.9485663Z     at wrappedFn (node:internal/errors:537:14)
+2026-12-12T11:44:38.9485996Z     at checkExecSyncError (node:child_process:916:11)
+2026-12-12T11:44:38.9486290Z     at execSync (node:child_process:988:15)
+2026-12-12T11:44:38.9486682Z     at file:///home/runner/work/gamecharts/gamecharts/tools/build-all.mjs:16:1
+2026-12-12T11:44:38.9487112Z     at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+2026-12-12T11:44:38.9487535Z     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+2026-12-12T11:44:38.9487999Z     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+2026-12-12T11:44:38.9488346Z   status: 1,
+2026-12-12T11:44:38.9488568Z   signal: null,
+2026-12-12T11:44:38.9488764Z   output: [ null, null, null ],
+2026-12-12T11:44:38.9489202Z   pid: 2854,
+2026-12-12T11:44:38.9489369Z   stdout: null,
+2026-12-12T11:44:38.9489540Z   stderr: null
+2026-12-12T11:44:38.9489711Z }
+2026-12-12T11:44:38.9489810Z 
+2026-12-12T11:44:38.9489893Z Node.js v22.23.5
+2026-12-12T11:44:38.9523011Z ##[error]Process completed with exit code 1.
+2026-12-12T11:44:38.9620489Z Post job cleanup.
+2026-12-12T11:44:39.0185479Z [command]/usr/bin/git version
+2026-12-12T11:44:39.0216995Z git version 2.56.1
+2026-12-12T11:44:39.0240036Z Temporarily overriding HOME='/home/runner/work/_temp/9e07ac5b-44a0-4aae-ba86-68f5c855433c' before making global git config changes
+2026-12-12T11:44:39.0240755Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T11:44:39.0242780Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/gamecharts/gamecharts
+2026-12-12T11:44:39.0274567Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T11:44:39.0300990Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T11:44:39.0545080Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T11:44:39.0567713Z http.https://github.com/.extraheader
+2026-12-12T11:44:39.0575895Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-12T11:44:39.0614355Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T11:44:39.0851199Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T11:44:39.0878632Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T11:44:39.1212625Z Cleaning up orphan processes
+2026-12-12T11:44:39.1470997Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
