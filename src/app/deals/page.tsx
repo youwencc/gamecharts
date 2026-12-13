@@ -1,5 +1,5 @@
 import React from "react";
-import { canonicalPath } from "@/lib/canonical";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getDealsWithGames } from "@/lib/queries";
@@ -9,12 +9,26 @@ import { STORE_DESC_EN } from "@/lib/i18n";
 import { DealsTableClient } from "@/components/DealsTableClient";
 import { Flame } from "lucide-react";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalPath("/deals") },
-  title: "游戏史低优惠中心 | Game Deals Hub",
-  description:
-    "每日追踪 Steam、Fanatical、CDKeys、Humble Bundle、Green Man Gaming 与 Epic Games 正版历史最低价。",
-};
+export const metadata: Metadata = (() => {
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  return isEn
+    ? {
+        title: "Game Deals Hub — All-Time Lows",
+        description: "Daily all-time-low tracker for Steam, Fanatical, CDKeys, Humble Bundle, Green Man Gaming and Epic Games.",
+        alternates: {
+          canonical: canonicalPath("/deals"),
+          languages: languageAlternates("/deals"),
+        },
+      }
+    : {
+        title: "游戏史低优惠中心",
+        description: "每日追踪 Steam、Fanatical、CDKeys、Humble Bundle、Green Man Gaming 与 Epic Games 正版历史最低价。",
+        alternates: {
+          canonical: canonicalPath("/deals"),
+          languages: languageAlternates("/deals"),
+        },
+      };
+})();
 
 export default async function DealsHubPage() {
   const [locale, allDeals] = await Promise.all([

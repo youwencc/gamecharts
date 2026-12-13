@@ -22,6 +22,7 @@ import {
   gameTitleLoc,
 } from "@/lib/i18n";
 import { Calendar, ChevronRight, Clock, Globe, Quote, User } from "lucide-react";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 
 export async function generateMetadata({
   params,
@@ -31,11 +32,17 @@ export async function generateMetadata({
   const { slug } = await params;
   const data = await getBlogPostBySlug(slug);
   if (!data) return { title: "Article Not Found" };
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  // BlogPost has no En fields yet; fall back to zh title + category mapping.
+  const catEn = blogCategoryLoc(data.post.category, "en");
   return {
-    title: data.post.titleZh,
+    title: isEn ? `${data.post.titleZh} | ${catEn}` : data.post.titleZh,
     description: data.post.excerptZh,
-    keywords: [data.post.titleZh, data.post.category, "游戏专栏", "游戏深度内容"],
-    alternates: { canonical: `/blog/${slug}` },
+    keywords: [data.post.titleZh, data.post.category],
+    alternates: {
+      canonical: canonicalPath(`/blog/${slug}`),
+      languages: languageAlternates(`/blog/${slug}`),
+    },
   };
 }
 

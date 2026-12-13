@@ -1,15 +1,30 @@
 import React from "react";
-import { canonicalPath } from "@/lib/canonical";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getServerLocale } from "@/lib/i18n-server";
 import { ArrowRight, Scale, Shuffle } from "lucide-react";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalPath("/tools") },
-  title: "实用玩家工具 | Player Tools",
-  description: "随机游戏推荐与两游戏深度对比工具。",
-};
+export const metadata: Metadata = (() => {
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  return isEn
+    ? {
+        title: "Player Tools",
+        description: "Random game picker and in-depth two-game comparison.",
+        alternates: {
+          canonical: canonicalPath("/tools"),
+          languages: languageAlternates("/tools"),
+        },
+      }
+    : {
+        title: "实用玩家工具",
+        description: "随机游戏推荐与两游戏深度对比工具。",
+        alternates: {
+          canonical: canonicalPath("/tools"),
+          languages: languageAlternates("/tools"),
+        },
+      };
+})();
 
 export default async function ToolsIndexPage() {
   const locale = await getServerLocale();

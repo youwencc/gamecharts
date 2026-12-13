@@ -1,15 +1,30 @@
 import React from "react";
-import { canonicalPath } from "@/lib/canonical";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import type { Metadata } from "next";
 import { getAllGamesWithBestDeal } from "@/lib/queries";
 import { getServerLocale } from "@/lib/i18n-server";
 import { CompareToolClient } from "@/components/CompareToolClient";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalPath("/tools/compare") },
-  title: "两游戏对比工具 | Compare Two Games",
-  description: "并排对比两款热门 PC 或主机游戏的评分、Steam 在线热度、史低折扣与六维雷达图。",
-};
+export const metadata: Metadata = (() => {
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  return isEn
+    ? {
+        title: "Compare Games",
+        description: "Side-by-side comparison of two games: rating radar, platforms, release dates and current all-time lows.",
+        alternates: {
+          canonical: canonicalPath("/tools/compare"),
+          languages: languageAlternates("/tools/compare"),
+        },
+      }
+    : {
+        title: "游戏对比",
+        description: "两款游戏并排对比：评分雷达、平台、发售日期与当前史低价格。",
+        alternates: {
+          canonical: canonicalPath("/tools/compare"),
+          languages: languageAlternates("/tools/compare"),
+        },
+      };
+})();
 
 export default async function CompareToolPage() {
   const [locale, allGames] = await Promise.all([

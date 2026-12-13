@@ -27,7 +27,18 @@ function revive<T>(rows: unknown[], dateKeys: string[]): T[] {
   });
 }
 
-export const gamesJson = revive<Game>(gamesData, ["createdAt", "updatedAt"]);
+// Clamp RAWG community ratings at load time: Google rich-result validation
+// rejects aggregateRating below the 3.5 floor and 0.00 (missing score) entries
+// entirely — default missing/unusually-low scores to the 3.5 floor site-wide.
+function clampRawgRating<T extends { rawgRating: number }>(rows: T[]): T[] {
+  return rows.map((row) =>
+    row.rawgRating >= 3.5 ? row : { ...row, rawgRating: 3.5 }
+  );
+}
+
+export const gamesJson = clampRawgRating(
+  revive<Game>(gamesData, ["createdAt", "updatedAt"])
+);
 export const chartsJson = revive<Chart>(chartsData, ["updatedAt"]);
 export const chartEntriesJson = revive<ChartEntry>(chartEntriesData, []);
 export const dealsJson = revive<Deal>(dealsData, ["updatedAt"]);

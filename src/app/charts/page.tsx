@@ -1,19 +1,33 @@
 import React from "react";
-import { canonicalPath } from "@/lib/canonical";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getAllChartsWithPreview } from "@/lib/queries";
 import { getServerLocale } from "@/lib/i18n-server";
 import { chartHrefFromSlug } from "@/lib/constants";
 import { cadenceLoc, chartSubtitleLoc, chartTitleLoc, gameTitleLoc } from "@/lib/i18n";
-import { Calendar, Flame, Gamepad2, Monitor, Trophy } from "lucide-react";
+import { Calendar, Flame, Gamepad2, Globe, Monitor, Trophy } from "lucide-react";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalPath("/charts") },
-  title: "全球游戏榜单总览 | All Game Charts",
-  description:
-    "浏览 gamecharts.cc 全部结构化游戏排行榜：全球 Top 100、新游排行榜 100、Steam 在线人数榜、年度榜单（2024–2026）、分类型榜与分平台必玩榜。",
-};
+export const metadata: Metadata = (() => {
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  return isEn
+    ? {
+        title: "All Game Charts",
+        description: "Every structured ranking on gamecharts.cc: Global Top 100, New Releases 100, Steam live player charts, yearly lists (2024–2026), genre and platform charts.",
+        alternates: {
+          canonical: canonicalPath("/charts"),
+          languages: languageAlternates("/charts"),
+        },
+      }
+    : {
+        title: "全球游戏榜单总览",
+        description: "浏览 gamecharts.cc 全部结构化游戏排行榜：全球 Top 100、新游排行榜 100、Steam 在线人数榜、年度榜单（2024–2026）、分类型榜与分平台必玩榜。",
+        alternates: {
+          canonical: canonicalPath("/charts"),
+          languages: languageAlternates("/charts"),
+        },
+      };
+})();
 
 export default async function ChartsIndexPage() {
   const [locale, allCharts] = await Promise.all([
@@ -40,6 +54,15 @@ export default async function ChartsIndexPage() {
         : "新游 90 天窗口毕业后自动沉淀入对应年度候选池",
       icon: <Calendar className="h-4 w-4 text-indigo-600" />,
       items: allCharts.filter((c) => c.category === "year"),
+    },
+    {
+      key: "region",
+      title: isEn ? "Regional Hot Charts" : "地区热门榜单",
+      desc: isEn
+        ? "China Hot 100 and Overseas Hot 100 — same rating index, zero overlap between the two"
+        : "中国热门 100 与海外热门 100：同一评分口径，两榜互不重叠",
+      icon: <Globe className="h-4 w-4 text-sky-600" />,
+      items: allCharts.filter((c) => c.category === "region"),
     },
     {
       key: "genre",

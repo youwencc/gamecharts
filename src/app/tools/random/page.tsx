@@ -1,15 +1,30 @@
 import React from "react";
-import { canonicalPath } from "@/lib/canonical";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import type { Metadata } from "next";
 import { getAllGamesWithBestDeal } from "@/lib/queries";
 import { getServerLocale } from "@/lib/i18n-server";
 import { RandomPickerClient } from "@/components/RandomPickerClient";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalPath("/tools/random") },
-  title: "随机游戏推荐 | Random Game Picker",
-  description: "按平台、游戏类型、预算与最低评分随机推荐高分好游戏。",
-};
+export const metadata: Metadata = (() => {
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  return isEn
+    ? {
+        title: "Random Game Picker",
+        description: "Pick a random game from 600+ scored titles, scoped by genre, platform and rating floor.",
+        alternates: {
+          canonical: canonicalPath("/tools/random"),
+          languages: languageAlternates("/tools/random"),
+        },
+      }
+    : {
+        title: "随机挑游戏",
+        description: "从 600+ 款高分游戏里随机挑一款：可按类型、平台与评分门槛圈定范围。",
+        alternates: {
+          canonical: canonicalPath("/tools/random"),
+          languages: languageAlternates("/tools/random"),
+        },
+      };
+})();
 
 export default async function RandomToolPage() {
   const [locale, allRaw] = await Promise.all([

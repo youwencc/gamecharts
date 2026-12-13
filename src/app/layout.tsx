@@ -41,13 +41,13 @@ function rootMetadata(): Metadata {
     },
     title: {
       default: isEn
-        ? "Global Game Charts gamecharts — Top 100 · New Releases · Price Tracker"
-        : "全球游戏排行榜 gamecharts — Top 100 · 新游100 · 今日史低比价",
+        ? "Global Game Charts Top 100 · New Releases 100 · Price Tracker"
+        : "全球游戏排行榜 Top 100 · 新游100 · 今日史低比价",
       template: "%s | gamecharts",
     },
     description: isEn
-      ? "English-language global game rankings and all-time-low price tracker: Global Top 100, New Releases 100, Steam live chart, daily multi-store price comparison and game comparison tools."
-      : "聚合 RAWG、Metacritic 与 Steam 数据的全球游戏排行榜，附中文编辑点评与史低比价。涵盖全球 Top 100、近 90 天新游榜、Steam 在线榜、多商店今日史低与游戏对比工具。",
+      ? "600+ PC/PS5/Xbox/Switch 2 games ranked and price-tracked: Global Top 100 recalculated every Monday, New Releases 100, live Steam chart and daily all-time-low comparison across 6 stores."
+      : "收录 600+ 款 PC/PS5/Xbox/Switch 2 游戏的排行榜与史低索引：Top 100 每周一重算、口径公开可复核，每日同步 6 家商店历史低价。",
     keywords: isEn
       ? [
           "game rankings",
@@ -105,10 +105,6 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
       <head>
         {/* Impact.com affiliate site verification tag is injected via
             metadata.other below (non-standard value attribute). */}
-        {/* hreflang pairs: zh at site root, en under /en/. One line per HTML. */}
-        <link rel="alternate" hrefLang={locale === "en" ? "zh-CN" : "en"} href={locale === "en" ? `${siteUrl}/` : `${siteUrl}/en/`} />
-        <link rel="alternate" hrefLang={locale === "en" ? "en" : "zh-CN"} href={locale === "en" ? `${siteUrl}${basePath}/` : `${siteUrl}/`} />
-        <link rel="alternate" hrefLang="x-default" href={`${siteUrl}/`} />
       </head>
       <body className="min-h-screen bg-[#F8F9FA] text-slate-900 font-sans antialiased flex flex-col selection:bg-indigo-100 selection:text-indigo-900">
         <AppProvider initialLocale={locale}>

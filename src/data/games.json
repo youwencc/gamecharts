@@ -201,7 +201,14 @@
     },
     "wishlistCount": 54800,
     "createdAt": "2026-12-10T17:37:14.874Z",
-    "updatedAt": "2026-12-10T17:37:14.874Z"
+    "updatedAt": "2026-12-10T17:37:14.874Z",
+    "screenshotsJson": [
+      "/images/screenshots/baldurs-gate-3-0.jpg",
+      "/images/screenshots/baldurs-gate-3-1.jpg",
+      "/images/screenshots/baldurs-gate-3-2.jpg",
+      "/images/screenshots/baldurs-gate-3-3.jpg",
+      "/images/screenshots/baldurs-gate-3-4.jpg"
+    ]
   },
   {
     "id": 4,
@@ -601,7 +608,14 @@
     },
     "wishlistCount": 22100,
     "createdAt": "2026-12-10T17:37:14.888Z",
-    "updatedAt": "2026-12-10T17:37:14.888Z"
+    "updatedAt": "2026-12-10T17:37:14.888Z",
+    "screenshotsJson": [
+      "/images/screenshots/armored-core-vi-0.jpg",
+      "/images/screenshots/armored-core-vi-1.jpg",
+      "/images/screenshots/armored-core-vi-2.jpg",
+      "/images/screenshots/armored-core-vi-3.jpg",
+      "/images/screenshots/armored-core-vi-4.jpg"
+    ]
   },
   {
     "id": 10,
@@ -1664,7 +1678,14 @@
     },
     "wishlistCount": 31500,
     "createdAt": "2026-12-10T17:37:14.918Z",
-    "updatedAt": "2026-12-10T17:37:14.918Z"
+    "updatedAt": "2026-12-10T17:37:14.918Z",
+    "screenshotsJson": [
+      "/images/screenshots/civilization-vii-0.jpg",
+      "/images/screenshots/civilization-vii-1.jpg",
+      "/images/screenshots/civilization-vii-2.jpg",
+      "/images/screenshots/civilization-vii-3.jpg",
+      "/images/screenshots/civilization-vii-4.jpg"
+    ]
   },
   {
     "id": 26,
@@ -2918,7 +2939,14 @@
     },
     "wishlistCount": 124500,
     "createdAt": "2026-12-10T17:37:14.954Z",
-    "updatedAt": "2026-12-10T17:37:14.954Z"
+    "updatedAt": "2026-12-10T17:37:14.954Z",
+    "screenshotsJson": [
+      "/images/screenshots/the-witcher-iv-0.jpg",
+      "/images/screenshots/the-witcher-iv-1.jpg",
+      "/images/screenshots/the-witcher-iv-2.jpg",
+      "/images/screenshots/the-witcher-iv-3.jpg",
+      "/images/screenshots/the-witcher-iv-4.jpg"
+    ]
   },
   {
     "id": 45,
@@ -3189,59 +3217,6 @@
       "/images/screenshots/the-legend-of-zelda-ocarina-of-time-248574.jpg",
       "/images/screenshots/the-legend-of-zelda-ocarina-of-time-248575.jpg"
     ]
-  },
-  {
-    "id": 49,
-    "slug": "soulcalibur-1998",
-    "titleZh": "Soulcalibur (1998)",
-    "titleEn": "Soulcalibur (1998)",
-    "coverImage": "/images/covers/soulcalibur-1998.jpg",
-    "coverPosition": "center center",
-    "releaseDate": "1998-07-30",
-    "releaseYear": 1998,
-    "developer": "未知",
-    "publisher": "Bandai Namco Entertainment",
-    "rawgRating": 0,
-    "metacritic": 98,
-    "steamPositivePct": 0,
-    "steamCcu": 0,
-    "steamPeak24h": 0,
-    "growthRate30d": 0,
-    "isNewRelease": false,
-    "isUpcoming": false,
-    "summaryZh": "《Soulcalibur》是 未知 于 1998 年推出的动作冒险作品。发售后被普遍视为该年度的标杆之作，未知 在这一代把关卡设计与动作手感咬合得极紧，探索节奏张弛有度。数据面：Metacritic 98、玩家好评 —、RAWG 评分 —。",
-    "editorialVerdict": "殿堂级。未知 在这一代把关卡设计与动作手感咬合得极紧，探索节奏张弛有度；距今仍是动作冒险爱好者绕不开的一部作品。",
-    "prosJson": [
-      "Metacritic 98，媒体口碑进入年度讨论",
-      "动作冒险玩法完成度高"
-    ],
-    "consJson": [
-      "年代较早，画面与操作习惯需要现代化补丁或重制版辅助",
-      "Steam 在线数据未收录，热度判断依赖社区存档",
-      "动作冒险之外的模式丰富度有限，衍生玩法偏保守"
-    ],
-    "genresJson": [
-      "action"
-    ],
-    "genresZhJson": [
-      "动作冒险"
-    ],
-    "platformsJson": [
-      "xbox"
-    ],
-    "tagsJson": [],
-    "playtimeHours": 30,
-    "scoresRadarJson": {
-      "gameplay": 98,
-      "visuals": 96,
-      "story": 94,
-      "replayability": 95,
-      "audio": 96,
-      "value": 97
-    },
-    "wishlistCount": 2,
-    "createdAt": "2026-12-10T18:51:13.873Z",
-    "updatedAt": "2026-12-10T18:51:13.873Z"
   },
   {
     "id": 50,
@@ -19263,81 +19238,6 @@
     ]
   },
   {
-    "id": 284,
-    "slug": "shadows-die-twice",
-    "titleZh": "Sekiro: Shadows Die Twice",
-    "titleEn": "Sekiro: Shadows Die Twice",
-    "coverImage": "/images/covers/shadows-die-twice.jpg",
-    "coverPosition": "center center",
-    "releaseDate": "2019-03-22",
-    "releaseYear": 2019,
-    "developer": "FromSoftware",
-    "publisher": "FromSoftware",
-    "rawgRating": 4.38,
-    "metacritic": 90,
-    "steamPositivePct": 88,
-    "steamCcu": 0,
-    "steamPeak24h": 0,
-    "growthRate30d": 0,
-    "isNewRelease": false,
-    "isUpcoming": false,
-    "summaryZh": "《Sekiro: Shadows Die Twice》是 FromSoftware 于 2019 年推出的动作冒险作品。发售后被普遍视为该年度的标杆之作，FromSoftware 在这一代把关卡设计与动作手感咬合得极紧，探索节奏张弛有度。数据面：Metacritic 90、玩家好评 88%、RAWG 评分 4.38/5。",
-    "editorialVerdict": "必玩级。FromSoftware 在这一代把关卡设计与动作手感咬合得极紧，探索节奏张弛有度；玩家好评率 88%，距今仍是动作冒险爱好者绕不开的一部作品。",
-    "prosJson": [
-      "Metacritic 90，媒体口碑进入年度讨论",
-      "Steam 好评率 88%",
-      "RAWG 社区评分 4.38/5，长线热度可观",
-      "动作冒险玩法完成度高"
-    ],
-    "consJson": [
-      "Steam 在线数据未收录，热度判断依赖社区存档",
-      "动作冒险之外的模式丰富度有限，衍生玩法偏保守"
-    ],
-    "genresJson": [
-      "action",
-      "rpg",
-      "open-world"
-    ],
-    "genresZhJson": [
-      "动作冒险",
-      "角色扮演 RPG",
-      "开放世界"
-    ],
-    "platformsJson": [
-      "xbox",
-      "pc",
-      "playstation"
-    ],
-    "tagsJson": [
-      "Singleplayer",
-      "Atmospheric",
-      "Great Soundtrack",
-      "RPG",
-      "Story Rich",
-      "Open World",
-      "Third Person",
-      "Partial Controller Support"
-    ],
-    "playtimeHours": 30,
-    "scoresRadarJson": {
-      "gameplay": 90,
-      "visuals": 88,
-      "story": 86,
-      "replayability": 87,
-      "audio": 88,
-      "value": 89
-    },
-    "wishlistCount": 8460,
-    "createdAt": "2026-12-10T19:32:56.298Z",
-    "updatedAt": "2026-12-10T19:32:56.298Z",
-    "screenshotsJson": [
-      "/images/screenshots/shadows-die-twice-805136.jpg",
-      "/images/screenshots/shadows-die-twice-805137.jpg",
-      "/images/screenshots/shadows-die-twice-805138.jpg",
-      "/images/screenshots/shadows-die-twice-805139.jpg"
-    ]
-  },
-  {
     "id": 285,
     "slug": "the-witcher-3-wild-hunt-hearts-of-stone",
     "titleZh": "The Witcher 3: Wild Hunt – Hearts of Stone",
@@ -25031,78 +24931,6 @@
     ]
   },
   {
-    "id": 368,
-    "slug": "grand-theft-aito-vi",
-    "titleZh": "Grand Theft Auto VI",
-    "titleEn": "Grand Theft Auto VI",
-    "coverImage": "/images/covers/grand-theft-aito-vi.jpg",
-    "coverPosition": "center center",
-    "releaseDate": "2026-11-19",
-    "releaseYear": 2026,
-    "developer": "Rockstar Games",
-    "publisher": "Rockstar Games",
-    "rawgRating": 3.92,
-    "metacritic": 78,
-    "steamPositivePct": 78,
-    "steamCcu": 0,
-    "steamPeak24h": 0,
-    "growthRate30d": 0,
-    "isNewRelease": false,
-    "isUpcoming": false,
-    "summaryZh": "《Grand Theft Auto VI》是 Rockstar Games 于 2026 年推出的动作冒险作品。凭借鲜明的玩法取向积累了稳定的拥趸，Rockstar Games 在这一代把关卡设计与动作手感咬合得极紧，探索节奏张弛有度。数据面：Metacritic 78、玩家好评 78%、RAWG 评分 3.92/5。",
-    "editorialVerdict": "值得关注。Rockstar Games 在这一代把关卡设计与动作手感咬合得极紧，探索节奏张弛有度；玩家好评率 78%，距今仍是动作冒险爱好者绕不开的一部作品。",
-    "prosJson": [
-      "Metacritic 78，媒体评价稳定",
-      "Steam 好评率 78%",
-      "动作冒险玩法完成度高"
-    ],
-    "consJson": [
-      "媒体分未进第一梯队，部分系统设计存在时代局限",
-      "Steam 在线数据未收录，热度判断依赖社区存档",
-      "动作冒险之外的模式丰富度有限，衍生玩法偏保守"
-    ],
-    "genresJson": [
-      "action",
-      "open-world"
-    ],
-    "genresZhJson": [
-      "动作冒险",
-      "开放世界"
-    ],
-    "platformsJson": [
-      "xbox",
-      "playstation"
-    ],
-    "tagsJson": [
-      "Singleplayer",
-      "Full controller support",
-      "Atmospheric",
-      "Great Soundtrack",
-      "Open World",
-      "Funny",
-      "Sandbox",
-      "Female Protagonist"
-    ],
-    "playtimeHours": 30,
-    "scoresRadarJson": {
-      "gameplay": 78,
-      "visuals": 76,
-      "story": 74,
-      "replayability": 75,
-      "audio": 76,
-      "value": 77
-    },
-    "wishlistCount": 1031,
-    "createdAt": "2026-12-10T20:12:37.968Z",
-    "updatedAt": "2026-12-10T20:12:37.968Z",
-    "screenshotsJson": [
-      "/images/screenshots/grand-theft-aito-vi-3978445.jpg",
-      "/images/screenshots/grand-theft-aito-vi-3978446.jpg",
-      "/images/screenshots/grand-theft-aito-vi-3978447.jpg",
-      "/images/screenshots/grand-theft-aito-vi-3978448.jpg"
-    ]
-  },
-  {
     "id": 369,
     "slug": "the-legend-of-zelda-ocarina-of-time-2",
     "titleZh": "The Legend of Zelda: Ocarina of Time",
@@ -25408,7 +25236,14 @@
     },
     "wishlistCount": 29,
     "createdAt": "2026-12-10T20:12:37.968Z",
-    "updatedAt": "2026-12-10T20:12:37.968Z"
+    "updatedAt": "2026-12-10T20:12:37.968Z",
+    "screenshotsJson": [
+      "/images/screenshots/silver-pines-0.jpg",
+      "/images/screenshots/silver-pines-1.jpg",
+      "/images/screenshots/silver-pines-2.jpg",
+      "/images/screenshots/silver-pines-3.jpg",
+      "/images/screenshots/silver-pines-4.jpg"
+    ]
   },
   {
     "id": 374,
@@ -35648,7 +35483,13 @@
       "Turn-Based",
       "Aliens"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/xcom-2-war-of-the-chosen-0.jpg",
+      "/images/screenshots/xcom-2-war-of-the-chosen-1.jpg",
+      "/images/screenshots/xcom-2-war-of-the-chosen-2.jpg",
+      "/images/screenshots/xcom-2-war-of-the-chosen-3.jpg",
+      "/images/screenshots/xcom-2-war-of-the-chosen-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 95,
@@ -35661,74 +35502,6 @@
     "wishlistCount": 433,
     "createdAt": "2026-12-12T11:56:05.422Z",
     "updatedAt": "2026-12-12T11:56:05.422Z"
-  },
-  {
-    "id": 522,
-    "slug": "xcom-2-war-of-the-chosen",
-    "titleZh": "XCOM 2: War of the Chosen",
-    "titleEn": "XCOM 2: War of the Chosen",
-    "coverImage": "/images/covers/xcom-2-war-of-the-chosen.jpg",
-    "coverPosition": "center center",
-    "releaseDate": "2017-08-29",
-    "releaseYear": 2017,
-    "developer": "Firaxis",
-    "publisher": "2K Games",
-    "rawgRating": 4.4,
-    "metacritic": 95,
-    "steamPositivePct": 88,
-    "steamCcu": 0,
-    "steamPeak24h": 0,
-    "growthRate30d": 0,
-    "isNewRelease": false,
-    "isUpcoming": false,
-    "summaryZh": "《XCOM 2: War of the Chosen》于 2017-08-29 发售，策略战棋品类作品。RAWG 玩家评分 4.4/5（433 人收藏，233 条评分），媒体与玩家综合数据见下方评分区。本条目由 RAWG 目录同步生成，中文编辑点评与优缺点待编辑补全。【待编辑】",
-    "editorialVerdict": "RAWG 玩家口碑 4.4/5，Metacritic 95。中文编辑点评待补全。【待编辑】",
-    "prosJson": [
-      "RAWG 玩家评分 4.4/5（233 条评分）",
-      "Metacritic 媒体均分 95",
-      "策略战棋品类代表作"
-    ],
-    "consJson": [
-      "中文编辑点评待补全（本条目由 RAWG 目录同步生成）【待编辑】"
-    ],
-    "genresJson": [
-      "strategy"
-    ],
-    "genresZhJson": [
-      "策略战棋"
-    ],
-    "platformsJson": [
-      "playstation",
-      "pc",
-      "xbox"
-    ],
-    "tagsJson": [
-      "Singleplayer",
-      "Steam Achievements",
-      "Multiplayer",
-      "Steam Cloud",
-      "Tactical",
-      "Turn-Based",
-      "Aliens"
-    ],
-    "screenshotsJson": [
-      "/images/screenshots/xcom-2-war-of-the-chosen-653495.jpg",
-      "/images/screenshots/xcom-2-war-of-the-chosen-653496.jpg",
-      "/images/screenshots/xcom-2-war-of-the-chosen-653497.jpg",
-      "/images/screenshots/xcom-2-war-of-the-chosen-653498.jpg"
-    ],
-    "playtimeHours": 30,
-    "scoresRadarJson": {
-      "gameplay": 95,
-      "visuals": 93,
-      "story": 91,
-      "replayability": 92,
-      "audio": 93,
-      "value": 94
-    },
-    "wishlistCount": 433,
-    "createdAt": "2026-12-12T01:44:55.597Z",
-    "updatedAt": "2026-12-12T01:44:55.597Z"
   },
   {
     "id": 523,
@@ -35782,7 +35555,13 @@
       "Online Co-Op",
       "Free to Play"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/path-of-exile-2-0.jpg",
+      "/images/screenshots/path-of-exile-2-1.jpg",
+      "/images/screenshots/path-of-exile-2-2.jpg",
+      "/images/screenshots/path-of-exile-2-3.jpg",
+      "/images/screenshots/path-of-exile-2-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 71,
@@ -35854,7 +35633,13 @@
       "Difficult",
       "Survival"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/sulfur-0.jpg",
+      "/images/screenshots/sulfur-1.jpg",
+      "/images/screenshots/sulfur-2.jpg",
+      "/images/screenshots/sulfur-3.jpg",
+      "/images/screenshots/sulfur-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 62,
@@ -35920,7 +35705,13 @@
       "Fantasy",
       "Exploration"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/reka-0.jpg",
+      "/images/screenshots/reka-1.jpg",
+      "/images/screenshots/reka-2.jpg",
+      "/images/screenshots/reka-3.jpg",
+      "/images/screenshots/reka-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 60,
@@ -35988,7 +35779,13 @@
       "Co-op",
       "Open World"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/enshrouded-2-0.jpg",
+      "/images/screenshots/enshrouded-2-1.jpg",
+      "/images/screenshots/enshrouded-2-2.jpg",
+      "/images/screenshots/enshrouded-2-3.jpg",
+      "/images/screenshots/enshrouded-2-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 73,
@@ -36048,7 +35845,13 @@
       "action ",
       "adventure "
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/silent-hill-townfall-2-0.jpg",
+      "/images/screenshots/silent-hill-townfall-2-1.jpg",
+      "/images/screenshots/silent-hill-townfall-2-2.jpg",
+      "/images/screenshots/silent-hill-townfall-2-3.jpg",
+      "/images/screenshots/silent-hill-townfall-2-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 57,
@@ -36167,7 +35970,13 @@
       "Fantasy",
       "Exploration"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/valheim-0.jpg",
+      "/images/screenshots/valheim-1.jpg",
+      "/images/screenshots/valheim-2.jpg",
+      "/images/screenshots/valheim-3.jpg",
+      "/images/screenshots/valheim-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 80,
@@ -36226,7 +36035,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/onimusha-way-of-the-sword-0.jpg",
+      "/images/screenshots/onimusha-way-of-the-sword-1.jpg",
+      "/images/screenshots/onimusha-way-of-the-sword-2.jpg",
+      "/images/screenshots/onimusha-way-of-the-sword-3.jpg",
+      "/images/screenshots/onimusha-way-of-the-sword-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 84,
@@ -36285,7 +36100,12 @@
     "tagsJson": [
       "Jeu de rôle"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/the-blood-of-dawnwalker-1.jpg",
+      "/images/screenshots/the-blood-of-dawnwalker-2.jpg",
+      "/images/screenshots/the-blood-of-dawnwalker-3.jpg",
+      "/images/screenshots/the-blood-of-dawnwalker-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 82,
@@ -36342,7 +36162,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/resonance-a-plague-tale-legacy-0.jpg",
+      "/images/screenshots/resonance-a-plague-tale-legacy-1.jpg",
+      "/images/screenshots/resonance-a-plague-tale-legacy-2.jpg",
+      "/images/screenshots/resonance-a-plague-tale-legacy-3.jpg",
+      "/images/screenshots/resonance-a-plague-tale-legacy-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 80,
@@ -36397,7 +36223,13 @@
       "xbox"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/star-wars-zero-company-0.jpg",
+      "/images/screenshots/star-wars-zero-company-1.jpg",
+      "/images/screenshots/star-wars-zero-company-2.jpg",
+      "/images/screenshots/star-wars-zero-company-3.jpg",
+      "/images/screenshots/star-wars-zero-company-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 66,
@@ -36454,7 +36286,13 @@
       "xbox"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/mortal-shell-2-0.jpg",
+      "/images/screenshots/mortal-shell-2-1.jpg",
+      "/images/screenshots/mortal-shell-2-2.jpg",
+      "/images/screenshots/mortal-shell-2-3.jpg",
+      "/images/screenshots/mortal-shell-2-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 72,
@@ -36507,7 +36345,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/how-to-fish-0.jpg",
+      "/images/screenshots/how-to-fish-1.jpg",
+      "/images/screenshots/how-to-fish-2.jpg",
+      "/images/screenshots/how-to-fish-3.jpg",
+      "/images/screenshots/how-to-fish-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 82,
@@ -36571,7 +36415,13 @@
       "ccg",
       "3d-artstyle"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/kotamon-my-sis-found-a-super-rare-card-in-her-cere-0.jpg",
+      "/images/screenshots/kotamon-my-sis-found-a-super-rare-card-in-her-cere-1.jpg",
+      "/images/screenshots/kotamon-my-sis-found-a-super-rare-card-in-her-cere-2.jpg",
+      "/images/screenshots/kotamon-my-sis-found-a-super-rare-card-in-her-cere-3.jpg",
+      "/images/screenshots/kotamon-my-sis-found-a-super-rare-card-in-her-cere-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 69,
@@ -36628,7 +36478,13 @@
       "xbox"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/the-sinking-city-2-2-0.jpg",
+      "/images/screenshots/the-sinking-city-2-2-1.jpg",
+      "/images/screenshots/the-sinking-city-2-2-2.jpg",
+      "/images/screenshots/the-sinking-city-2-2-3.jpg",
+      "/images/screenshots/the-sinking-city-2-2-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 78,
@@ -36740,7 +36596,13 @@
     "tagsJson": [
       "Aventure"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/servant-of-the-lake-0.jpg",
+      "/images/screenshots/servant-of-the-lake-1.jpg",
+      "/images/screenshots/servant-of-the-lake-2.jpg",
+      "/images/screenshots/servant-of-the-lake-3.jpg",
+      "/images/screenshots/servant-of-the-lake-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 77,
@@ -36804,7 +36666,13 @@
       "In-App Purchases",
       "Cute"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/pocket-waifu-0.jpg",
+      "/images/screenshots/pocket-waifu-1.jpg",
+      "/images/screenshots/pocket-waifu-2.jpg",
+      "/images/screenshots/pocket-waifu-3.jpg",
+      "/images/screenshots/pocket-waifu-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 71,
@@ -36857,7 +36725,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/restory-chill-electronics-repairs-0.jpg",
+      "/images/screenshots/restory-chill-electronics-repairs-1.jpg",
+      "/images/screenshots/restory-chill-electronics-repairs-2.jpg",
+      "/images/screenshots/restory-chill-electronics-repairs-3.jpg",
+      "/images/screenshots/restory-chill-electronics-repairs-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 80,
@@ -36910,7 +36784,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/big-walk-0.jpg",
+      "/images/screenshots/big-walk-1.jpg",
+      "/images/screenshots/big-walk-2.jpg",
+      "/images/screenshots/big-walk-3.jpg",
+      "/images/screenshots/big-walk-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 87,
@@ -36967,7 +36847,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/beast-of-reincarnation-0.jpg",
+      "/images/screenshots/beast-of-reincarnation-1.jpg",
+      "/images/screenshots/beast-of-reincarnation-2.jpg",
+      "/images/screenshots/beast-of-reincarnation-3.jpg",
+      "/images/screenshots/beast-of-reincarnation-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 60,
@@ -37020,7 +36906,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/corsair-cove-0.jpg",
+      "/images/screenshots/corsair-cove-1.jpg",
+      "/images/screenshots/corsair-cove-2.jpg",
+      "/images/screenshots/corsair-cove-3.jpg",
+      "/images/screenshots/corsair-cove-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 77,
@@ -37073,7 +36965,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/bills-must-be-paid-0.jpg",
+      "/images/screenshots/bills-must-be-paid-1.jpg",
+      "/images/screenshots/bills-must-be-paid-2.jpg",
+      "/images/screenshots/bills-must-be-paid-3.jpg",
+      "/images/screenshots/bills-must-be-paid-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 80,
@@ -37132,7 +37030,13 @@
       "playstation"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/halo-campaign-evolved-0.jpg",
+      "/images/screenshots/halo-campaign-evolved-1.jpg",
+      "/images/screenshots/halo-campaign-evolved-2.jpg",
+      "/images/screenshots/halo-campaign-evolved-3.jpg",
+      "/images/screenshots/halo-campaign-evolved-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 69,
@@ -37187,7 +37091,13 @@
       "xbox"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/denshattack-0.jpg",
+      "/images/screenshots/denshattack-1.jpg",
+      "/images/screenshots/denshattack-2.jpg",
+      "/images/screenshots/denshattack-3.jpg",
+      "/images/screenshots/denshattack-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 87,
@@ -37240,7 +37150,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/pathogenic-0.jpg",
+      "/images/screenshots/pathogenic-1.jpg",
+      "/images/screenshots/pathogenic-2.jpg",
+      "/images/screenshots/pathogenic-3.jpg",
+      "/images/screenshots/pathogenic-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 74,
@@ -37357,7 +37273,13 @@
       "role-playing",
       "Gothic"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/gothic-1-remake-0.jpg",
+      "/images/screenshots/gothic-1-remake-1.jpg",
+      "/images/screenshots/gothic-1-remake-2.jpg",
+      "/images/screenshots/gothic-1-remake-3.jpg",
+      "/images/screenshots/gothic-1-remake-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 76,
@@ -37412,7 +37334,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/mina-the-hollower-0.jpg",
+      "/images/screenshots/mina-the-hollower-1.jpg",
+      "/images/screenshots/mina-the-hollower-2.jpg",
+      "/images/screenshots/mina-the-hollower-3.jpg",
+      "/images/screenshots/mina-the-hollower-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 77,
@@ -37467,7 +37395,13 @@
       "playstation"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/007-first-light-0.jpg",
+      "/images/screenshots/007-first-light-1.jpg",
+      "/images/screenshots/007-first-light-2.jpg",
+      "/images/screenshots/007-first-light-3.jpg",
+      "/images/screenshots/007-first-light-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 88,
@@ -37529,7 +37463,13 @@
       "Character Customization",
       "Building"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/paralives-0.jpg",
+      "/images/screenshots/paralives-1.jpg",
+      "/images/screenshots/paralives-2.jpg",
+      "/images/screenshots/paralives-3.jpg",
+      "/images/screenshots/paralives-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 75,
@@ -37586,7 +37526,13 @@
       "playstation"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/lego-batman-legacy-of-the-dark-knight-0.jpg",
+      "/images/screenshots/lego-batman-legacy-of-the-dark-knight-1.jpg",
+      "/images/screenshots/lego-batman-legacy-of-the-dark-knight-2.jpg",
+      "/images/screenshots/lego-batman-legacy-of-the-dark-knight-3.jpg",
+      "/images/screenshots/lego-batman-legacy-of-the-dark-knight-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 85,
@@ -37702,7 +37648,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/luna-abyss-0.jpg",
+      "/images/screenshots/luna-abyss-1.jpg",
+      "/images/screenshots/luna-abyss-2.jpg",
+      "/images/screenshots/luna-abyss-3.jpg",
+      "/images/screenshots/luna-abyss-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 84,
@@ -37760,7 +37712,13 @@
       "demo",
       "paper"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/phonopolis-0.jpg",
+      "/images/screenshots/phonopolis-1.jpg",
+      "/images/screenshots/phonopolis-2.jpg",
+      "/images/screenshots/phonopolis-3.jpg",
+      "/images/screenshots/phonopolis-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 69,
@@ -37813,7 +37771,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/black-jacket-0.jpg",
+      "/images/screenshots/black-jacket-1.jpg",
+      "/images/screenshots/black-jacket-2.jpg",
+      "/images/screenshots/black-jacket-3.jpg",
+      "/images/screenshots/black-jacket-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 83,
@@ -37870,7 +37834,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/the-dark-pictures-directive-8020-0.jpg",
+      "/images/screenshots/the-dark-pictures-directive-8020-1.jpg",
+      "/images/screenshots/the-dark-pictures-directive-8020-2.jpg",
+      "/images/screenshots/the-dark-pictures-directive-8020-3.jpg",
+      "/images/screenshots/the-dark-pictures-directive-8020-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 59,
@@ -37982,7 +37952,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/mixtape-0.jpg",
+      "/images/screenshots/mixtape-1.jpg",
+      "/images/screenshots/mixtape-2.jpg",
+      "/images/screenshots/mixtape-3.jpg",
+      "/images/screenshots/mixtape-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 80,
@@ -38052,7 +38028,12 @@
       "Retro",
       "Cute"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/dungeon-clawler-0.jpg",
+      "/images/screenshots/dungeon-clawler-2.jpg",
+      "/images/screenshots/dungeon-clawler-3.jpg",
+      "/images/screenshots/dungeon-clawler-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 73,
@@ -38111,7 +38092,13 @@
       "puzzle-games",
       "collectation"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/librarian-tidy-up-the-arcane-library-0.jpg",
+      "/images/screenshots/librarian-tidy-up-the-arcane-library-1.jpg",
+      "/images/screenshots/librarian-tidy-up-the-arcane-library-2.jpg",
+      "/images/screenshots/librarian-tidy-up-the-arcane-library-3.jpg",
+      "/images/screenshots/librarian-tidy-up-the-arcane-library-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 84,
@@ -38274,7 +38261,13 @@
       "machine",
       "coin"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/the-last-gas-station-0.jpg",
+      "/images/screenshots/the-last-gas-station-1.jpg",
+      "/images/screenshots/the-last-gas-station-2.jpg",
+      "/images/screenshots/the-last-gas-station-3.jpg",
+      "/images/screenshots/the-last-gas-station-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 74,
@@ -38335,7 +38328,13 @@
       "Steam Achievements",
       "Steam Cloud"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/aphelion-2-0.jpg",
+      "/images/screenshots/aphelion-2-1.jpg",
+      "/images/screenshots/aphelion-2-2.jpg",
+      "/images/screenshots/aphelion-2-3.jpg",
+      "/images/screenshots/aphelion-2-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 58,
@@ -38392,7 +38391,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/vampire-crawlers-0.jpg",
+      "/images/screenshots/vampire-crawlers-1.jpg",
+      "/images/screenshots/vampire-crawlers-2.jpg",
+      "/images/screenshots/vampire-crawlers-3.jpg",
+      "/images/screenshots/vampire-crawlers-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 77,
@@ -38447,7 +38452,13 @@
       "playstation"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/pragmata-0.jpg",
+      "/images/screenshots/pragmata-1.jpg",
+      "/images/screenshots/pragmata-2.jpg",
+      "/images/screenshots/pragmata-3.jpg",
+      "/images/screenshots/pragmata-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 87,
@@ -38500,7 +38511,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/atomic-heart-blood-on-crystal-0.jpg",
+      "/images/screenshots/atomic-heart-blood-on-crystal-1.jpg",
+      "/images/screenshots/atomic-heart-blood-on-crystal-2.jpg",
+      "/images/screenshots/atomic-heart-blood-on-crystal-3.jpg",
+      "/images/screenshots/atomic-heart-blood-on-crystal-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 77,
@@ -38622,7 +38639,13 @@
     "tagsJson": [
       "tir"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/mouse-pi-for-hire-0.jpg",
+      "/images/screenshots/mouse-pi-for-hire-1.jpg",
+      "/images/screenshots/mouse-pi-for-hire-2.jpg",
+      "/images/screenshots/mouse-pi-for-hire-3.jpg",
+      "/images/screenshots/mouse-pi-for-hire-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 75,
@@ -38682,7 +38705,13 @@
       "retro-futuristic",
       "action-platformer"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/replaced-0.jpg",
+      "/images/screenshots/replaced-1.jpg",
+      "/images/screenshots/replaced-2.jpg",
+      "/images/screenshots/replaced-3.jpg",
+      "/images/screenshots/replaced-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 74,
@@ -38735,7 +38764,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/hozy-0.jpg",
+      "/images/screenshots/hozy-1.jpg",
+      "/images/screenshots/hozy-2.jpg",
+      "/images/screenshots/hozy-3.jpg",
+      "/images/screenshots/hozy-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 82,
@@ -38790,7 +38825,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/life-is-strange-reunion-0.jpg",
+      "/images/screenshots/life-is-strange-reunion-1.jpg",
+      "/images/screenshots/life-is-strange-reunion-2.jpg",
+      "/images/screenshots/life-is-strange-reunion-3.jpg",
+      "/images/screenshots/life-is-strange-reunion-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 72,
@@ -38847,7 +38888,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/crimson-desert-0.jpg",
+      "/images/screenshots/crimson-desert-1.jpg",
+      "/images/screenshots/crimson-desert-2.jpg",
+      "/images/screenshots/crimson-desert-3.jpg",
+      "/images/screenshots/crimson-desert-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 79,
@@ -38900,7 +38947,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/scritchy-scratchy-0.jpg",
+      "/images/screenshots/scritchy-scratchy-1.jpg",
+      "/images/screenshots/scritchy-scratchy-2.jpg",
+      "/images/screenshots/scritchy-scratchy-3.jpg",
+      "/images/screenshots/scritchy-scratchy-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 79,
@@ -38957,7 +39010,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/monster-hunter-stories-3-twisted-reflection-0.jpg",
+      "/images/screenshots/monster-hunter-stories-3-twisted-reflection-1.jpg",
+      "/images/screenshots/monster-hunter-stories-3-twisted-reflection-2.jpg",
+      "/images/screenshots/monster-hunter-stories-3-twisted-reflection-3.jpg",
+      "/images/screenshots/monster-hunter-stories-3-twisted-reflection-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 87,
@@ -39023,7 +39082,13 @@
       "Third Person",
       "Partial Controller Support"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/greedfall-ii-the-dying-world-0.jpg",
+      "/images/screenshots/greedfall-ii-the-dying-world-1.jpg",
+      "/images/screenshots/greedfall-ii-the-dying-world-2.jpg",
+      "/images/screenshots/greedfall-ii-the-dying-world-3.jpg",
+      "/images/screenshots/greedfall-ii-the-dying-world-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 72,
@@ -39082,7 +39147,13 @@
       "playstation"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/fatal-frame-ii-crimson-butterfly-remake-0.jpg",
+      "/images/screenshots/fatal-frame-ii-crimson-butterfly-remake-1.jpg",
+      "/images/screenshots/fatal-frame-ii-crimson-butterfly-remake-2.jpg",
+      "/images/screenshots/fatal-frame-ii-crimson-butterfly-remake-3.jpg",
+      "/images/screenshots/fatal-frame-ii-crimson-butterfly-remake-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 82,
@@ -39146,7 +39217,13 @@
       "Mutliplayer",
       "multiplayer-only"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/marathon-2-0.jpg",
+      "/images/screenshots/marathon-2-1.jpg",
+      "/images/screenshots/marathon-2-2.jpg",
+      "/images/screenshots/marathon-2-3.jpg",
+      "/images/screenshots/marathon-2-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 56,
@@ -39326,7 +39403,13 @@
       "action ",
       "adventure "
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/legacy-of-kain-defiance-remastered-0.jpg",
+      "/images/screenshots/legacy-of-kain-defiance-remastered-1.jpg",
+      "/images/screenshots/legacy-of-kain-defiance-remastered-2.jpg",
+      "/images/screenshots/legacy-of-kain-defiance-remastered-3.jpg",
+      "/images/screenshots/legacy-of-kain-defiance-remastered-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 85,
@@ -39379,7 +39462,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/esoteric-ebb-0.jpg",
+      "/images/screenshots/esoteric-ebb-1.jpg",
+      "/images/screenshots/esoteric-ebb-2.jpg",
+      "/images/screenshots/esoteric-ebb-3.jpg",
+      "/images/screenshots/esoteric-ebb-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 85,
@@ -39487,7 +39576,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/horripilant-0.jpg",
+      "/images/screenshots/horripilant-1.jpg",
+      "/images/screenshots/horripilant-2.jpg",
+      "/images/screenshots/horripilant-3.jpg",
+      "/images/screenshots/horripilant-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 73,
@@ -39555,7 +39650,13 @@
       "cooperative",
       "First-Person"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/kletka-0.jpg",
+      "/images/screenshots/kletka-1.jpg",
+      "/images/screenshots/kletka-2.jpg",
+      "/images/screenshots/kletka-3.jpg",
+      "/images/screenshots/kletka-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 77,
@@ -39612,7 +39713,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/styx-blades-of-greed-0.jpg",
+      "/images/screenshots/styx-blades-of-greed-1.jpg",
+      "/images/screenshots/styx-blades-of-greed-2.jpg",
+      "/images/screenshots/styx-blades-of-greed-3.jpg",
+      "/images/screenshots/styx-blades-of-greed-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 77,
@@ -39667,7 +39774,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/high-on-life-2-0.jpg",
+      "/images/screenshots/high-on-life-2-1.jpg",
+      "/images/screenshots/high-on-life-2-2.jpg",
+      "/images/screenshots/high-on-life-2-3.jpg",
+      "/images/screenshots/high-on-life-2-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 66,
@@ -39722,7 +39835,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/reanimal-0.jpg",
+      "/images/screenshots/reanimal-1.jpg",
+      "/images/screenshots/reanimal-2.jpg",
+      "/images/screenshots/reanimal-3.jpg",
+      "/images/screenshots/reanimal-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 85,
@@ -39779,7 +39898,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/romeo-is-a-dead-man-0.jpg",
+      "/images/screenshots/romeo-is-a-dead-man-1.jpg",
+      "/images/screenshots/romeo-is-a-dead-man-2.jpg",
+      "/images/screenshots/romeo-is-a-dead-man-3.jpg",
+      "/images/screenshots/romeo-is-a-dead-man-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 63,
@@ -39838,7 +39963,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/crisol-theater-of-idols-0.jpg",
+      "/images/screenshots/crisol-theater-of-idols-1.jpg",
+      "/images/screenshots/crisol-theater-of-idols-2.jpg",
+      "/images/screenshots/crisol-theater-of-idols-3.jpg",
+      "/images/screenshots/crisol-theater-of-idols-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 61,
@@ -39891,7 +40022,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/mewgenics-0.jpg",
+      "/images/screenshots/mewgenics-1.jpg",
+      "/images/screenshots/mewgenics-2.jpg",
+      "/images/screenshots/mewgenics-3.jpg",
+      "/images/screenshots/mewgenics-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 88,
@@ -39945,7 +40082,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/nioh-3-0.jpg",
+      "/images/screenshots/nioh-3-1.jpg",
+      "/images/screenshots/nioh-3-2.jpg",
+      "/images/screenshots/nioh-3-3.jpg",
+      "/images/screenshots/nioh-3-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 80,
@@ -40002,7 +40145,13 @@
       "Cozy",
       "cooking"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/creature-kitchen-0.jpg",
+      "/images/screenshots/creature-kitchen-1.jpg",
+      "/images/screenshots/creature-kitchen-2.jpg",
+      "/images/screenshots/creature-kitchen-3.jpg",
+      "/images/screenshots/creature-kitchen-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 83,
@@ -40061,7 +40210,13 @@
     "tagsJson": [
       "half sword"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/half-sword-0.jpg",
+      "/images/screenshots/half-sword-1.jpg",
+      "/images/screenshots/half-sword-2.jpg",
+      "/images/screenshots/half-sword-3.jpg",
+      "/images/screenshots/half-sword-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 97,
@@ -40121,7 +40276,13 @@
       "stone",
       "cairn"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/cairn-0.jpg",
+      "/images/screenshots/cairn-1.jpg",
+      "/images/screenshots/cairn-2.jpg",
+      "/images/screenshots/cairn-3.jpg",
+      "/images/screenshots/cairn-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 83,
@@ -40177,7 +40338,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/arknights-endfield-0.jpg",
+      "/images/screenshots/arknights-endfield-1.jpg",
+      "/images/screenshots/arknights-endfield-2.jpg",
+      "/images/screenshots/arknights-endfield-3.jpg",
+      "/images/screenshots/arknights-endfield-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 70,
@@ -40232,7 +40399,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/mio-memories-in-orbit-0.jpg",
+      "/images/screenshots/mio-memories-in-orbit-1.jpg",
+      "/images/screenshots/mio-memories-in-orbit-2.jpg",
+      "/images/screenshots/mio-memories-in-orbit-3.jpg",
+      "/images/screenshots/mio-memories-in-orbit-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 68,
@@ -40285,7 +40458,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/quarantine-zone-the-last-check-0.jpg",
+      "/images/screenshots/quarantine-zone-the-last-check-1.jpg",
+      "/images/screenshots/quarantine-zone-the-last-check-2.jpg",
+      "/images/screenshots/quarantine-zone-the-last-check-3.jpg",
+      "/images/screenshots/quarantine-zone-the-last-check-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 70,
@@ -40340,7 +40519,13 @@
     "tagsJson": [
       "Aventure"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/pathologic-3-0.jpg",
+      "/images/screenshots/pathologic-3-1.jpg",
+      "/images/screenshots/pathologic-3-2.jpg",
+      "/images/screenshots/pathologic-3-3.jpg",
+      "/images/screenshots/pathologic-3-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 81,
@@ -40395,7 +40580,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/terminator-2d-no-fate-0.jpg",
+      "/images/screenshots/terminator-2d-no-fate-1.jpg",
+      "/images/screenshots/terminator-2d-no-fate-2.jpg",
+      "/images/screenshots/terminator-2d-no-fate-3.jpg",
+      "/images/screenshots/terminator-2d-no-fate-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 79,

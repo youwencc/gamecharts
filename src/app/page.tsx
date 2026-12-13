@@ -1,5 +1,5 @@
 import React from "react";
-import { canonicalPath } from "@/lib/canonical";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import Link from "next/link";
 import { getHomePageData } from "@/lib/queries";
 import { getServerLocale } from "@/lib/i18n-server";
@@ -31,16 +31,28 @@ export const metadata: Metadata = (() => {
   const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
   return isEn
     ? {
-        title: "Global Game Charts Top 100 · New Releases 100 · Price Tracker | gamecharts",
+        title: {
+          absolute:
+            "Global Game Charts Top 100 (Recalculated Mondays) · Price Tracker | gamecharts",
+        },
         description:
-          "Global video game rankings built on RAWG, Metacritic and Steam data: Top 100 overall, New Releases 100 (rolling 12 months), daily multi-store all-time-low price comparison and head-to-head game comparison tools. Ranking criteria are published in full.",
-        alternates: { canonical: canonicalPath("/") },
+          "600+ PC/PS5/Xbox/Switch 2 games ranked and price-tracked: Top 100 recalculated every Monday with published criteria, New Releases 100, live Steam charts and daily all-time-low comparison across 6 stores.",
+        alternates: {
+          canonical: canonicalPath("/"),
+          languages: languageAlternates("/"),
+        },
       }
     : {
-        title: "全球游戏排行榜 Top 100 · 新游100 · 今日史低比价 | gamecharts",
+        title: {
+          absolute:
+            "全球游戏排行榜 Top 100（每周一重算）· 今日史低比价 | gamecharts",
+        },
         description:
-          "聚合 RAWG、Metacritic 与 Steam 数据的全球游戏排行榜：Top 100 总榜、近 90 天新游黑马榜、每日多商店史低比价与游戏对比工具，排序口径全程公开。",
-        alternates: { canonical: canonicalPath("/") },
+          "收录 600+ 款 PC/PS5/Xbox/Switch 2 游戏的排行榜与史低索引：Top 100 每周一重算、口径公开可复核，每日同步 6 家商店历史低价。",
+        alternates: {
+          canonical: canonicalPath("/"),
+          languages: languageAlternates("/"),
+        },
       };
 })();
 import { HeroTop10Carousel } from "@/components/HeroTop10Carousel";

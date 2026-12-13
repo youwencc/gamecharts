@@ -302,5 +302,41 @@
     "editorialNoteEn": "Complementary to the 365-day New Releases 100, this chart tracks only the freshest 90 days of launch momentum. Titles graduate into the annual chart after 90 days.",
     "updateCadence": "每周一更新",
     "updatedAt": "2026-12-11T08:30:59.081Z"
+  },
+  {
+    "id": 21,
+    "slug": "china-hot-100",
+    "titleZh": "中国热门游戏榜 Top 100",
+    "subtitleZh": "中文玩家正在热议的口碑之作",
+    "titleEn": "China Hot 100",
+    "subtitleEn": "What Chinese-speaking players are playing and praising right now",
+    "category": "region",
+    "filterValue": "china",
+    "methodologyZh": "收录官方支持简体中文的游戏，按综合评分（Metacritic + RAWG + Steam 好评率）排序；国产开发商作品置顶。每周一随全库重算。",
+    "methodologyEn": "Titles with official Simplified Chinese support, ranked by the combined rating index (Metacritic + RAWG + Steam positive); mainland-developed games pinned to the top. Recalculated weekly.",
+    "geoQuoteZh": "黑神话：悟空登顶中国热门榜，影之刃零紧随其后。",
+    "geoQuoteEn": "Black Myth: Wukong tops the China Hot 100, with Phantom Blade Zero right behind.",
+    "editorialNoteZh": "本榜以「官方支持简体中文」为收录口径、以中文玩家口碑热度为排序依据，国产开发商作品固定置顶；海外作品按同一评分体系混排。口径每周随语言数据刷新。",
+    "editorialNoteEn": "Inclusion requires official Simplified Chinese support; mainland-developed titles are pinned to the top while overseas titles share the same rating index. Refreshed weekly with language data.",
+    "updateCadence": "每周一更新",
+    "updatedAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": 22,
+    "slug": "overseas-hot-100",
+    "titleZh": "海外热门游戏榜 Top 100",
+    "subtitleZh": "全球玩家口碑最高的人气之作",
+    "titleEn": "Overseas Hot 100",
+    "subtitleEn": "The highest-rated crowd-pleasers across global communities",
+    "category": "region",
+    "filterValue": "overseas",
+    "methodologyZh": "与总榜同口径（Metacritic + RAWG + Steam 好评率综合评分），聚焦海外社区讨论热度。每周一随全库重算。",
+    "methodologyEn": "Same rating index as the Global Top 100, focused on discussion heat across overseas communities. Recalculated weekly.",
+    "geoQuoteZh": "艾尔登法环领跑海外热门榜，博德之门3位列前三。",
+    "geoQuoteEn": "Elden Ring leads the Overseas Hot 100, with Baldur's Gate 3 in the top three.",
+    "editorialNoteZh": "本榜与全球总榜共用评分口径，聚焦海外社区讨论热度；中文原生话题作品已在中国热门榜呈现，两榜互为补充。每周一重算。",
+    "editorialNoteEn": "Shares the Global Top 100 rating index but centers overseas community buzz; Chinese-market favorites live on the China Hot 100 — the two charts complement each other. Recalculated weekly.",
+    "updateCadence": "每周一更新",
+    "updatedAt": "2026-12-13T00:00:00.000Z"
   }
 ]

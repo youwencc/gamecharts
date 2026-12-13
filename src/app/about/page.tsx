@@ -1,17 +1,31 @@
 import React from "react";
-import { canonicalPath } from "@/lib/canonical";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getServerLocale } from "@/lib/i18n-server";
 import { DATA_SNAPSHOT_DATE } from "@/lib/constants";
 import { Database, Scale, ShieldCheck, Sparkles } from "lucide-react";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalPath("/about") },
-  title: "关于与口径说明 | About & Methodology",
-  description:
-    "gamecharts.cc 榜单排序算法、New 100 黑马公式、多源数据管线及联盟链接披露。",
-};
+export const metadata: Metadata = (() => {
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  return isEn
+    ? {
+        title: "About & Methodology",
+        description: "How gamecharts.cc ranks games: Top 100 formula, New 100 breakout boost, data pipeline (RAWG, Metacritic, Steam) and affiliate link disclosure.",
+        alternates: {
+          canonical: canonicalPath("/about"),
+          languages: languageAlternates("/about"),
+        },
+      }
+    : {
+        title: "关于与口径说明",
+        description: "gamecharts.cc 榜单排序算法、New 100 黑马公式、多源数据管线及联盟链接披露。",
+        alternates: {
+          canonical: canonicalPath("/about"),
+          languages: languageAlternates("/about"),
+        },
+      };
+})();
 
 export default async function AboutPage() {
   const locale = await getServerLocale();

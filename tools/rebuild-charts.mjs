@@ -7,6 +7,7 @@ const DRY = process.argv.includes("--dry-run");
 const games = JSON.parse(readFileSync("src/data/games.json", "utf8"));
 const charts = JSON.parse(readFileSync("src/data/charts.json", "utf8"));
 const entries = JSON.parse(readFileSync("src/data/chart_entries.json", "utf8"));
+const zhSet = new Set(JSON.parse(readFileSync("src/data/zh-supported.json", "utf8")));
 
 const norm = (v, lo, hi) => Math.max(0, Math.min(1, (v - lo) / (hi - lo)));
 const score = (g) => {
@@ -38,7 +39,15 @@ const latest = games
   .sort((a, b) => b.s - a.s)
   .slice(0, 100);
 
-console.log(`pool: ${games.length} games | top100 candidates: ${top100.length} | new100 candidates: ${news.length}`);
+// china-hot-100: official Simplified Chinese support, mainland-developed pinned to top
+const isCnDev = (g) => /Game Science|S-GAME|灵游坊/i.test(g.developer || "");
+const zhRanked = ranked.filter((x) => zhSet.has(x.g.slug));
+const chinaHot = [...zhRanked.filter((x) => isCnDev(x.g)), ...zhRanked.filter((x) => !isCnDev(x.g))].slice(0, 100);
+
+// overseas-hot-100: complement of china-hot-100 (same rating index, no zh-supported overlap)
+const overseasHot = ranked.filter((x) => !zhSet.has(x.g.slug)).slice(0, 100);
+
+console.log(`pool: ${games.length} games | top100: ${top100.length} | new100: ${news.length} | china: ${chinaHot.length} | overseas: ${overseasHot.length}`);
 
 function syncChart(slug, list) {
   const chart = charts.find((c) => c.slug === slug);
@@ -84,6 +93,8 @@ if (!DRY) {
   syncChart("top-100", top100);
   syncChart("new-100", news);
   syncChart("latest-90", latest);
+  syncChart("china-hot-100", chinaHot);
+  syncChart("overseas-hot-100", overseasHot);
   for (const y of yearCharts) syncChart(y, byYear(y));
   for (const gslug of genreCharts) syncChart(`genre-${gslug}`, byGenre(gslug));
   for (const pslug of platformCharts) syncChart(`platform-${pslug}`, byPlatform(pslug));
@@ -96,4 +107,6 @@ if (!DRY) {
   for (const pslug of platformCharts) console.log(`  platform-${pslug}: ${byPlatform(pslug).length} candidates`);
   console.log("top5:", top100.slice(0, 5).map((x) => `${x.g.titleEn}(${x.s.toFixed(3)})`).join(" | "));
   console.log("new5:", news.slice(0, 5).map((x) => `${x.g.titleEn}(${x.s.toFixed(3)})`).join(" | "));
+  console.log("china5:", chinaHot.slice(0, 5).map((x) => `${x.g.titleEn}(${x.s.toFixed(3)})`).join(" | "));
+  console.log("overseas5:", overseasHot.slice(0, 5).map((x) => `${x.g.titleEn}(${x.s.toFixed(3)})`).join(" | "));
 }

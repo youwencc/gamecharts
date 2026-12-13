@@ -1,5 +1,5 @@
 import React from "react";
-import { canonicalPath } from "@/lib/canonical";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -43,6 +43,7 @@ export function generateStaticParams() {
   return getAllGamesWithBestDeal().map((g) => ({ slug: g.slug }));
 }
 import { buildVideoGameJsonLd } from "@/lib/schema-org";
+import { getReviewCount, starValue } from "@/data/steam-review-counts";
 import {
   formatGrowth,
   formatPrice,
@@ -55,9 +56,10 @@ import {
 } from "@/lib/constants";
 import {
   RADAR_LABELS_LOC,
-  chartTitleLoc,
-  formatCcuExactLoc,
-  formatPriceLoc,
+    chartTitleLoc,
+    formatCcuExactLoc,
+    formatCcuLoc,
+    formatPriceLoc,
   gameAltTitleLoc,
   gameConsLoc,
   gameGenresLoc,
@@ -102,24 +104,32 @@ export async function generateMetadata({
   const detail = await getGameDetailBySlug(slug);
   if (!detail) return { title: "Game Not Found" };
   const { game, bestDeal } = detail;
-  const priceSnippet = bestDeal ? `，当前最低 ${formatPrice(bestDeal.currentPrice)}` : "";
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  const priceZh = bestDeal ? `，史低 ${formatPrice(bestDeal.currentPrice)}` : "";
+  const priceEn = bestDeal ? ` · Low ${formatPrice(bestDeal.currentPrice)}` : "";
   return {
-    title: `${game.titleZh}（${game.titleEn}）评分与史低价格 | gamecharts`,
-    description: `${game.titleZh}好玩吗？Metacritic ${game.metacritic} / RAWG ${game.rawgRating.toFixed(
-      2
-    )} / Steam 好评率 ${game.steamPositivePct}%${priceSnippet}。整理它的评分解读、配置要求与多商店比价，帮你判断是否值得入手。`,
+    title: isEn
+      ? `${game.titleEn} Review Scores MC${game.metacritic} · Steam ${game.steamPositivePct}% · Price Tracker${priceEn}`
+      : `${game.titleZh} 评分 MC${game.metacritic} · Steam 好评 ${game.steamPositivePct}%${priceZh}`,
+    description: isEn
+      ? `Is ${game.titleEn} worth it? Metacritic ${game.metacritic}, ${game.steamPositivePct}% positive Steam reviews, all-time low ${bestDeal ? formatPrice(bestDeal.currentPrice) : "not tracked"}. Scores, specs and multi-store price comparison on gamecharts.`
+      : `${game.titleZh}（${game.titleEn}）好玩吗？Metacritic ${game.metacritic} / Steam 好评率 ${game.steamPositivePct}%${priceZh}。评分解读、配置要求与多商店史低比价，帮你判断是否值得入手。`,
     keywords: [
-      `${game.titleZh} 评分`,
-      `${game.titleZh} 值得买吗`,
-      `${game.titleZh} 史低`,
-      `${game.titleZh} 配置要求`,
+      `${isEn ? game.titleEn : game.titleZh} review`,
+      `${isEn ? game.titleEn : game.titleZh} worth it`,
+      `${isEn ? game.titleEn : game.titleZh} all-time low`,
       game.titleEn,
       game.developer,
       ...game.genresZhJson.slice(0, 3),
     ],
-    alternates: { canonical: canonicalPath(`/games/${slug}`) },
+    alternates: {
+      canonical: canonicalPath(`/games/${slug}`),
+      languages: languageAlternates(`/games/${slug}`),
+    },
     openGraph: {
-      title: `${game.titleZh} — ${game.titleEn} | 全球游戏排行榜 gamecharts`,
+      title: isEn
+        ? `${game.titleEn} — Scores & Price Tracker | gamecharts`
+        : `${game.titleZh} — ${game.titleEn} | 全球游戏排行榜 gamecharts`,
       description: game.editorialVerdict,
       images: [game.coverImage],
     },
@@ -261,8 +271,36 @@ export default async function GameDetailPage({
                     <span className="ml-2 text-lg font-bold text-slate-500 sm:text-xl">{altTitle}</span>
                   ) : null}
                 </h1>
-                  <p className="mt-0.5 text-sm font-medium text-slate-500">
-                    {isEn ? "Ratings, PC specs & all-time low price" : "评分 · 配置要求 · 史低价格"}
+                  <p className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-medium text-slate-500">
+                    <span
+                      className="relative inline-block whitespace-nowrap text-[15px] leading-none"
+                      aria-hidden
+                    >
+                      <span className="text-slate-300">★★★★★</span>
+                      <span
+                        className="absolute inset-0 overflow-hidden text-amber-400"
+                        style={{ width: `${((starValue(game) ?? 0) / 5) * 100}%` }}
+                      >
+                        ★★★★★
+                      </span>
+                    </span>
+                    <span className="font-semibold text-slate-700 tabular-nums">
+                      {game.rawgRating.toFixed(2)}
+                    </span>
+                    {(() => {
+                      const rc = getReviewCount(game);
+                      return rc ? (
+                        <span className="text-xs text-slate-500">
+                          {isEn
+                            ? `${formatCcuLoc(rc.total, "en")} Steam reviews`
+                            : `${formatCcuLoc(rc.total, "zh")} 条 Steam 评价`}
+                        </span>
+                      ) : (
+                        <span className="text-xs text-slate-500">
+                          {isEn ? "Ratings, PC specs & all-time low price" : "评分 · 配置要求 · 史低价格"}
+                        </span>
+                      );
+                    })()}
                   </p>
 
                 <div className="mt-4 grid grid-cols-3 gap-3 sm:max-w-lg">

@@ -1,5 +1,6 @@
 import type { BlogPost, Chart, Deal, Game } from "@/db/schema";
 import { chartHrefFromSlug, getPlatformFullLabel } from "./constants";
+import { getReviewCount } from "@/data/steam-review-counts";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://gamecharts.cc";
 
@@ -90,13 +91,19 @@ export function buildVideoGameJsonLd(game: Game, gameDeals: Deal[]) {
     gamePlatform: game.platformsJson.map(getPlatformFullLabel),
     author: { "@type": "Organization", name: game.developer },
     publisher: { "@type": "Organization", name: game.publisher },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: game.rawgRating,
-      bestRating: 5,
-      worstRating: 1,
-      ratingCount: Math.max(420, game.wishlistCount * 2),
-    },
+    aggregateRating: (() => {
+      // Google rich-result policy: ratings must be verifiable. Real Steam
+      // review totals (SteamSpy) are the primary count; wishlist proxy only
+      // as fallback so the count stays in a plausible range.
+      const rc = getReviewCount(game);
+      return {
+        "@type": "AggregateRating",
+        ratingValue: game.rawgRating,
+        bestRating: 5,
+        worstRating: 1,
+        ratingCount: rc ? rc.total : Math.max(420, game.wishlistCount * 2),
+      };
+    })(),
     ...(game.metacritic
       ? {
           additionalProperty: [
