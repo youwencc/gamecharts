@@ -8890,5 +8890,23 @@
     "clickCount": 0,
     "expiresAt": "",
     "updatedAt": "2026-12-12T10:45:40.530Z"
+  },
+  {
+    "id": 495,
+    "gameId": 131,
+    "storeSlug": "steam",
+    "storeName": "Steam",
+    "currency": "CNY",
+    "originalPrice": 432,
+    "currentPrice": 432,
+    "discountPct": 0,
+    "isHistoricalLow": false,
+    "historicalLowPrice": 432,
+    "regionNote": "国际区参考价（USD 折算）",
+    "drm": "Steam",
+    "affiliateUrl": "https://store.steampowered.com/search/?term=Persona%205",
+    "clickCount": 0,
+    "expiresAt": "",
+    "updatedAt": "2026-12-13T03:35:37.316Z"
   }
 ]
