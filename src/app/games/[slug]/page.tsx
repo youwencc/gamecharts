@@ -275,7 +275,7 @@ export default async function GameDetailPage({
                   </div>
                   <div className="rounded-xl border border-slate-200 bg-slate-50/80 p-3 tabular-nums">
                     <div className="text-[11px] font-semibold text-slate-500">
-                      {isEn ? "RAWG Score" : "RAWG 社区"}
+                      {isEn ? "Game Score" : "游戏评分"}
                     </div>
                     <div className="mt-0.5 text-2xl font-extrabold text-indigo-700">
                       {game.rawgRating.toFixed(2)}
