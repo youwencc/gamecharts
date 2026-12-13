@@ -45,10 +45,10 @@ export const metadata: Metadata = (() => {
     : {
         title: {
           absolute:
-            "全球游戏排行榜 Top 100（每周一重算）· 今日史低比价 | gamecharts",
+            "全球游戏排行榜与Steam史低比价 | Top100·新游推荐·游戏评分 | gamecharts",
         },
         description:
-          "收录 600+ 款 PC/PS5/Xbox/Switch 2 游戏的排行榜与史低索引：Top 100 每周一重算、口径公开可复核，每日同步 6 家商店历史低价。",
+          "覆盖 600+ 款 PC/PS5/Xbox/Switch 游戏的排行榜与价格追踪：全球 Top 100 每周一重算，新游榜聚焦 90 天黑马，每日同步 Steam 等 6 家商店历史低价，一眼看出该不该入手。",
         alternates: {
           canonical: canonicalPath("/"),
           languages: languageAlternates("/"),
