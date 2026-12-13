@@ -6839,7 +6839,12 @@
     },
     "wishlistCount": 25,
     "createdAt": "2026-12-10T19:32:56.298Z",
-    "updatedAt": "2026-12-10T19:32:56.298Z"
+    "updatedAt": "2026-12-10T19:32:56.298Z",
+    "screenshotsJson": [
+      "/images/screenshots/ssx-2000-rawg0.jpg",
+      "/images/screenshots/ssx-2000-rawg1.jpg",
+      "/images/screenshots/ssx-2000-rawg2.jpg"
+    ]
   },
   {
     "id": 103,
@@ -9054,7 +9059,14 @@
     },
     "wishlistCount": 8,
     "createdAt": "2026-12-10T19:32:56.298Z",
-    "updatedAt": "2026-12-10T19:32:56.298Z"
+    "updatedAt": "2026-12-10T19:32:56.298Z",
+    "screenshotsJson": [
+      "/images/screenshots/soul-caliber-2-rawg0.jpg",
+      "/images/screenshots/soul-caliber-2-rawg1.jpg",
+      "/images/screenshots/soul-caliber-2-rawg2.jpg",
+      "/images/screenshots/soul-caliber-2-rawg3.jpg",
+      "/images/screenshots/soul-caliber-2-rawg4.jpg"
+    ]
   },
   {
     "id": 136,
@@ -35351,10 +35363,10 @@
       "Gay"
     ],
     "screenshotsJson": [
-      "/images/screenshots/grand-theft-auto-iv-complete-edition-2189842.jpg",
-      "/images/screenshots/grand-theft-auto-iv-complete-edition-2189843.jpg",
-      "/images/screenshots/grand-theft-auto-iv-complete-edition-2189844.jpg",
-      "/images/screenshots/grand-theft-auto-iv-complete-edition-2189845.jpg"
+      "/images/screenshots/grand-theft-auto-iv-complete-edition-0.jpg",
+      "/images/screenshots/grand-theft-auto-iv-complete-edition-2.jpg",
+      "/images/screenshots/grand-theft-auto-iv-complete-edition-3.jpg",
+      "/images/screenshots/grand-theft-auto-iv-complete-edition-4.jpg"
     ],
     "playtimeHours": 30,
     "scoresRadarJson": {
@@ -35416,10 +35428,10 @@
       "zelda"
     ],
     "screenshotsJson": [
-      "/images/screenshots/the-legend-of-zelda-collectors-edition-2536894.jpg",
-      "/images/screenshots/the-legend-of-zelda-collectors-edition-3290865.jpg",
-      "/images/screenshots/the-legend-of-zelda-collectors-edition-3290866.jpg",
-      "/images/screenshots/the-legend-of-zelda-collectors-edition-3290867.jpg"
+      "/images/screenshots/the-legend-of-zelda-collectors-edition-1.jpg",
+      "/images/screenshots/the-legend-of-zelda-collectors-edition-2.jpg",
+      "/images/screenshots/the-legend-of-zelda-collectors-edition-3.jpg",
+      "/images/screenshots/the-legend-of-zelda-collectors-edition-4.jpg"
     ],
     "playtimeHours": 30,
     "scoresRadarJson": {
@@ -36541,7 +36553,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/mafia-the-old-country-man-of-honor-0.jpg",
+      "/images/screenshots/mafia-the-old-country-man-of-honor-1.jpg",
+      "/images/screenshots/mafia-the-old-country-man-of-honor-2.jpg",
+      "/images/screenshots/mafia-the-old-country-man-of-honor-3.jpg",
+      "/images/screenshots/mafia-the-old-country-man-of-honor-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 69,
@@ -37213,7 +37231,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/assassins-creed-back-flag-resynced-0.jpg",
+      "/images/screenshots/assassins-creed-back-flag-resynced-1.jpg",
+      "/images/screenshots/assassins-creed-back-flag-resynced-2.jpg",
+      "/images/screenshots/assassins-creed-back-flag-resynced-3.jpg",
+      "/images/screenshots/assassins-creed-back-flag-resynced-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 81,
@@ -37593,7 +37617,13 @@
       "disco",
       "stress"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/zero-parades-for-dead-spies-0.jpg",
+      "/images/screenshots/zero-parades-for-dead-spies-1.jpg",
+      "/images/screenshots/zero-parades-for-dead-spies-2.jpg",
+      "/images/screenshots/zero-parades-for-dead-spies-3.jpg",
+      "/images/screenshots/zero-parades-for-dead-spies-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 88,
@@ -37897,7 +37927,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/mixtape-2025-0.jpg",
+      "/images/screenshots/mixtape-2025-1.jpg",
+      "/images/screenshots/mixtape-2025-2.jpg",
+      "/images/screenshots/mixtape-2025-3.jpg",
+      "/images/screenshots/mixtape-2025-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 71,
@@ -38204,7 +38240,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/heroes-of-might-magic-olden-era-0.jpg",
+      "/images/screenshots/heroes-of-might-magic-olden-era-1.jpg",
+      "/images/screenshots/heroes-of-might-magic-olden-era-2.jpg",
+      "/images/screenshots/heroes-of-might-magic-olden-era-3.jpg",
+      "/images/screenshots/heroes-of-might-magic-olden-era-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 74,
@@ -38580,7 +38622,13 @@
       "boomer shooter",
       "action "
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/mouse-3-0.jpg",
+      "/images/screenshots/mouse-3-1.jpg",
+      "/images/screenshots/mouse-3-2.jpg",
+      "/images/screenshots/mouse-3-3.jpg",
+      "/images/screenshots/mouse-3-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 72,
@@ -39276,7 +39324,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/pokemon-pokopia-rawg0.jpg",
+      "/images/screenshots/pokemon-pokopia-rawg1.jpg",
+      "/images/screenshots/pokemon-pokopia-rawg2.jpg",
+      "/images/screenshots/pokemon-pokopia-rawg3.jpg",
+      "/images/screenshots/pokemon-pokopia-rawg4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 90,
@@ -39342,7 +39396,13 @@
       "adventure ",
       "hand drawn"
     ],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/planet-of-lana-2-children-of-the-leaf-0.jpg",
+      "/images/screenshots/planet-of-lana-2-children-of-the-leaf-1.jpg",
+      "/images/screenshots/planet-of-lana-2-children-of-the-leaf-2.jpg",
+      "/images/screenshots/planet-of-lana-2-children-of-the-leaf-3.jpg",
+      "/images/screenshots/planet-of-lana-2-children-of-the-leaf-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 82,
@@ -39523,7 +39583,13 @@
       "pc"
     ],
     "tagsJson": [],
-    "screenshotsJson": [],
+    "screenshotsJson": [
+      "/images/screenshots/resident-evil-9-requiem-0.jpg",
+      "/images/screenshots/resident-evil-9-requiem-1.jpg",
+      "/images/screenshots/resident-evil-9-requiem-2.jpg",
+      "/images/screenshots/resident-evil-9-requiem-3.jpg",
+      "/images/screenshots/resident-evil-9-requiem-4.jpg"
+    ],
     "playtimeHours": 30,
     "scoresRadarJson": {
       "gameplay": 89,
