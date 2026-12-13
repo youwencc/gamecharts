@@ -220,11 +220,13 @@ export default async function GameDetailPage({
           <div className="grid grid-cols-1 lg:grid-cols-12">
               <div className="relative aspect-[16/9] lg:col-span-5 lg:aspect-auto bg-slate-100">
                 <img
-                src={game.coverImage}
+                  src={game.coverImage}
                   alt={title}
+                  fetchPriority="high"
+                  decoding="async"
                   style={{ objectPosition: game.coverPosition }}
                   className="h-full max-h-[420px] w-full object-cover"
-              />
+                />
               <div className="absolute left-3.5 top-3.5 flex flex-wrap items-center gap-1.5">
                 {game.isNewRelease && (
                   <Link href="/charts/new-100" className="rounded-lg bg-indigo-600 px-2.5 py-1 text-xs font-bold text-white shadow">

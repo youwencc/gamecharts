@@ -70,7 +70,7 @@ export function HeroTop10Carousel({ entries }: { entries: ChartEntryWithGame[] }
         ref={scrollRef}
         className="no-scrollbar flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 pt-0.5 scroll-smooth"
       >
-        {entries.map((entry) => {
+        {entries.map((entry, ei) => {
           const { game, bestDeal } = entry;
           const title = gameTitleLoc(game, locale);
           const rankTone =
@@ -91,6 +91,8 @@ export function HeroTop10Carousel({ entries }: { entries: ChartEntryWithGame[] }
                 <img
                   src={game.coverImage}
                   alt={title}
+                  loading={ei === 0 ? "eager" : "lazy"}
+                  fetchPriority={ei === 0 ? "high" : undefined}
                   style={{ objectPosition: game.coverPosition }}
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.04]"
                 />

@@ -249,7 +249,7 @@ export function GameCatalogClient({
         </div>
       ) : (
         <div id="games-grid" className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {pageGames.map((game) => {
+          {pageGames.map((game, gi) => {
             const title = gameTitleLoc(game, locale);
             return (
               <article
@@ -263,7 +263,8 @@ export function GameCatalogClient({
                   <img
                     src={game.coverImage}
                     alt={title}
-                    loading="lazy"
+                    loading={gi === 0 ? "eager" : "lazy"}
+                    fetchPriority={gi === 0 ? "high" : undefined}
                     decoding="async"
                     style={{ objectPosition: game.coverPosition }}
                     className="h-full w-full object-cover transition duration-300 group-hover:scale-105"

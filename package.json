@@ -11,6 +11,12 @@
     "expand-catalog": "node tools/expand-catalog.mjs",
     "admin": "node tools/admin.mjs"
   },
+  "browserslist": [
+    "chrome >= 87",
+    "edge >= 88",
+    "firefox >= 78",
+    "safari >= 14"
+  ],
   "dependencies": {
     "@types/bcryptjs": "^2.4.6",
     "bcryptjs": "^3.0.3",
