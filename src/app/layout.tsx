@@ -82,9 +82,10 @@ function rootMetadata(): Metadata {
     // Non-standard meta tags (name + arbitrary attribute) go through `other`.
     // Impact.com affiliate verification requires value=, not content=.
     other: {
-      "impact-site-verification": "6c325268-1a71-4d64-b155-434cffa7c33e",
-      "baidu-site-verification": "codeva-hNdoZnLLnF",
-    },
+        "impact-site-verification": "6c325268-1a71-4d64-b155-434cffa7c33e",
+        "baidu-site-verification": "codeva-hNdoZnLLnF",
+        "google-adsense-account": "ca-pub-1680711339813464",
+      },
   };
 }
 
