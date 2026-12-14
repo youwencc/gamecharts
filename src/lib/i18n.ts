@@ -133,7 +133,41 @@ export function gameAltTitleLoc(
   game: Pick<Game, "titleZh" | "titleEn">,
   locale: Locale
 ): string {
-  return locale === "en" ? game.titleZh : game.titleEn;
+  const alt = locale === "en" ? game.titleZh : game.titleEn;
+  const title = locale === "en" ? game.titleEn : game.titleZh;
+  return alt !== title ? alt : "";
+}
+
+// 拼接显示名：中英不同名时「中文名 英文名」，同名只留一个（修复 Google 收录重复标题）
+export function gameDisplayTitleLoc(
+  game: Pick<Game, "titleZh" | "titleEn">,
+  locale: Locale
+): string {
+  const title = gameTitleLoc(game, locale);
+  const alt = gameAltTitleLoc(game, locale);
+  return alt ? `${title} ${alt}` : title;
+}
+
+// 平台类型词全列出：["pc","playstation"] → 「电脑/PS游戏」
+export function platformTypeLoc(platforms: string[], locale: Locale): string {
+  const zhMap: Record<string, string> = { pc: "电脑", playstation: "PS", xbox: "Xbox", switch: "Switch" };
+  const enMap: Record<string, string> = { pc: "PC", playstation: "PlayStation", xbox: "Xbox", switch: "Switch" };
+  const parts = platforms.map((p) => (locale === "en" ? enMap[p] ?? p : zhMap[p] ?? p));
+  const label = locale === "en" ? `${parts.join("/")} game` : `${parts.join("/")}游戏`;
+  return parts.length ? label : locale === "en" ? "game" : "游戏";
+}
+
+// 平台全名列表（描述用）：→ 「PC/Steam、PlayStation、Xbox、Switch」
+export function platformNamesLoc(platforms: string[], locale: Locale): string {
+  const zhMap: Record<string, string> = {
+    pc: "PC/Steam",
+    playstation: "PlayStation",
+    xbox: "Xbox",
+    switch: "Switch",
+  };
+  const parts = platforms.map((p) => zhMap[p] ?? p);
+  const joined = parts.join(locale === "en" ? ", " : "、");
+  return joined || (locale === "en" ? "PC" : "PC");
 }
 
 export function gameGenresLoc(
