@@ -62,12 +62,15 @@ import {
     formatPriceLoc,
   gameAltTitleLoc,
   gameConsLoc,
+  gameDisplayTitleLoc,
   gameGenresLoc,
   gameProsLoc,
   gameSummaryLoc,
   gameTitleLoc,
   gameVerdictLoc,
   genreShortLoc,
+  platformNamesLoc,
+  platformTypeLoc,
   regionNoteLoc,
 } from "@/lib/i18n";
 import { DealCtaButton } from "@/components/DealCtaButton";
@@ -101,19 +104,25 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const detail = await getGameDetailBySlug(slug);
+  const [locale, detail] = await Promise.all([
+    getServerLocale(),
+    getGameDetailBySlug(slug),
+  ]);
   if (!detail) return { title: "Game Not Found" };
   const { game, bestDeal } = detail;
   const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
-  const priceZh = bestDeal ? `，史低 ${formatPrice(bestDeal.currentPrice)}` : "";
-  const priceEn = bestDeal ? ` · Low ${formatPrice(bestDeal.currentPrice)}` : "";
+  const displayTitle = gameDisplayTitleLoc(game, locale);
+  const platformType = platformTypeLoc(game.platformsJson, locale);
+  const platformNames = platformNamesLoc(game.platformsJson, locale);
+  const genres = gameGenresLoc(game, locale).slice(0, 3).join("/");
+  const lowPrice = bestDeal ? formatPrice(bestDeal.currentPrice) : isEn ? "not tracked" : "暂未追踪";
   return {
     title: isEn
-      ? `${game.titleEn} Review Scores MC${game.metacritic} · Steam ${game.steamPositivePct}% · Price Tracker${priceEn}`
-      : `${game.titleZh} 评分 MC${game.metacritic} · Steam 好评 ${game.steamPositivePct}%${priceZh}`,
+      ? `${game.titleEn} Ratings & All-Time Low (${platformNames}) · MC${game.metacritic} / Steam ${game.steamPositivePct}%`
+      : `${displayTitle} ${platformType}评分与史低价格 · MC${game.metacritic} / Steam 好评 ${game.steamPositivePct}%`,
     description: isEn
-      ? `Is ${game.titleEn} worth it? Metacritic ${game.metacritic}, ${game.steamPositivePct}% positive Steam reviews, all-time low ${bestDeal ? formatPrice(bestDeal.currentPrice) : "not tracked"}. Scores, specs and multi-store price comparison on gamecharts.`
-      : `${game.titleZh}（${game.titleEn}）好玩吗？Metacritic ${game.metacritic} / Steam 好评率 ${game.steamPositivePct}%${priceZh}。评分解读、配置要求与多商店史低比价，帮你判断是否值得入手。`,
+      ? `${game.titleEn} — ${genres} game developed by ${game.developer}, available on ${platformNames}. Metacritic ${game.metacritic}, ${game.steamPositivePct}% positive Steam reviews, all-time low ${lowPrice}. Compare Metacritic / RAWG / Steam scores with system requirements and multi-store price tracking.`
+      : `${displayTitle}是${game.developer}开发的${genres}游戏，登陆${platformNames}。Metacritic ${game.metacritic} 分、Steam 好评率 ${game.steamPositivePct}%、历史最低${lowPrice}。本页对比 Metacritic / RAWG / Steam 三源评分，附配置要求与全商店价格追踪。`,
     keywords: [
       `${isEn ? game.titleEn : game.titleZh} review`,
       `${isEn ? game.titleEn : game.titleZh} worth it`,
@@ -128,8 +137,8 @@ export async function generateMetadata({
     },
     openGraph: {
       title: isEn
-        ? `${game.titleEn} — Scores & Price Tracker | gamecharts`
-        : `${game.titleZh} — ${game.titleEn} | 全球游戏排行榜 gamecharts`,
+        ? `${game.titleEn} (${platformNames}) Ratings & All-Time Low | gamecharts`
+        : `${displayTitle} ${platformType}评分与史低价格 | 全球游戏排行榜 gamecharts`,
       description: game.editorialVerdict,
       images: [game.coverImage],
     },
@@ -149,7 +158,7 @@ export default async function GameDetailPage({
   if (!detail) notFound();
 
   const isEn = locale === "en";
-  const { game, deals, bestDeal, standings, reviews, similarGames, specs } = detail;
+  const { game, deals, bestDeal, standings, reviews, similarGames, intro, specs } = detail;
   const title = gameTitleLoc(game, locale);
   const altTitle = gameAltTitleLoc(game, locale);
   const jsonLd = buildVideoGameJsonLd(game, deals);
@@ -435,12 +444,17 @@ export default async function GameDetailPage({
             <RankTrajectoryChart standings={standings} />
 
             <section className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-2xs">
-              <div className="flex items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-base font-bold text-slate-900">
                   {isEn
                     ? `${gameTitleLoc(game, locale)} — Editorial Overview & Verdict`
                     : `${gameTitleLoc(game, locale)}介绍与评测`}
                 </h2>
+                {intro && !isEn && (
+                  <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-500">
+                    基于 Steam 商店事实与站内追踪数据整理
+                  </span>
+                )}
               </div>
               <div className="mt-3 rounded-xl border border-indigo-100 bg-indigo-50/50 px-4 py-2.5 text-sm font-semibold text-indigo-950">
                 {isEn ? "Bottom line: " : "一句话点评："}
@@ -449,6 +463,28 @@ export default async function GameDetailPage({
               <p className="mt-3.5 text-sm leading-7 text-slate-700">
                 {gameSummaryLoc(game, locale)}
               </p>
+
+              {intro && !isEn && (
+                <div className="mt-5 border-t border-slate-100 pt-5">
+                  <div className="space-y-3 text-sm leading-7 text-slate-700">
+                    {intro.paragraphs.map((p, i) => (
+                      <p key={i}>{p}</p>
+                    ))}
+                  </div>
+                  {intro.facts.length > 0 && (
+                    <div className="mt-4 flex flex-wrap gap-2">
+                      {intro.facts.map((f) => (
+                        <span
+                          key={f}
+                          className="rounded-full border border-slate-200 bg-white px-2.5 py-1 text-xs text-slate-600"
+                        >
+                          {f}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
 
               <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div className="rounded-xl border border-emerald-200/70 bg-emerald-50/40 p-4">
@@ -728,6 +764,20 @@ export default async function GameDetailPage({
           </aside>
         </div>
 
+        <section className="mt-12 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-2xs">
+          <h2 className="text-lg font-extrabold text-slate-900">
+            {isEn ? `FAQ about ${title}` : `${title} 常见问题`}
+          </h2>
+          <div className="mt-4 space-y-4">
+            {faqItems.map((f) => (
+              <div key={f.q} className="rounded-xl border border-slate-100 bg-slate-50/60 p-4">
+                <h3 className="text-sm font-bold text-slate-800">{f.q}</h3>
+                <p className="mt-1.5 text-sm leading-6 text-slate-600">{f.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         <section className="mt-12">
           <div className="mb-4 flex items-center justify-between">
             <div>
@@ -782,20 +832,6 @@ export default async function GameDetailPage({
                   )}
                 </div>
               </Link>
-            ))}
-          </div>
-        </section>
-
-        <section className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-2xs">
-          <h2 className="text-lg font-extrabold text-slate-900">
-            {isEn ? `FAQ about ${title}` : `${title} 常见问题`}
-          </h2>
-          <div className="mt-4 space-y-4">
-            {faqItems.map((f) => (
-              <div key={f.q} className="rounded-xl border border-slate-100 bg-slate-50/60 p-4">
-                <h3 className="text-sm font-bold text-slate-800">{f.q}</h3>
-                <p className="mt-1.5 text-sm leading-6 text-slate-600">{f.a}</p>
-              </div>
             ))}
           </div>
         </section>
