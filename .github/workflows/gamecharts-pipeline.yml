@@ -28,6 +28,9 @@ on:
       batch:
         description: "Run multi-segment refill batch (years 2024/2025 + weak genres)"
         default: "0"
+      refreshExisting:
+        description: "OPT-IN: re-fetch RAWG data for EXISTING games (replaces their covers/screenshots). Off by default — scheduled runs never modify live games."
+        default: "0"
 
 concurrency:
   group: weekly-refresh
@@ -52,7 +55,8 @@ jobs:
       - name: Sync latest before working (avoid rebase conflicts later)
         run: git pull --rebase --autostash origin master
 
-      - name: Refresh RAWG data and covers
+      - name: Refresh RAWG data for existing games (manual opt-in only; scheduled runs skip — old covers/screenshots must never be replaced)
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.refreshExisting == '1'
         env:
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
         run: npm run refresh-data
@@ -108,11 +112,14 @@ jobs:
       - name: Backfill real covers (Steam library art)
         run: node tools/backfill-covers.mjs
 
-      - name: Commit data changes
+      - name: Image integrity guard (fail build if any referenced image is missing or any game row was lost)
+        run: node tools/verify-image-refs.mjs
+
+      - name: Commit data changes (append-only; deletions are never committed)
         run: |
           git config user.name "data-bot"
           git config user.email "bot@gamecharts.cc"
-          git add -A src/data public/images/covers public/images/screenshots
+          git add --no-all src/data public/images/covers public/images/screenshots
           git diff --cached --quiet || git commit -m "chore(data): weekly RAWG refresh"
           git pull --rebase origin master
           git push
