@@ -1,0 +1,42 @@
+name: Quick Publish (content-only, no data jobs)
+
+# Fast path for content updates (blog posts, editorial tweaks, static tweaks):
+# skips all data-collection jobs (reviews / screenshots / covers / charts /
+# prices) and goes straight to guard -> build -> deploy. ~8 minutes vs ~30.
+# Data-refresh stays in gamecharts-pipeline.yml (weekly / manual full runs).
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: quick-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Image integrity guard (same gate as full pipeline)
+        run: node tools/verify-image-refs.mjs
+
+      - name: Build static site (zh + /en mirror)
+        run: node tools/build-all.mjs
+
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx wrangler pages deploy out --project-name gamecharts --commit-dirty=true
