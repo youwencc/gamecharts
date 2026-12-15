@@ -3,7 +3,11 @@ import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getGameDetailBySlug, getAllGamesWithBestDeal } from "@/lib/queries";
+import {
+  getGameDetailBySlug,
+  getAllGamesWithBestDeal,
+  jpgCover,
+} from "@/lib/queries";
 import { getServerLocale } from "@/lib/i18n-server";
 import type { SpecEntry } from "@/data/game-specs";
 
@@ -140,7 +144,7 @@ export async function generateMetadata({
         ? `${game.titleEn} (${platformNames}) Ratings & All-Time Low | gamecharts`
         : `${displayTitle} ${platformType}评分与史低价格 | 全球游戏排行榜 gamecharts`,
       description: game.editorialVerdict,
-      images: [game.coverImage],
+      images: [jpgCover(game.coverImage)],
     },
   };
 }

@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
+import { QueuedImage } from "./QueuedImage";
 import Link from "next/link";
 import type { Chart } from "@/db/schema";
 import type { ChartEntryWithGame, ChartWithPreview } from "@/lib/queries";
@@ -372,11 +373,9 @@ export function ChartView({
                     href={`/games/${game.slug}`}
                     className="relative block aspect-[16/10] w-full shrink-0 overflow-hidden bg-slate-100 sm:aspect-auto sm:w-52"
                   >
-                    <img
+                    <QueuedImage
                       src={game.coverImage}
                       alt={title}
-                      loading="lazy"
-                      decoding="async"
                       style={{ objectPosition: game.coverPosition }}
                       className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                     />
@@ -418,7 +417,7 @@ export function ChartView({
                             </h3>
                           </Link>
                           <p className="truncate text-[11px] text-slate-500">
-                            {gameAltTitleLoc(game, locale)} · {gameGenresLoc(game, locale).join(" / ")}
+                            {[gameAltTitleLoc(game, locale), gameGenresLoc(game, locale).join(" / ")].filter(Boolean).join(" · ")}
                           </p>
                         </div>
                         <div className="text-right shrink-0 tabular-nums">
@@ -560,10 +559,9 @@ export function ChartView({
                           <td className="px-3 py-3">
                             <div className="flex items-center gap-3 min-w-0">
                               <Link href={`/games/${game.slug}`} className="shrink-0">
-                                <img
+                                <QueuedImage
                                   src={game.coverImage}
                                   alt={title}
-                                  loading="lazy"
                                   style={{ objectPosition: game.coverPosition }}
                                   className="h-10 w-[72px] rounded-lg object-cover border border-slate-200/80 transition group-hover:scale-[1.03]"
                                 />
@@ -583,10 +581,14 @@ export function ChartView({
                                   )}
                                 </div>
                                 <div className="mt-0.5 flex flex-wrap items-center gap-1 text-[11px] text-slate-500">
-                                  <span className="truncate max-w-[190px]">
-                                    {gameAltTitleLoc(game, locale)}
-                                  </span>
-                                  <span className="text-slate-300">·</span>
+                                  {gameAltTitleLoc(game, locale) && (
+                                    <>
+                                      <span className="truncate max-w-[190px]">
+                                        {gameAltTitleLoc(game, locale)}
+                                      </span>
+                                      <span className="text-slate-300">·</span>
+                                    </>
+                                  )}
                                   <span>{gameGenresLoc(game, locale).slice(0, 2).join("/")}</span>
                                   <span className="hidden xl:inline text-slate-300">·</span>
                                   <span className="hidden xl:inline text-slate-400">

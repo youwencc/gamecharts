@@ -37,14 +37,33 @@ function clampRawgRating<T extends { rawgRating: number }>(rows: T[]): T[] {
   );
 }
 
-export const gamesJson = clampRawgRating(
-  revive<Game>(gamesData, ["createdAt", "updatedAt"])
+export const gamesJson = webpCovers(
+  clampRawgRating(revive<Game>(gamesData, ["createdAt", "updatedAt"]))
 );
 export const chartsJson = revive<Chart>(chartsData, ["updatedAt"]);
 export const chartEntriesJson = revive<ChartEntry>(chartEntriesData, []);
 export const dealsJson = revive<Deal>(dealsData, ["updatedAt"]);
-export const blogPostsJson = revive<BlogPost>(blogPostsData, []);
+export const blogPostsJson = webpCovers(revive<BlogPost>(blogPostsData, []));
 export const userReviewsJson = revive<UserReview>(userReviewsData, ["createdAt"]);
+
+// WebP twins: optimize-images.mjs emits a .webp next to every .jpg it
+// compresses. coverImage points at the twin for <img> rendering; metadata
+// spots (og:image / JSON-LD) rewrite back to .jpg via jpgCover() helpers.
+function webpCovers<T extends { coverImage: string }>(rows: T[]): T[] {
+  return rows.map((row) => ({
+    ...row,
+    coverImage: row.coverImage.replace(
+      /^\/images\/covers\/(.+)\.jpe?g$/i,
+      "/images/covers/$1.webp"
+    ),
+  }));
+}
+
+// Metadata spots (og:image / JSON-LD) keep the original .jpg — social
+// crawlers and rich-result validators fetch without webp rewrites.
+export function jpgCover(src: string): string {
+  return src.replace(/^\/images\/covers\/(.+)\.webp$/i, "/images/covers/$1.jpg");
+}
 
 export const gamesById = new Map(gamesJson.map((g) => [g.id, g]));
 

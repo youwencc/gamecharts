@@ -18,6 +18,7 @@ import {
   gamesById,
   gamesJson,
   gameIntrosBySlug,
+  jpgCover,
   userReviewsJson,
 } from "@/data/content";
 import { getGameSpecsBySlug } from "@/data/game-specs";
@@ -301,4 +302,5 @@ export {
   getHomePageData,
   getBlogPosts,
   getBlogPostBySlug,
+  jpgCover,
 };
