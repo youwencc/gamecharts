@@ -33,10 +33,10 @@ export const metadata: Metadata = (() => {
     ? {
         title: {
           absolute:
-            "Global Game Charts Top 100 (Recalculated Mondays) · Price Tracker | gamecharts",
+            "Global Game Charts_Discover Best-Selling Games_Reviews & Screenshots - gamecharts",
         },
         description:
-          "600+ PC/PS5/Xbox/Switch 2 games ranked and price-tracked: Top 100 recalculated every Monday with published criteria, New Releases 100, live Steam charts and daily all-time-low comparison across 6 stores.",
+          "gamecharts recalculates global game charts weekly, tracking 1000+ PC/console games with critic scores, player reviews, gameplay screenshots and all-time lows from 6 stores — helping you discover the world's best-selling games.",
         alternates: {
           canonical: canonicalPath("/"),
           languages: languageAlternates("/"),
@@ -45,10 +45,10 @@ export const metadata: Metadata = (() => {
     : {
         title: {
           absolute:
-            "全球游戏排行榜与Steam史低比价 | Top100·新游推荐·游戏评分 | gamecharts",
+            "全球游戏排行榜_发现畅销好游戏_口碑评测与实况截图 - gamecharts",
         },
         description:
-          "覆盖 600+ 款 PC/PS5/Xbox/Switch 游戏的排行榜与价格追踪：全球 Top 100 每周一重算，新游榜聚焦 90 天黑马，每日同步 Steam 等 6 家商店历史低价，一眼看出该不该入手。",
+          "每周重算全球游戏口碑榜单，收录上千款 PC/主机游戏的媒体评分、玩家评价、实况截图与 6 家商店史低价格，帮你发现世界畅销好游戏。",
         alternates: {
           canonical: canonicalPath("/"),
           languages: languageAlternates("/"),

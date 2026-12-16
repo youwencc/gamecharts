@@ -66,15 +66,12 @@ import {
     formatPriceLoc,
   gameAltTitleLoc,
   gameConsLoc,
-  gameDisplayTitleLoc,
   gameGenresLoc,
   gameProsLoc,
   gameSummaryLoc,
   gameTitleLoc,
   gameVerdictLoc,
   genreShortLoc,
-  platformNamesLoc,
-  platformTypeLoc,
   regionNoteLoc,
 } from "@/lib/i18n";
 import { DealCtaButton } from "@/components/DealCtaButton";
@@ -115,22 +112,33 @@ export async function generateMetadata({
   if (!detail) return { title: "Game Not Found" };
   const { game, bestDeal } = detail;
   const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
-  const displayTitle = gameDisplayTitleLoc(game, locale);
-  const platformType = platformTypeLoc(game.platformsJson, locale);
-  const platformNames = platformNamesLoc(game.platformsJson, locale);
-  const genres = gameGenresLoc(game, locale).slice(0, 3).join("/");
+  // Metadata copy layer: developer name reads naturally per locale. zh uses
+  // the raw field (usually Chinese name, e.g. 游戏科学); en shows it as-is
+  // unless it contains CJK, then falls back to Game Science's known en name.
+  const developerLoc = (dev: string) =>
+    isEn && /[\u4e00-\u9fff]/.test(dev) ? dev.replace(/[\u4e00-\u9fff]/g, "").trim() || dev : dev;
+  const developer = developerLoc(game.developer);
+  const genres = isEn
+    ? gameGenresLoc(game, locale).slice(0, 2).join(", ")
+    : gameGenresLoc(game, locale).slice(0, 2).join("、");
   const lowPrice = bestDeal ? formatPrice(bestDeal.currentPrice) : isEn ? "not tracked" : "暂未追踪";
+  // Plan A (docs/seo-title-description-redesign.md §4): plain name + purpose.
+  // No platform labels in the sentence (「电脑评分」病句根因已除); platforms
+  // live in description. titleZh is the single source — English-only games
+  // (titleZh===titleEn) fall back to their English name naturally.
+  const titleZh = game.titleZh || game.titleEn;
   return {
+    // Bare title: layout template appends "| gamecharts" — never self-suffix.
     title: isEn
-      ? `${game.titleEn} Ratings & All-Time Low (${platformNames}) · MC${game.metacritic} / Steam ${game.steamPositivePct}%`
-      : `${displayTitle} ${platformType}评分与史低价格 · MC${game.metacritic} / Steam 好评 ${game.steamPositivePct}%`,
+      ? `${game.titleEn} Ratings & All-Time Low`
+      : `${titleZh}评分与史低价格`,
     description: isEn
-      ? `${game.titleEn} — ${genres} game developed by ${game.developer}, available on ${platformNames}. Metacritic ${game.metacritic}, ${game.steamPositivePct}% positive Steam reviews, all-time low ${lowPrice}. Compare Metacritic / RAWG / Steam scores with system requirements and multi-store price tracking.`
-      : `${displayTitle}是${game.developer}开发的${genres}游戏，登陆${platformNames}。Metacritic ${game.metacritic} 分、Steam 好评率 ${game.steamPositivePct}%、历史最低${lowPrice}。本页对比 Metacritic / RAWG / Steam 三源评分，附配置要求与全商店价格追踪。`,
+      ? `${game.titleEn} is a ${genres} game developed by ${developer}. Metacritic ${game.metacritic}, ${game.steamPositivePct}% positive on Steam, all-time low ${lowPrice}. Compare scores across platforms, check system requirements and track prices from 6 stores.`
+      : `《${titleZh}》是${developer}开发的${genres}游戏：Metacritic ${game.metacritic} 分、Steam 好评率 ${game.steamPositivePct}%、当前史低${lowPrice}。页面含多平台评分对比、配置要求与 6 家商店价格追踪。`,
     keywords: [
-      `${isEn ? game.titleEn : game.titleZh} review`,
-      `${isEn ? game.titleEn : game.titleZh} worth it`,
-      `${isEn ? game.titleEn : game.titleZh} all-time low`,
+      `${titleZh} 评分`,
+      `${titleZh} 史低`,
+      `${titleZh} 值得买吗`,
       game.titleEn,
       game.developer,
       ...game.genresZhJson.slice(0, 3),
@@ -141,8 +149,8 @@ export async function generateMetadata({
     },
     openGraph: {
       title: isEn
-        ? `${game.titleEn} (${platformNames}) Ratings & All-Time Low | gamecharts`
-        : `${displayTitle} ${platformType}评分与史低价格 | 全球游戏排行榜 gamecharts`,
+        ? `${game.titleEn} Ratings & All-Time Low | gamecharts`
+        : `${titleZh}评分与史低价格 | gamecharts`,
       description: game.editorialVerdict,
       images: [jpgCover(game.coverImage)],
     },

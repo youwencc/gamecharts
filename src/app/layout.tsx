@@ -39,13 +39,13 @@ function rootMetadata(): Metadata {
     },
     title: {
       default: isEn
-        ? "Global Game Charts Top 100 · New Releases 100 · Price Tracker"
-        : "全球游戏排行榜 Top 100 · 新游100 · 今日史低比价",
+        ? "Global Game Charts_Discover Best-Selling Games_Reviews & Screenshots - gamecharts"
+        : "全球游戏排行榜_发现畅销好游戏_口碑评测与实况截图 - gamecharts",
       template: "%s | gamecharts",
     },
     description: isEn
-      ? "600+ PC/PS5/Xbox/Switch 2 games ranked and price-tracked: Global Top 100 recalculated every Monday, New Releases 100, live Steam chart and daily all-time-low comparison across 6 stores."
-      : "收录 600+ 款 PC/PS5/Xbox/Switch 2 游戏的排行榜与史低索引：Top 100 每周一重算、口径公开可复核，每日同步 6 家商店历史低价。",
+      ? "gamecharts recalculates global game charts weekly, tracking 1000+ PC/console games with critic scores, player reviews, gameplay screenshots and all-time lows from 6 stores — helping you discover the world's best-selling games."
+      : "每周重算全球游戏口碑榜单，收录上千款 PC/主机游戏的媒体评分、玩家评价、实况截图与 6 家商店史低价格，帮你发现世界畅销好游戏。",
     keywords: isEn
       ? [
           "game rankings",
@@ -73,11 +73,11 @@ function rootMetadata(): Metadata {
       locale: isEn ? "en_US" : "zh_CN",
       siteName: "gamecharts.cc",
       title: isEn
-        ? "Global Game Charts gamecharts — Top 100 · New Releases · Price Tracker"
-        : "全球游戏排行榜 gamecharts — Top 100 · 新游100 · 今日史低比价",
+        ? "Global Game Charts_Discover Best-Selling Games_Reviews & Screenshots | gamecharts"
+        : "全球游戏排行榜_发现畅销好游戏_口碑评测与实况截图 | gamecharts",
       description: isEn
-        ? "English-language global game rankings and all-time-low price tracker."
-        : "全球中文游戏排行榜与史低价格索引：Top 100 · 新游100 · 今日史低比价。",
+        ? "Weekly-refreshed global game charts: critic scores, player reviews, screenshots and all-time lows from 6 stores."
+        : "每周重算全球游戏口碑榜单：媒体评分、玩家评价、实况截图与 6 家商店史低价格。",
     },
     // Non-standard meta tags (name + arbitrary attribute) go through `other`.
     // Impact.com affiliate verification requires value=, not content=.
