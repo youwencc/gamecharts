@@ -1,9 +1,13 @@
 import React from "react";
-import { canonicalPath } from "@/lib/canonical";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getGameDetailBySlug, getAllGamesWithBestDeal } from "@/lib/queries";
+import {
+  getGameDetailBySlug,
+  getAllGamesWithBestDeal,
+  jpgCover,
+} from "@/lib/queries";
 import { getServerLocale } from "@/lib/i18n-server";
 import type { SpecEntry } from "@/data/game-specs";
 
@@ -43,6 +47,7 @@ export function generateStaticParams() {
   return getAllGamesWithBestDeal().map((g) => ({ slug: g.slug }));
 }
 import { buildVideoGameJsonLd } from "@/lib/schema-org";
+import { getReviewCount, starValue } from "@/data/steam-review-counts";
 import {
   formatGrowth,
   formatPrice,
@@ -55,9 +60,10 @@ import {
 } from "@/lib/constants";
 import {
   RADAR_LABELS_LOC,
-  chartTitleLoc,
-  formatCcuExactLoc,
-  formatPriceLoc,
+    chartTitleLoc,
+    formatCcuExactLoc,
+    formatCcuLoc,
+    formatPriceLoc,
   gameAltTitleLoc,
   gameConsLoc,
   gameGenresLoc,
@@ -99,29 +105,54 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const detail = await getGameDetailBySlug(slug);
+  const [locale, detail] = await Promise.all([
+    getServerLocale(),
+    getGameDetailBySlug(slug),
+  ]);
   if (!detail) return { title: "Game Not Found" };
   const { game, bestDeal } = detail;
-  const priceSnippet = bestDeal ? `，当前最低 ${formatPrice(bestDeal.currentPrice)}` : "";
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  // Metadata copy layer: developer name reads naturally per locale. zh uses
+  // the raw field (usually Chinese name, e.g. 游戏科学); en shows it as-is
+  // unless it contains CJK, then falls back to Game Science's known en name.
+  const developerLoc = (dev: string) =>
+    isEn && /[\u4e00-\u9fff]/.test(dev) ? dev.replace(/[\u4e00-\u9fff]/g, "").trim() || dev : dev;
+  const developer = developerLoc(game.developer);
+  const genres = isEn
+    ? gameGenresLoc(game, locale).slice(0, 2).join(", ")
+    : gameGenresLoc(game, locale).slice(0, 2).join("、");
+  const lowPrice = bestDeal ? formatPrice(bestDeal.currentPrice) : isEn ? "not tracked" : "暂未追踪";
+  // Plan A (docs/seo-title-description-redesign.md §4): plain name + purpose.
+  // No platform labels in the sentence (「电脑评分」病句根因已除); platforms
+  // live in description. titleZh is the single source — English-only games
+  // (titleZh===titleEn) fall back to their English name naturally.
+  const titleZh = game.titleZh || game.titleEn;
   return {
-    title: `${game.titleZh}（${game.titleEn}）评分与史低价格 | gamecharts`,
-    description: `${game.titleZh}好玩吗？Metacritic ${game.metacritic} / RAWG ${game.rawgRating.toFixed(
-      2
-    )} / Steam 好评率 ${game.steamPositivePct}%${priceSnippet}。整理它的评分解读、配置要求与多商店比价，帮你判断是否值得入手。`,
+    // Bare title: layout template appends "| gamecharts" — never self-suffix.
+    title: isEn
+      ? `${game.titleEn} Ratings & All-Time Low`
+      : `${titleZh}评分与史低价格`,
+    description: isEn
+      ? `${game.titleEn} is a ${genres} game developed by ${developer}. Metacritic ${game.metacritic}, ${game.steamPositivePct}% positive on Steam, all-time low ${lowPrice}. Compare scores across platforms, check system requirements and track prices from 6 stores.`
+      : `《${titleZh}》是${developer}开发的${genres}游戏：Metacritic ${game.metacritic} 分、Steam 好评率 ${game.steamPositivePct}%、当前史低${lowPrice}。页面含多平台评分对比、配置要求与 6 家商店价格追踪。`,
     keywords: [
-      `${game.titleZh} 评分`,
-      `${game.titleZh} 值得买吗`,
-      `${game.titleZh} 史低`,
-      `${game.titleZh} 配置要求`,
+      `${titleZh} 评分`,
+      `${titleZh} 史低`,
+      `${titleZh} 值得买吗`,
       game.titleEn,
       game.developer,
       ...game.genresZhJson.slice(0, 3),
     ],
-    alternates: { canonical: canonicalPath(`/games/${slug}`) },
+    alternates: {
+      canonical: canonicalPath(`/games/${slug}`),
+      languages: languageAlternates(`/games/${slug}`),
+    },
     openGraph: {
-      title: `${game.titleZh} — ${game.titleEn} | 全球游戏排行榜 gamecharts`,
+      title: isEn
+        ? `${game.titleEn} Ratings & All-Time Low | gamecharts`
+        : `${titleZh}评分与史低价格 | gamecharts`,
       description: game.editorialVerdict,
-      images: [game.coverImage],
+      images: [jpgCover(game.coverImage)],
     },
   };
 }
@@ -139,7 +170,7 @@ export default async function GameDetailPage({
   if (!detail) notFound();
 
   const isEn = locale === "en";
-  const { game, deals, bestDeal, standings, reviews, similarGames, specs } = detail;
+  const { game, deals, bestDeal, standings, reviews, similarGames, intro, specs } = detail;
   const title = gameTitleLoc(game, locale);
   const altTitle = gameAltTitleLoc(game, locale);
   const jsonLd = buildVideoGameJsonLd(game, deals);
@@ -210,11 +241,13 @@ export default async function GameDetailPage({
           <div className="grid grid-cols-1 lg:grid-cols-12">
               <div className="relative aspect-[16/9] lg:col-span-5 lg:aspect-auto bg-slate-100">
                 <img
-                src={game.coverImage}
+                  src={game.coverImage}
                   alt={title}
+                  fetchPriority="high"
+                  decoding="async"
                   style={{ objectPosition: game.coverPosition }}
                   className="h-full max-h-[420px] w-full object-cover"
-              />
+                />
               <div className="absolute left-3.5 top-3.5 flex flex-wrap items-center gap-1.5">
                 {game.isNewRelease && (
                   <Link href="/charts/new-100" className="rounded-lg bg-indigo-600 px-2.5 py-1 text-xs font-bold text-white shadow">
@@ -261,8 +294,36 @@ export default async function GameDetailPage({
                     <span className="ml-2 text-lg font-bold text-slate-500 sm:text-xl">{altTitle}</span>
                   ) : null}
                 </h1>
-                  <p className="mt-0.5 text-sm font-medium text-slate-500">
-                    {isEn ? "Ratings, PC specs & all-time low price" : "评分 · 配置要求 · 史低价格"}
+                  <p className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-medium text-slate-500">
+                    <span
+                      className="relative inline-block whitespace-nowrap text-[15px] leading-none"
+                      aria-hidden
+                    >
+                      <span className="text-slate-300">★★★★★</span>
+                      <span
+                        className="absolute inset-0 overflow-hidden text-amber-400"
+                        style={{ width: `${((starValue(game) ?? 0) / 5) * 100}%` }}
+                      >
+                        ★★★★★
+                      </span>
+                    </span>
+                    <span className="font-semibold text-slate-700 tabular-nums">
+                      {game.rawgRating.toFixed(2)}
+                    </span>
+                    {(() => {
+                      const rc = getReviewCount(game);
+                      return rc ? (
+                        <span className="text-xs text-slate-500">
+                          {isEn
+                            ? `${formatCcuLoc(rc.total, "en")} Steam reviews`
+                            : `${formatCcuLoc(rc.total, "zh")} 条 Steam 评价`}
+                        </span>
+                      ) : (
+                        <span className="text-xs text-slate-500">
+                          {isEn ? "Ratings, PC specs & all-time low price" : "评分 · 配置要求 · 史低价格"}
+                        </span>
+                      );
+                    })()}
                   </p>
 
                 <div className="mt-4 grid grid-cols-3 gap-3 sm:max-w-lg">
@@ -395,12 +456,17 @@ export default async function GameDetailPage({
             <RankTrajectoryChart standings={standings} />
 
             <section className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-2xs">
-              <div className="flex items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-base font-bold text-slate-900">
                   {isEn
                     ? `${gameTitleLoc(game, locale)} — Editorial Overview & Verdict`
                     : `${gameTitleLoc(game, locale)}介绍与评测`}
                 </h2>
+                {intro && !isEn && (
+                  <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-500">
+                    基于 Steam 商店事实与站内追踪数据整理
+                  </span>
+                )}
               </div>
               <div className="mt-3 rounded-xl border border-indigo-100 bg-indigo-50/50 px-4 py-2.5 text-sm font-semibold text-indigo-950">
                 {isEn ? "Bottom line: " : "一句话点评："}
@@ -409,6 +475,53 @@ export default async function GameDetailPage({
               <p className="mt-3.5 text-sm leading-7 text-slate-700">
                 {gameSummaryLoc(game, locale)}
               </p>
+
+              {intro && !isEn && (
+                <div className="mt-5 border-t border-slate-100 pt-5">
+                  <div className="space-y-3 text-sm leading-7 text-slate-700">
+                    {intro.paragraphs.map((p, i) => (
+                      <p key={i}>{p}</p>
+                    ))}
+                  </div>
+                  {intro.facts.length > 0 && (
+                    <div className="mt-4 flex flex-wrap gap-2">
+                      {intro.facts.map((f) => (
+                        <span
+                          key={f}
+                          className="rounded-full border border-slate-200 bg-white px-2.5 py-1 text-xs text-slate-600"
+                        >
+                          {f}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                  {intro.reviews && intro.reviews.length > 0 && (
+                    <div className="mt-5 rounded-xl border border-slate-200 bg-slate-50/60 p-4">
+                      <h3 className="text-xs font-bold text-slate-500 mb-3">
+                        {isEn ? "Player Reviews" : "Steam 玩家评价"}
+                        <span className="ml-2 font-normal text-slate-400">
+                          {isEn ? "excerpted from Steam Community" : "摘自 Steam 社区，保留原文"}
+                        </span>
+                      </h3>
+                      <div className="space-y-3">
+                        {intro.reviews.map((r, i) => (
+                          <div key={i} className="rounded-lg bg-white px-3.5 py-3 text-sm">
+                            <div className="flex flex-wrap items-baseline gap-x-2 text-xs text-slate-500">
+                              <span className="font-semibold text-slate-700">{r.author}</span>
+                              {r.hours != null && <span>{isEn ? `${r.hours} hrs` : `${r.hours} 小时`}</span>}
+                              <span className={r.recommended ? "text-emerald-600" : "text-rose-500"}>
+                                {r.recommended ? (isEn ? "Recommended" : "推荐") : isEn ? "Not recommended" : "不推荐"}
+                              </span>
+                              {r.helpful > 0 && <span>{isEn ? `${r.helpful} found helpful` : `${r.helpful} 人觉得有价值`}</span>}
+                            </div>
+                            <p className="mt-1.5 whitespace-pre-line leading-6 text-slate-700">{r.text}</p>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              )}
 
               <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div className="rounded-xl border border-emerald-200/70 bg-emerald-50/40 p-4">
@@ -688,6 +801,20 @@ export default async function GameDetailPage({
           </aside>
         </div>
 
+        <section className="mt-12 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-2xs">
+          <h2 className="text-lg font-extrabold text-slate-900">
+            {isEn ? `FAQ about ${title}` : `${title} 常见问题`}
+          </h2>
+          <div className="mt-4 space-y-4">
+            {faqItems.map((f) => (
+              <div key={f.q} className="rounded-xl border border-slate-100 bg-slate-50/60 p-4">
+                <h3 className="text-sm font-bold text-slate-800">{f.q}</h3>
+                <p className="mt-1.5 text-sm leading-6 text-slate-600">{f.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         <section className="mt-12">
           <div className="mb-4 flex items-center justify-between">
             <div>
@@ -742,20 +869,6 @@ export default async function GameDetailPage({
                   )}
                 </div>
               </Link>
-            ))}
-          </div>
-        </section>
-
-        <section className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-2xs">
-          <h2 className="text-lg font-extrabold text-slate-900">
-            {isEn ? `FAQ about ${title}` : `${title} 常见问题`}
-          </h2>
-          <div className="mt-4 space-y-4">
-            {faqItems.map((f) => (
-              <div key={f.q} className="rounded-xl border border-slate-100 bg-slate-50/60 p-4">
-                <h3 className="text-sm font-bold text-slate-800">{f.q}</h3>
-                <p className="mt-1.5 text-sm leading-6 text-slate-600">{f.a}</p>
-              </div>
             ))}
           </div>
         </section>
