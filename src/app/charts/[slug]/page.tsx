@@ -18,9 +18,14 @@ export async function generateMetadata({
   const { slug } = await params;
   const data = await getChartBySlug(slug);
   if (!data) return { title: "榜单未找到" };
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  const n = data.entries.length;
+  const subtitle = data.chart.subtitleZh.replace(/。+\s*$/, "");
   return {
     title: data.chart.titleZh,
-    description: `${data.chart.subtitleZh} ${data.chart.geoQuoteZh}`,
+    description: isEn
+      ? `${data.chart.titleZh}: top ${n} games ranked with critic scores, player reviews and all-time-low prices, refreshed weekly.`
+      : `${data.chart.titleZh}，共 ${n} 款游戏：${subtitle}。每款均附媒体评分、玩家评价与 6 家商店史低价格，榜单每周重算。`,
     keywords: [data.chart.titleZh, "游戏排行榜", "Top 100", "新游排行榜", "2026 游戏排名"],
     alternates: { canonical: canonicalPath(`/charts/${slug}`) },
   };

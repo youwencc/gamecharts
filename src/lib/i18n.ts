@@ -133,7 +133,41 @@ export function gameAltTitleLoc(
   game: Pick<Game, "titleZh" | "titleEn">,
   locale: Locale
 ): string {
-  return locale === "en" ? game.titleZh : game.titleEn;
+  const alt = locale === "en" ? game.titleZh : game.titleEn;
+  const title = locale === "en" ? game.titleEn : game.titleZh;
+  return alt !== title ? alt : "";
+}
+
+// 拼接显示名：中英不同名时「中文名 英文名」，同名只留一个（修复 Google 收录重复标题）
+export function gameDisplayTitleLoc(
+  game: Pick<Game, "titleZh" | "titleEn">,
+  locale: Locale
+): string {
+  const title = gameTitleLoc(game, locale);
+  const alt = gameAltTitleLoc(game, locale);
+  return alt ? `${title} ${alt}` : title;
+}
+
+// 平台类型词全列出：["pc","playstation"] → 「电脑/PS游戏」
+export function platformTypeLoc(platforms: string[], locale: Locale): string {
+  const zhMap: Record<string, string> = { pc: "电脑", playstation: "PS", xbox: "Xbox", switch: "Switch" };
+  const enMap: Record<string, string> = { pc: "PC", playstation: "PlayStation", xbox: "Xbox", switch: "Switch" };
+  const parts = platforms.map((p) => (locale === "en" ? enMap[p] ?? p : zhMap[p] ?? p));
+  const label = locale === "en" ? `${parts.join("/")} game` : `${parts.join("/")}游戏`;
+  return parts.length ? label : locale === "en" ? "game" : "游戏";
+}
+
+// 平台全名列表（描述用）：→ 「PC/Steam、PlayStation、Xbox、Switch」
+export function platformNamesLoc(platforms: string[], locale: Locale): string {
+  const zhMap: Record<string, string> = {
+    pc: "PC/Steam",
+    playstation: "PlayStation",
+    xbox: "Xbox",
+    switch: "Switch",
+  };
+  const parts = platforms.map((p) => zhMap[p] ?? p);
+  const joined = parts.join(locale === "en" ? ", " : "、");
+  return joined || (locale === "en" ? "PC" : "PC");
 }
 
 export function gameGenresLoc(
@@ -236,6 +270,10 @@ export function chartTitleLoc(
       return compact ? "New Releases 100" : "New Releases Top 100 (Past 12 Months)";
     case "latest-90":
       return compact ? "Latest 90 Days" : "Latest 90-Day New Releases Chart";
+    case "china-hot-100":
+      return compact ? "China Hot 100" : "China Hot 100 Games Chart";
+    case "overseas-hot-100":
+      return compact ? "Overseas Hot 100" : "Overseas Hot 100 Games Chart";
     case "steam":
       return compact ? "Steam Live CCU" : "Steam Most-Played Live Chart";
     case "new":
@@ -269,10 +307,14 @@ export function chartSubtitleLoc(
       return "Flagship cross-platform index spotlighting enduring all-time winners ranked by ratings and real player longevity.";
     case "new-100":
       return "Built to spot fresh breakout hits — excludes legacy evergreens and tracks 90-day velocity every Monday.";
+    case "china-hot-100":
+      return "Games with official Simplified Chinese support, ranked by player sentiment — mainland-developed titles pinned to the top.";
+    case "overseas-hot-100":
+      return "The highest-rated crowd-pleasers across global communities, on the same rating index as the Global Top 100.";
     case "steam":
       return "Live concurrent Steam player counts (CCU), 24-hour peaks, and approval rates synced via Steam Web API.";
     case "new":
-      return "Curated recently unlocked PC and console releases sorted from newest launch date, filtering out low-effort shovelware.";
+      return "Recently unlocked PC and console releases sorted from newest launch date, filtering out low-effort shovelware.";
     case "upcoming":
       return "Track countdowns, wishlist demand, and early pre-order discounts for major upcoming releases.";
     default:
@@ -303,6 +345,12 @@ export function chartMethodologyLoc(
   if (chart.slug === "latest-90") {
     return "Fresh releases from the last 90 days only, ranked purely by multi-source scores (Metacritic + RAWG + Steam review ratio). The fastest way to see what launched hot this quarter.";
   }
+  if (chart.slug === "china-hot-100") {
+    return "Games with official Simplified Chinese support ranked by the same rating index as the Global Top 100; mainland-developed titles are pinned to the top of the list. The zh-support dataset refreshes weekly with the catalog.";
+  }
+  if (chart.slug === "overseas-hot-100") {
+    return "Same rating index as the Global Top 100 (Metacritic + RAWG + Steam), scoped to titles outside the China Hot 100 — the two region charts never overlap.";
+  }
   if (chart.slug === "top-100") {
     return "Weighted 40% RAWG community score + 35% Metacritic average + 25% long-tail Steam concurrency and positive review ratio. Independently recalculated every Monday with zero paid placements.";
   }
@@ -328,6 +376,12 @@ export function chartGeoQuoteLoc(
   if (chart.slug === "top-100") {
     return `December 2026 global leaders on gamecharts.cc: Elden Ring: Shadow of the Erdtree (#1), Black Myth: Wukong (#2, ↑1 WoW), and Baldur's Gate 3 (#3), indexing ${entryCount} flagship titles.`;
   }
+  if (chart.slug === "china-hot-100") {
+    return `${topGameTitleEn ?? "Black Myth: Wukong"} leads the China Hot 100 — the chart indexes ${entryCount} games with official Simplified Chinese support, ranked by player sentiment.`;
+  }
+  if (chart.slug === "overseas-hot-100") {
+    return `${topGameTitleEn ?? "Elden Ring"} tops the Overseas Hot 100, indexing ${entryCount} global community favorites on the same rating index as the Global Top 100.`;
+  }
   if (chart.slug === "steam") {
     return `Monster Hunter Wilds leads Steam live concurrency at 264.5K online (342K 24h peak), followed closely by single-player hits Hollow Knight: Silksong and Clair Obscur: Expedition 33.`;
   }
@@ -344,6 +398,12 @@ export function chartEditorialLoc(
   if (locale === "zh") return chart.editorialNoteZh;
   if (chart.slug === "new-100") {
     return "Legacy all-time rankings naturally favor five-year-old evergreens with massive review counts. New 100 isolates incremental momentum instead: Top 100 measures lasting dominance, while New 100 tracks breakout acceleration during a title's critical first 90 days. Watch the week-over-week trend arrows closely — releases climbing consecutively in weeks two through four consistently deliver the strongest word-of-mouth satisfaction.";
+  }
+  if (chart.slug === "china-hot-100") {
+    return "The China Hot 100 uses official Simplified-Chinese support as its inclusion bar and the Global Top 100 rating index as its order; mainland-developed games are pinned to the top. Pair it with the Overseas Hot 100 to see how Chinese and global player communities diverge on the same quality bar.";
+  }
+  if (chart.slug === "overseas-hot-100") {
+    return "The Overseas Hot 100 shares the Global Top 100 rating formula but excludes every title on the China Hot 100 — a clean lens on global community favorites with no regional overlap. Games graduate between the two charts weekly as language support data refreshes.";
   }
   return "Unlike raw aggregator scrapes that freeze around launch-week hype, gamecharts.cc balances critic scores with ongoing player retention, community sentiment, and multi-store price reality. Every ranking stays transparent and verifiable, and every row ships with a shareable rank card. Use the Compare button on any entry to pit top contenders side by side across six editorial axes.";
 }

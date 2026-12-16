@@ -4,8 +4,8 @@ import { useCallback, useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 
 /**
- * 游戏截图墙：点击缩略图打开全屏灯箱，支持左右切换与键盘操作。
- * 纯展示组件，无外部依赖。
+ * 游戏截图墙：缩略图单行固定 4 张，超出一屏时用左右箭头轮播切换；
+ * 点击缩略图打开全屏灯箱，支持左右切换与键盘操作。纯展示组件，无外部依赖。
  */
 export function ScreenshotLightbox({
   images,
@@ -18,7 +18,10 @@ export function ScreenshotLightbox({
 }) {
   const [open, setOpen] = useState(false);
   const [index, setIndex] = useState(0);
+  const [start, setStart] = useState(0);
   const multi = images.length > 1;
+  const THUMB_SLOTS = 4;
+  const canScroll = images.length > THUMB_SLOTS;
 
   const close = useCallback(() => setOpen(false), []);
   const prev = useCallback(
@@ -29,6 +32,16 @@ export function ScreenshotLightbox({
     () => setIndex((i) => (i + 1) % images.length),
     [images.length]
   );
+  const scrollStrip = useCallback(
+    (dir: 1 | -1) =>
+      setStart((s) => (s + dir + images.length) % images.length),
+    [images.length]
+  );
+
+  // 缩略图窗口：单行 4 个槽位，循环轮播；总数不超过 4 时全部平铺
+  const thumbIdxs = canScroll
+    ? Array.from({ length: THUMB_SLOTS }, (_, k) => (start + k) % images.length)
+    : images.map((_, i) => i);
 
   // 键盘导航 + 打开时锁定背景滚动
   useEffect(() => {
@@ -50,26 +63,48 @@ export function ScreenshotLightbox({
 
   return (
     <>
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-        {images.map((src, i) => (
+      <div className="flex items-center gap-2">
+        {canScroll && (
           <button
-            key={src}
             type="button"
-            onClick={() => {
-              setIndex(i);
-              setOpen(true);
-            }}
-            aria-label={`${alt(i)} — ${isEn ? "click to enlarge" : "点击放大"}`}
-            className="group block cursor-zoom-in overflow-hidden rounded-xl border border-slate-200 bg-slate-100 shadow-2xs transition hover:border-indigo-300 hover:shadow-sm"
+            onClick={() => scrollStrip(-1)}
+            aria-label={isEn ? "Previous screenshots" : "上一组截图"}
+            className="shrink-0 rounded-full border border-slate-200 bg-white p-1.5 text-slate-600 transition hover:border-indigo-300 hover:text-indigo-600"
           >
-            <img
-              src={src}
-              alt={alt(i)}
-              loading="lazy"
-              className="aspect-video w-full object-cover transition group-hover:scale-[1.03]"
-            />
+            <ChevronLeft className="h-4 w-4" />
           </button>
-        ))}
+        )}
+        <div className="grid flex-1 grid-cols-4 gap-3">
+          {thumbIdxs.map((i) => (
+            <button
+              key={images[i]}
+              type="button"
+              onClick={() => {
+                setIndex(i);
+                setOpen(true);
+              }}
+              aria-label={`${alt(i)} — ${isEn ? "click to enlarge" : "点击放大"}`}
+              className="group block cursor-zoom-in overflow-hidden rounded-xl border border-slate-200 bg-slate-100 shadow-2xs transition hover:border-indigo-300 hover:shadow-sm"
+            >
+              <img
+                src={images[i]}
+                alt={alt(i)}
+                loading="lazy"
+                className="aspect-video w-full object-cover transition group-hover:scale-[1.03]"
+              />
+            </button>
+          ))}
+        </div>
+        {canScroll && (
+          <button
+            type="button"
+            onClick={() => scrollStrip(1)}
+            aria-label={isEn ? "More screenshots" : "下一组截图"}
+            className="shrink-0 rounded-full border border-slate-200 bg-white p-1.5 text-slate-600 transition hover:border-indigo-300 hover:text-indigo-600"
+          >
+            <ChevronRight className="h-4 w-4" />
+          </button>
+        )}
       </div>
 
       {open && (

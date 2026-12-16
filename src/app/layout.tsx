@@ -9,21 +9,19 @@ import { getServerLocale } from "@/lib/i18n-server";
 
 const inter = Inter({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
   variable: "--font-inter",
   display: "swap",
 });
 
 const notoSansSc = Noto_Sans_SC({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
   variable: "--font-noto-sc",
   display: "swap",
 });
 
 const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "600"],
   variable: "--font-jetbrains-mono",
   display: "swap",
 });
@@ -41,13 +39,13 @@ function rootMetadata(): Metadata {
     },
     title: {
       default: isEn
-        ? "Global Game Charts gamecharts — Top 100 · New Releases · Price Tracker"
-        : "全球游戏排行榜 gamecharts — Top 100 · 新游100 · 今日史低比价",
+        ? "Global Game Charts_Discover Best-Selling Games_Reviews & Screenshots - gamecharts"
+        : "全球游戏排行榜_发现畅销好游戏_口碑评测与实况截图 - gamecharts",
       template: "%s | gamecharts",
     },
     description: isEn
-      ? "English-language global game rankings and all-time-low price tracker: Global Top 100, New Releases 100, Steam live chart, daily multi-store price comparison and game comparison tools."
-      : "聚合 RAWG、Metacritic 与 Steam 数据的全球游戏排行榜，附中文编辑点评与史低比价。涵盖全球 Top 100、近 90 天新游榜、Steam 在线榜、多商店今日史低与游戏对比工具。",
+      ? "gamecharts recalculates global game charts weekly, tracking 1000+ PC/console games with critic scores, player reviews, gameplay screenshots and all-time lows from 6 stores — helping you discover the world's best-selling games."
+      : "每周重算全球游戏口碑榜单，收录上千款 PC/主机游戏的媒体评分、玩家评价、实况截图与 6 家商店史低价格，帮你发现世界畅销好游戏。",
     keywords: isEn
       ? [
           "game rankings",
@@ -75,18 +73,19 @@ function rootMetadata(): Metadata {
       locale: isEn ? "en_US" : "zh_CN",
       siteName: "gamecharts.cc",
       title: isEn
-        ? "Global Game Charts gamecharts — Top 100 · New Releases · Price Tracker"
-        : "全球游戏排行榜 gamecharts — Top 100 · 新游100 · 今日史低比价",
+        ? "Global Game Charts_Discover Best-Selling Games_Reviews & Screenshots | gamecharts"
+        : "全球游戏排行榜_发现畅销好游戏_口碑评测与实况截图 | gamecharts",
       description: isEn
-        ? "English-language global game rankings and all-time-low price tracker."
-        : "全球中文游戏排行榜与史低价格索引：Top 100 · 新游100 · 今日史低比价。",
+        ? "Weekly-refreshed global game charts: critic scores, player reviews, screenshots and all-time lows from 6 stores."
+        : "每周重算全球游戏口碑榜单：媒体评分、玩家评价、实况截图与 6 家商店史低价格。",
     },
     // Non-standard meta tags (name + arbitrary attribute) go through `other`.
     // Impact.com affiliate verification requires value=, not content=.
     other: {
-      "impact-site-verification": "6c325268-1a71-4d64-b155-434cffa7c33e",
-      "baidu-site-verification": "codeva-hNdoZnLLnF",
-    },
+        "impact-site-verification": "6c325268-1a71-4d64-b155-434cffa7c33e",
+        "baidu-site-verification": "codeva-hNdoZnLLnF",
+        "google-adsense-account": "ca-pub-1680711339813464",
+      },
   };
 }
 
@@ -105,10 +104,6 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
       <head>
         {/* Impact.com affiliate site verification tag is injected via
             metadata.other below (non-standard value attribute). */}
-        {/* hreflang pairs: zh at site root, en under /en/. One line per HTML. */}
-        <link rel="alternate" hrefLang={locale === "en" ? "zh-CN" : "en"} href={locale === "en" ? `${siteUrl}/` : `${siteUrl}/en/`} />
-        <link rel="alternate" hrefLang={locale === "en" ? "en" : "zh-CN"} href={locale === "en" ? `${siteUrl}${basePath}/` : `${siteUrl}/`} />
-        <link rel="alternate" hrefLang="x-default" href={`${siteUrl}/`} />
       </head>
       <body className="min-h-screen bg-[#F8F9FA] text-slate-900 font-sans antialiased flex flex-col selection:bg-indigo-100 selection:text-indigo-900">
         <AppProvider initialLocale={locale}>

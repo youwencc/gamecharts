@@ -508,11 +508,17 @@ export default async function GameDetailPage({
                           <div key={i} className="rounded-lg bg-white px-3.5 py-3 text-sm">
                             <div className="flex flex-wrap items-baseline gap-x-2 text-xs text-slate-500">
                               <span className="font-semibold text-slate-700">{r.author}</span>
-                              {r.hours != null && <span>{isEn ? `${r.hours} hrs` : `${r.hours} 小时`}</span>}
-                              <span className={r.recommended ? "text-emerald-600" : "text-rose-500"}>
-                                {r.recommended ? (isEn ? "Recommended" : "推荐") : isEn ? "Not recommended" : "不推荐"}
+                              {r.hours != null && <span>{r.hours} 小时</span>}
+                              <span
+                                className={
+                                  r.recommended
+                                    ? "rounded bg-emerald-50 px-1.5 py-0.5 text-emerald-700"
+                                    : "rounded bg-rose-50 px-1.5 py-0.5 text-rose-700"
+                                }
+                              >
+                                {r.recommended ? "推荐" : "不推荐"}
                               </span>
-                              {r.helpful > 0 && <span>{isEn ? `${r.helpful} found helpful` : `${r.helpful} 人觉得有价值`}</span>}
+                              {r.helpful > 0 && <span>{r.helpful} 人觉得有价值</span>}
                             </div>
                             <p className="mt-1.5 whitespace-pre-line leading-6 text-slate-700">{r.text}</p>
                           </div>

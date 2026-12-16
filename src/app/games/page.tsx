@@ -1,16 +1,30 @@
 import React from "react";
-import { canonicalPath } from "@/lib/canonical";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import type { Metadata } from "next";
 import { getAllGamesWithBestDeal } from "@/lib/queries";
 import { getServerLocale } from "@/lib/i18n-server";
 import { GameCatalogClient } from "@/components/GameCatalogClient";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalPath("/games") },
-  title: "全球游戏库 | Games Library",
-  description:
-    "检索全部收录的 PC、PS5、Xbox 与 Switch 2 高分游戏，支持按类型、平台、发售年份、近 90 天新游与历史最低价多维筛选。",
-};
+export const metadata: Metadata = (() => {
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  return isEn
+    ? {
+        title: "Games Library (600+ titles)",
+        description: "Browse all 600+ tracked PC, PS5, Xbox and Switch 2 games with filters by genre, platform, release year, recent releases and all-time-low prices.",
+        alternates: {
+          canonical: canonicalPath("/games"),
+          languages: languageAlternates("/games"),
+        },
+      }
+    : {
+        title: "全球游戏库（600+ 款）",
+        description: "检索全部收录的 PC、PS5、Xbox 与 Switch 2 高分游戏，支持按类型、平台、发售年份、近 90 天新游与历史最低价多维筛选。",
+        alternates: {
+          canonical: canonicalPath("/games"),
+          languages: languageAlternates("/games"),
+        },
+      };
+})();
 
 export default async function GamesIndexPage() {
   const [locale, allGames] = await Promise.all([

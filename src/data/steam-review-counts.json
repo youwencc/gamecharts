@@ -1,0 +1,1598 @@
+{
+  "black-myth-wukong": {
+    "positive": 854286,
+    "negative": 32232,
+    "total": 886518,
+    "owners": "50,000,000 .. 100,000,000"
+  },
+  "baldurs-gate-3": {
+    "positive": 746913,
+    "negative": 24399,
+    "total": 771312,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "clair-obscur-expedition-33": {
+    "positive": 177077,
+    "negative": 9295,
+    "total": 186372,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "monster-hunter-wilds": {
+    "positive": 110792,
+    "negative": 95327,
+    "total": 206119,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "armored-core-vi": {
+    "positive": 61979,
+    "negative": 5699,
+    "total": 67678,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "stardew-valley": {
+    "positive": 897035,
+    "negative": 13363,
+    "total": 910398,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "hollow-knight-silksong": {
+    "positive": 366179,
+    "negative": 41120,
+    "total": 407299,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "hades-ii": {
+    "positive": 112316,
+    "negative": 5027,
+    "total": 117343,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "blue-prince": {
+    "positive": 7306,
+    "negative": 1096,
+    "total": 8402,
+    "owners": "200,000 .. 500,000"
+  },
+  "split-fiction": {
+    "positive": 78152,
+    "negative": 2341,
+    "total": 80493,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "kingdom-come-deliverance-2": {
+    "positive": 141750,
+    "negative": 9889,
+    "total": 151639,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "doom-the-dark-ages": {
+    "positive": 29933,
+    "negative": 3981,
+    "total": 33914,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "elden-ring-nightreign": {
+    "positive": 109406,
+    "negative": 21763,
+    "total": 131169,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "civilization-vii": {
+    "positive": 22581,
+    "negative": 23563,
+    "total": 46144,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "balatro": {
+    "positive": 160582,
+    "negative": 3571,
+    "total": 164153,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "metaphor-refantazio": {
+    "positive": 23371,
+    "negative": 2711,
+    "total": 26082,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "final-fantasy-vii-rebirth": {
+    "positive": 20898,
+    "negative": 7136,
+    "total": 28034,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "sekiro-shadows-die-twice": {
+    "positive": 251712,
+    "negative": 13057,
+    "total": 264769,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "helldivers-2": {
+    "positive": 638067,
+    "negative": 224041,
+    "total": 862108,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "manor-lords": {
+    "positive": 67086,
+    "negative": 12168,
+    "total": 79254,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "dave-the-diver": {
+    "positive": 141587,
+    "negative": 4987,
+    "total": 146574,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "frostpunk-2": {
+    "positive": 15945,
+    "negative": 5521,
+    "total": 21466,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "persona-3-reload": {
+    "positive": 44599,
+    "negative": 2346,
+    "total": 46945,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "palworld": {
+    "positive": 409603,
+    "negative": 22661,
+    "total": 432264,
+    "owners": "50,000,000 .. 100,000,000"
+  },
+  "stalker-2-heart-of-chornobyl": {
+    "positive": 90534,
+    "negative": 20406,
+    "total": 110940,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "grand-theft-auto-vi": {
+    "positive": 4225,
+    "negative": 1034,
+    "total": 5259,
+    "owners": "200,000 .. 500,000"
+  },
+  "phantom-blade-zero": {
+    "positive": 152567,
+    "negative": 6659,
+    "total": 159226,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "soulcalibur": {
+    "positive": 8178,
+    "negative": 1653,
+    "total": 9831,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "half-life-2-update": {
+    "positive": 2828,
+    "negative": 269,
+    "total": 3097,
+    "owners": "0 .. 20,000"
+  },
+  "metal-gear-solid-2-sons-of-liberty": {
+    "positive": 2104,
+    "negative": 335,
+    "total": 2439,
+    "owners": "50,000 .. 100,000"
+  },
+  "half-life": {
+    "positive": 115173,
+    "negative": 4049,
+    "total": 119222,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "half-life-2": {
+    "positive": 201603,
+    "negative": 4730,
+    "total": 206333,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "red-dead-redemption-2": {
+    "positive": 827907,
+    "negative": 64531,
+    "total": 892438,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "persona-5-royal": {
+    "positive": 91861,
+    "negative": 3424,
+    "total": 95285,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "quake": {
+    "positive": 13728,
+    "negative": 488,
+    "total": 14216,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "command-conquer-old": {
+    "positive": 7649,
+    "negative": 848,
+    "total": 8497,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "chrono-cross-2011": {
+    "positive": 1389,
+    "negative": 829,
+    "total": 2218,
+    "owners": "200,000 .. 500,000"
+  },
+  "diablo": {
+    "positive": 44117,
+    "negative": 18811,
+    "total": 62928,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "grim-fandango": {
+    "positive": 6601,
+    "negative": 652,
+    "total": 7253,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "batman-arkham-city-2": {
+    "positive": 54825,
+    "negative": 2326,
+    "total": 57151,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "the-elder-scrolls-iv-oblivion-game-of-the-year-edi": {
+    "positive": 41040,
+    "negative": 2206,
+    "total": 43246,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "sid-meiers-civilization-iv": {
+    "positive": 2602,
+    "negative": 217,
+    "total": 2819,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "the-elder-scrolls-v-skyrim": {
+    "positive": 213589,
+    "negative": 12729,
+    "total": 226318,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "the-elder-scrolls-iv-oblivion": {
+    "positive": 45828,
+    "negative": 14667,
+    "total": 60495,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "mass-effect-2": {
+    "positive": 187,
+    "negative": 61,
+    "total": 248,
+    "owners": "0 .. 20,000"
+  },
+  "bioshock-infinite": {
+    "positive": 103001,
+    "negative": 7283,
+    "total": 110284,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "grand-theft-auto-vice-city": {
+    "positive": 4225,
+    "negative": 1034,
+    "total": 5259,
+    "owners": "200,000 .. 500,000"
+  },
+  "half-life-alyx": {
+    "positive": 92425,
+    "negative": 1654,
+    "total": 94079,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "hades-2018": {
+    "positive": 283205,
+    "negative": 5868,
+    "total": 289073,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "dwarf-fortress": {
+    "positive": 28232,
+    "negative": 1547,
+    "total": 29779,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "the-last-of-us-part-2": {
+    "positive": 34330,
+    "negative": 3569,
+    "total": 37899,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "homeworld": {
+    "positive": 10582,
+    "negative": 1456,
+    "total": 12038,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "okami": {
+    "positive": 7707,
+    "negative": 606,
+    "total": 8313,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "company-of-heroes": {
+    "positive": 12136,
+    "negative": 752,
+    "total": 12888,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "grand-theft-auto-iii": {
+    "positive": 2801,
+    "negative": 1416,
+    "total": 4217,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "grand-theft-auto-san-andreas": {
+    "positive": 6814,
+    "negative": 2051,
+    "total": 8865,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "persona-5": {
+    "positive": 91861,
+    "negative": 3424,
+    "total": 95285,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "a-monsters-expedition": {
+    "positive": 1557,
+    "negative": 88,
+    "total": 1645,
+    "owners": "100,000 .. 200,000"
+  },
+  "final-fantasy-xii": {
+    "positive": 7832,
+    "negative": 1012,
+    "total": 8844,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "okami-hd-da-shen-jue-jing-ban": {
+    "positive": 7707,
+    "negative": 606,
+    "total": 8313,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "final-fantasy-10": {
+    "positive": 68853,
+    "negative": 10868,
+    "total": 79721,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "sid-meiers-alpha-centauri": {
+    "positive": 423,
+    "negative": 38,
+    "total": 461,
+    "owners": "100,000 .. 200,000"
+  },
+  "splinter-cell-chaos-theory": {
+    "positive": 5083,
+    "negative": 383,
+    "total": 5466,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "galactic-civilizations-ii-ultimate-edition": {
+    "positive": 770,
+    "negative": 188,
+    "total": 958,
+    "owners": "200,000 .. 500,000"
+  },
+  "undertale": {
+    "positive": 305097,
+    "negative": 10719,
+    "total": 315816,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "team-fortress-2": {
+    "positive": 1153921,
+    "negative": 112397,
+    "total": 1266318,
+    "owners": "100,000,000 .. 200,000,000"
+  },
+  "system-shock-2": {
+    "positive": 1646,
+    "negative": 234,
+    "total": 1880,
+    "owners": "100,000 .. 200,000"
+  },
+  "thief-gold": {
+    "positive": 3236,
+    "negative": 255,
+    "total": 3491,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "braid": {
+    "positive": 6466,
+    "negative": 487,
+    "total": 6953,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "modern-warfare": {
+    "positive": 21015,
+    "negative": 1459,
+    "total": 22474,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "grand-theft-auto-v": {
+    "positive": 208698,
+    "negative": 36768,
+    "total": 245466,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "the-witcher-3-wild-hunt": {
+    "positive": 828846,
+    "negative": 30488,
+    "total": 859334,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "journey": {
+    "positive": 33247,
+    "negative": 2078,
+    "total": 35325,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "final-fantasy-vi": {
+    "positive": 4372,
+    "negative": 383,
+    "total": 4755,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "threes": {
+    "positive": 48,
+    "negative": 1,
+    "total": 49,
+    "owners": "0 .. 20,000"
+  },
+  "disco-elysium": {
+    "positive": 111220,
+    "negative": 8886,
+    "total": 120106,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "resident-evil-2-2019": {
+    "positive": 157741,
+    "negative": 4722,
+    "total": 162463,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "battlefield-2": {
+    "positive": 128620,
+    "negative": 132196,
+    "total": 260816,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "tony-hawks-pro-skater-2": {
+    "positive": 3645,
+    "negative": 369,
+    "total": 4014,
+    "owners": "200,000 .. 500,000"
+  },
+  "baldurs-gate": {
+    "positive": 746913,
+    "negative": 24399,
+    "total": 771312,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "ori-and-the-will-of-the-wisps": {
+    "positive": 139362,
+    "negative": 5249,
+    "total": 144611,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "celeste": {
+    "positive": 132100,
+    "negative": 3494,
+    "total": 135594,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "planescape-torment": {
+    "positive": 4542,
+    "negative": 264,
+    "total": 4806,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "freespace-2": {
+    "positive": 245,
+    "negative": 67,
+    "total": 312,
+    "owners": "50,000 .. 100,000"
+  },
+  "splinter-cell": {
+    "positive": 3421,
+    "negative": 483,
+    "total": 3904,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "fallout-3-game-of-the-year-edition": {
+    "positive": 35995,
+    "negative": 8402,
+    "total": 44397,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "call-of-duty": {
+    "positive": 419594,
+    "negative": 294520,
+    "total": 714114,
+    "owners": "50,000,000 .. 100,000,000"
+  },
+  "batman-aa-goty": {
+    "positive": 61462,
+    "negative": 2420,
+    "total": 63882,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "the-longest-journey": {
+    "positive": 1702,
+    "negative": 200,
+    "total": 1902,
+    "owners": "200,000 .. 500,000"
+  },
+  "star-wars-jedi-knight-dark-forces-ii": {
+    "positive": 1509,
+    "negative": 358,
+    "total": 1867,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "mark-of-the-ninja": {
+    "positive": 15360,
+    "negative": 476,
+    "total": 15836,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "fallout-3": {
+    "positive": 14682,
+    "negative": 3450,
+    "total": 18132,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "legacy-of-kain-soul-reaver": {
+    "positive": 2418,
+    "negative": 242,
+    "total": 2660,
+    "owners": "200,000 .. 500,000"
+  },
+  "dragon-age-origins": {
+    "positive": 24945,
+    "negative": 4259,
+    "total": 29204,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "crysis": {
+    "positive": 5108,
+    "negative": 685,
+    "total": 5793,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "dishonored": {
+    "positive": 66744,
+    "negative": 1665,
+    "total": 68409,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "batman-arkham-asylum": {
+    "positive": 21533,
+    "negative": 913,
+    "total": 22446,
+    "owners": "0 .. 20,000"
+  },
+  "dark-souls-ii": {
+    "positive": 29390,
+    "negative": 4214,
+    "total": 33604,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "fez": {
+    "positive": 10974,
+    "negative": 811,
+    "total": 11785,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "resident-evil": {
+    "positive": 26341,
+    "negative": 2156,
+    "total": 28497,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "shovel-knight-treasure-trove": {
+    "positive": 13632,
+    "negative": 682,
+    "total": 14314,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "metal-gear-solid-v-the-phantom-pain": {
+    "positive": 67965,
+    "negative": 6045,
+    "total": 74010,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "tumblestone": {
+    "positive": 154,
+    "negative": 21,
+    "total": 175,
+    "owners": "100,000 .. 200,000"
+  },
+  "rez-infinite": {
+    "positive": 1080,
+    "negative": 102,
+    "total": 1182,
+    "owners": "100,000 .. 200,000"
+  },
+  "ticket-to-ride": {
+    "positive": 401,
+    "negative": 264,
+    "total": 665,
+    "owners": "20,000 .. 50,000"
+  },
+  "death-road-to-canada": {
+    "positive": 8544,
+    "negative": 641,
+    "total": 9185,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "street-fighter-4": {
+    "positive": 353,
+    "negative": 174,
+    "total": 527,
+    "owners": "100,000 .. 200,000"
+  },
+  "disco-elysium-final-cut": {
+    "positive": 111220,
+    "negative": 8886,
+    "total": 120106,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "tetris-effect-connected": {
+    "positive": 8077,
+    "negative": 464,
+    "total": 8541,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "sea-of-stars-2": {
+    "positive": 10863,
+    "negative": 1540,
+    "total": 12403,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "diablo-iv": {
+    "positive": 44117,
+    "negative": 18811,
+    "total": 62928,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "microsoft-flight-simulator": {
+    "positive": 55902,
+    "negative": 14911,
+    "total": 70813,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "the-stanley-parable-ultra-deluxe": {
+    "positive": 32665,
+    "negative": 2046,
+    "total": 34711,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "spelunky-2": {
+    "positive": 18511,
+    "negative": 1385,
+    "total": 19896,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "tetris-effect": {
+    "positive": 8077,
+    "negative": 464,
+    "total": 8541,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "beat-saber": {
+    "positive": 66916,
+    "negative": 3125,
+    "total": 70041,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "ape-escape": {
+    "positive": 129,
+    "negative": 10,
+    "total": 139,
+    "owners": "20,000 .. 50,000"
+  },
+  "shadows-die-twice": {
+    "positive": 251712,
+    "negative": 13057,
+    "total": 264769,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "black-white": {
+    "positive": 530,
+    "negative": 163,
+    "total": 693,
+    "owners": "50,000 .. 100,000"
+  },
+  "deus-ex": {
+    "positive": 23868,
+    "negative": 7029,
+    "total": 30897,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "half-life-2-episode-two": {
+    "positive": 86,
+    "negative": 1,
+    "total": 87,
+    "owners": "0 .. 20,000"
+  },
+  "freedom-force": {
+    "positive": 271,
+    "negative": 174,
+    "total": 445,
+    "owners": "200,000 .. 500,000"
+  },
+  "silent-hunter-iii": {
+    "positive": 2252,
+    "negative": 307,
+    "total": 2559,
+    "owners": "200,000 .. 500,000"
+  },
+  "tadpole-treble": {
+    "positive": 213,
+    "negative": 8,
+    "total": 221,
+    "owners": "20,000 .. 50,000"
+  },
+  "brothers-a-tale-of-two-sons-2": {
+    "positive": 31882,
+    "negative": 1880,
+    "total": 33762,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "sid-meiers-civilization-iii-complete": {
+    "positive": 5237,
+    "negative": 521,
+    "total": 5758,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "stephens-sausage-roll": {
+    "positive": 1547,
+    "negative": 61,
+    "total": 1608,
+    "owners": "100,000 .. 200,000"
+  },
+  "deus-ex-game-of-the-year-edition": {
+    "positive": 13200,
+    "negative": 721,
+    "total": 13921,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "civilization-v": {
+    "positive": 122884,
+    "negative": 5812,
+    "total": 128696,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "into-the-breach": {
+    "positive": 18101,
+    "negative": 1160,
+    "total": 19261,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "portal": {
+    "positive": 173593,
+    "negative": 2566,
+    "total": 176159,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "empire-total-war": {
+    "positive": 15510,
+    "negative": 1786,
+    "total": 17296,
+    "owners": "0 .. 20,000"
+  },
+  "n-nplusplus": {
+    "positive": 2699,
+    "negative": 139,
+    "total": 2838,
+    "owners": "200,000 .. 500,000"
+  },
+  "total-war-shogun-2": {
+    "positive": 22620,
+    "negative": 2332,
+    "total": 24952,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "dota-2": {
+    "positive": 2287917,
+    "negative": 561136,
+    "total": 2849053,
+    "owners": "200,000,000 .. 500,000,000"
+  },
+  "final-fantasy-viii": {
+    "positive": 6937,
+    "negative": 967,
+    "total": 7904,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "mass-effect-3": {
+    "positive": 1646,
+    "negative": 525,
+    "total": 2171,
+    "owners": "200,000 .. 500,000"
+  },
+  "bayonetta": {
+    "positive": 25835,
+    "negative": 2088,
+    "total": 27923,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "spelunky": {
+    "positive": 13567,
+    "negative": 1147,
+    "total": 14714,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "the-room-three": {
+    "positive": 12511,
+    "negative": 619,
+    "total": 13130,
+    "owners": "200,000 .. 500,000"
+  },
+  "world-of-goo": {
+    "positive": 4604,
+    "negative": 258,
+    "total": 4862,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "chained-echoes": {
+    "positive": 6982,
+    "negative": 921,
+    "total": 7903,
+    "owners": "200,000 .. 500,000"
+  },
+  "chicory-a-colorful-tale": {
+    "positive": 3352,
+    "negative": 88,
+    "total": 3440,
+    "owners": "200,000 .. 500,000"
+  },
+  "sonic-adventure-2": {
+    "positive": 21715,
+    "negative": 2386,
+    "total": 24101,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "eloh": {
+    "positive": 1100,
+    "negative": 107,
+    "total": 1207,
+    "owners": "200,000 .. 500,000"
+  },
+  "gravity-circuit": {
+    "positive": 2923,
+    "negative": 150,
+    "total": 3073,
+    "owners": "100,000 .. 200,000"
+  },
+  "dicey-dungeons": {
+    "positive": 9326,
+    "negative": 1177,
+    "total": 10503,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "mark-of-the-ninja-remastered": {
+    "positive": 6381,
+    "negative": 265,
+    "total": 6646,
+    "owners": "200,000 .. 500,000"
+  },
+  "descent-3": {
+    "positive": 67,
+    "negative": 30,
+    "total": 97,
+    "owners": "20,000 .. 50,000"
+  },
+  "grand-theft-aito-vi": {
+    "positive": 4225,
+    "negative": 1034,
+    "total": 5259,
+    "owners": "200,000 .. 500,000"
+  },
+  "call-of-duty-modern-warfare-4": {
+    "positive": 9006,
+    "negative": 4364,
+    "total": 13370,
+    "owners": "0 .. 20,000"
+  },
+  "castlevania-belmonts-curse": {
+    "positive": 7056,
+    "negative": 2046,
+    "total": 9102,
+    "owners": "200,000 .. 500,000"
+  },
+  "valor-mortis": {
+    "positive": 2377,
+    "negative": 560,
+    "total": 2937,
+    "owners": "50,000 .. 100,000"
+  },
+  "monster-hunter-world-2": {
+    "positive": 286124,
+    "negative": 34191,
+    "total": 320315,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "the-curse-of-monkey-island": {
+    "positive": 2776,
+    "negative": 83,
+    "total": 2859,
+    "owners": "200,000 .. 500,000"
+  },
+  "age-of-mythology": {
+    "positive": 19599,
+    "negative": 1996,
+    "total": 21595,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "phantasy-star-online": {
+    "positive": 17030,
+    "negative": 7756,
+    "total": 24786,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "fable-ii": {
+    "positive": 676,
+    "negative": 52,
+    "total": 728,
+    "owners": "50,000 .. 100,000"
+  },
+  "assassins-creed-ii": {
+    "positive": 52687,
+    "negative": 6178,
+    "total": 58865,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "star-control-3": {
+    "positive": 27,
+    "negative": 13,
+    "total": 40,
+    "owners": "20,000 .. 50,000"
+  },
+  "far-cry": {
+    "positive": 9141,
+    "negative": 2087,
+    "total": 11228,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "sacrifice": {
+    "positive": 60451,
+    "negative": 6688,
+    "total": 67139,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "pillars-of-eternity": {
+    "positive": 15058,
+    "negative": 2065,
+    "total": 17123,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "xcom-enemy-unknown": {
+    "positive": 37779,
+    "negative": 2803,
+    "total": 40582,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "prince-of-persia-the-sands-of-time": {
+    "positive": 4437,
+    "negative": 736,
+    "total": 5173,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "morrowind": {
+    "positive": 21490,
+    "negative": 1114,
+    "total": 22604,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "left-4-dead": {
+    "positive": 56859,
+    "negative": 2162,
+    "total": 59021,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "left-4-dead-2": {
+    "positive": 809508,
+    "negative": 20080,
+    "total": 829588,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "star-wars-jedi-knight-ii-jedi-outcast": {
+    "positive": 3709,
+    "negative": 356,
+    "total": 4065,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "rise-of-nations-extended-edition": {
+    "positive": 12868,
+    "negative": 730,
+    "total": 13598,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "dark-souls": {
+    "positive": 265561,
+    "negative": 15771,
+    "total": 281332,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "grandia": {
+    "positive": 1560,
+    "negative": 177,
+    "total": 1737,
+    "owners": "50,000 .. 100,000"
+  },
+  "deus-ex-human-revolution": {
+    "positive": 23615,
+    "negative": 2087,
+    "total": 25702,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "persona-4-golden": {
+    "positive": 70156,
+    "negative": 2084,
+    "total": 72240,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "mass-effect": {
+    "positive": 13981,
+    "negative": 939,
+    "total": 14920,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "rayman-legends": {
+    "positive": 10438,
+    "negative": 1186,
+    "total": 11624,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "dark-souls-iii": {
+    "positive": 265561,
+    "negative": 15771,
+    "total": 281332,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "max-payne": {
+    "positive": 48937,
+    "negative": 7319,
+    "total": 56256,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "borderlands-2": {
+    "positive": 189991,
+    "negative": 21375,
+    "total": 211366,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "monument-valley": {
+    "positive": 6189,
+    "negative": 120,
+    "total": 6309,
+    "owners": "200,000 .. 500,000"
+  },
+  "horizon-zero-dawn": {
+    "positive": 2760,
+    "negative": 643,
+    "total": 3403,
+    "owners": "50,000 .. 100,000"
+  },
+  "labyrinth-2": {
+    "positive": 4,
+    "negative": 0,
+    "total": 4,
+    "owners": "20,000 .. 50,000"
+  },
+  "what-remains-of-edith-finch": {
+    "positive": 45860,
+    "negative": 2194,
+    "total": 48054,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "nex-machina": {
+    "positive": 1317,
+    "negative": 151,
+    "total": 1468,
+    "owners": "200,000 .. 500,000"
+  },
+  "ratchet-clank-rift-apart": {
+    "positive": 10708,
+    "negative": 1174,
+    "total": 11882,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "portal-2": {
+    "positive": 388976,
+    "negative": 5022,
+    "total": 393998,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "life-is-strange-episode-1-2": {
+    "positive": 36716,
+    "negative": 5164,
+    "total": 41880,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "destiny-2": {
+    "positive": 524335,
+    "negative": 141312,
+    "total": 665647,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "fallout-4": {
+    "positive": 240173,
+    "negative": 52993,
+    "total": 293166,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "limbo": {
+    "positive": 37693,
+    "negative": 3537,
+    "total": 41230,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "payday-2": {
+    "positive": 402308,
+    "negative": 45130,
+    "total": 447438,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "terraria": {
+    "positive": 1224067,
+    "negative": 30895,
+    "total": 1254962,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "grand-theft-auto-iv": {
+    "positive": 158589,
+    "negative": 30918,
+    "total": 189507,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "metro-2033": {
+    "positive": 88998,
+    "negative": 8498,
+    "total": 97496,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "rise-of-the-tomb-raider": {
+    "positive": 122755,
+    "negative": 7500,
+    "total": 130255,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "batman-arkham-knight": {
+    "positive": 105306,
+    "negative": 8279,
+    "total": 113585,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "the-witcher-2-assassins-of-kings-enhanced-edition": {
+    "positive": 73233,
+    "negative": 8438,
+    "total": 81671,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "apex-legends": {
+    "positive": 736556,
+    "negative": 348185,
+    "total": 1084741,
+    "owners": "100,000,000 .. 200,000,000"
+  },
+  "hollow-knight": {
+    "positive": 497308,
+    "negative": 15486,
+    "total": 512794,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "the-witcher-enhanced-edition-directors-cut": {
+    "positive": 73941,
+    "negative": 8725,
+    "total": 82666,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "shadow-of-mordor": {
+    "positive": 59568,
+    "negative": 5032,
+    "total": 64600,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "little-nightmares": {
+    "positive": 49884,
+    "negative": 2700,
+    "total": 52584,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "bioshock-2": {
+    "positive": 10192,
+    "negative": 1373,
+    "total": 11565,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "half-life-2-episode-one": {
+    "positive": 73,
+    "negative": 2,
+    "total": 75,
+    "owners": "0 .. 20,000"
+  },
+  "mirrors-edge": {
+    "positive": 27551,
+    "negative": 3911,
+    "total": 31462,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "hotline-miami": {
+    "positive": 108307,
+    "negative": 3554,
+    "total": 111861,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "outlast": {
+    "positive": 104357,
+    "negative": 3503,
+    "total": 107860,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "hitman": {
+    "positive": 54561,
+    "negative": 7493,
+    "total": 62054,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "far-cry-3": {
+    "positive": 109699,
+    "negative": 15934,
+    "total": 125633,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "deus-ex-mankind-divided": {
+    "positive": 23868,
+    "negative": 7029,
+    "total": 30897,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "path-of-exile": {
+    "positive": 224389,
+    "negative": 27574,
+    "total": 251963,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "marvels-spider-man": {
+    "positive": 30361,
+    "negative": 5721,
+    "total": 36082,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "alan-wake": {
+    "positive": 42232,
+    "negative": 4927,
+    "total": 47159,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "detroit-become-human": {
+    "positive": 229024,
+    "negative": 8488,
+    "total": 237512,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "wolfenstein-the-new-order": {
+    "positive": 43159,
+    "negative": 4052,
+    "total": 47211,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "garrys-mod": {
+    "positive": 1072463,
+    "negative": 33256,
+    "total": 1105719,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "amnesia-the-dark-descent": {
+    "positive": 19731,
+    "negative": 948,
+    "total": 20679,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "saints-row-the-third": {
+    "positive": 46889,
+    "negative": 2191,
+    "total": 49080,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "fallout-new-vegas": {
+    "positive": 205380,
+    "negative": 8751,
+    "total": 214131,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "prey": {
+    "positive": 34541,
+    "negative": 3613,
+    "total": 38154,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "borderlands": {
+    "positive": 35520,
+    "negative": 24508,
+    "total": 60028,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "the-elder-scrolls-v-skyrim-special-edition": {
+    "positive": 213589,
+    "negative": 12729,
+    "total": 226318,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "dishonored-2": {
+    "positive": 39085,
+    "negative": 4305,
+    "total": 43390,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "dont-starve-together": {
+    "positive": 364105,
+    "negative": 19464,
+    "total": 383569,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "hellblade-senuas-sacrifice": {
+    "positive": 60451,
+    "negative": 6688,
+    "total": 67139,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "company-of-heroes-2": {
+    "positive": 56055,
+    "negative": 13289,
+    "total": 69344,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "injustice-gods-among-us-ultimate-edition": {
+    "positive": 8614,
+    "negative": 1303,
+    "total": 9917,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "assassins-creed-iv-black-flag": {
+    "positive": 63829,
+    "negative": 8637,
+    "total": 72466,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "hitman-absolution": {
+    "positive": 47494,
+    "negative": 3307,
+    "total": 50801,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "la-noire": {
+    "positive": 27127,
+    "negative": 4449,
+    "total": 31576,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "super-meat-boy": {
+    "positive": 28674,
+    "negative": 1873,
+    "total": 30547,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "jedi-the-fallen-order": {
+    "positive": 136888,
+    "negative": 18258,
+    "total": 155146,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "for-honor": {
+    "positive": 76151,
+    "negative": 34236,
+    "total": 110387,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "dead-space": {
+    "positive": 21438,
+    "negative": 1743,
+    "total": 23181,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "counter-strike-source": {
+    "positive": 131652,
+    "negative": 4926,
+    "total": 136578,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "metro-last-light-redux": {
+    "positive": 67022,
+    "negative": 6308,
+    "total": 73330,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "just-cause-3": {
+    "positive": 89538,
+    "negative": 15428,
+    "total": 104966,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "metro-redux": {
+    "positive": 88998,
+    "negative": 8498,
+    "total": 97496,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "counter-strike": {
+    "positive": 166211,
+    "negative": 5189,
+    "total": 171400,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "borderlands-the-pre-sequel": {
+    "positive": 25276,
+    "negative": 6678,
+    "total": 31954,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "metal-gear-solid-v-ground-zeroes": {
+    "positive": 11613,
+    "negative": 2098,
+    "total": 13711,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "nierautomata": {
+    "positive": 103527,
+    "negative": 13639,
+    "total": 117166,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "mortal-kombat-x": {
+    "positive": 35341,
+    "negative": 4544,
+    "total": 39885,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "just-cause-2": {
+    "positive": 37128,
+    "negative": 4063,
+    "total": 41191,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "resident-evil-7-biohazard": {
+    "positive": 86517,
+    "negative": 4147,
+    "total": 90664,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "middle-earth-shadow-of-war": {
+    "positive": 79036,
+    "negative": 9857,
+    "total": 88893,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "bastion": {
+    "positive": 26873,
+    "negative": 1420,
+    "total": 28293,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "titanfall-2": {
+    "positive": 248476,
+    "negative": 11190,
+    "total": 259666,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "paladins": {
+    "positive": 293610,
+    "negative": 51585,
+    "total": 345195,
+    "owners": "10,000,000 .. 20,000,000"
+  },
+  "cities-skylines": {
+    "positive": 204766,
+    "negative": 16068,
+    "total": 220834,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "far-cry-5": {
+    "positive": 142478,
+    "negative": 33242,
+    "total": 175720,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "warhammer-vermintide-2": {
+    "positive": 77412,
+    "negative": 13964,
+    "total": 91376,
+    "owners": "5,000,000 .. 10,000,000"
+  },
+  "xcom-2-war-of-the-chosen": {
+    "positive": 2819,
+    "negative": 436,
+    "total": 3255,
+    "owners": "0 .. 20,000"
+  },
+  "path-of-exile-2": {
+    "positive": 180411,
+    "negative": 56024,
+    "total": 236435,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "sulfur": {
+    "positive": 11938,
+    "negative": 1554,
+    "total": 13492,
+    "owners": "200,000 .. 500,000"
+  },
+  "reka": {
+    "positive": 3189,
+    "negative": 594,
+    "total": 3783,
+    "owners": "200,000 .. 500,000"
+  },
+  "enshrouded-2": {
+    "positive": 93856,
+    "negative": 14293,
+    "total": 108149,
+    "owners": "2,000,000 .. 5,000,000"
+  },
+  "valheim": {
+    "positive": 472858,
+    "negative": 31175,
+    "total": 504033,
+    "owners": "20,000,000 .. 50,000,000"
+  },
+  "corsair-cove": {
+    "positive": 3031,
+    "negative": 527,
+    "total": 3558,
+    "owners": "0 .. 20,000"
+  },
+  "gothic-1-remake": {
+    "positive": 26187,
+    "negative": 3211,
+    "total": 29398,
+    "owners": "500,000 .. 1,000,000"
+  },
+  "paralives": {
+    "positive": 19785,
+    "negative": 2286,
+    "total": 22071,
+    "owners": "1,000,000 .. 2,000,000"
+  },
+  "phonopolis": {
+    "positive": 1901,
+    "negative": 135,
+    "total": 2036,
+    "owners": "50,000 .. 100,000"
+  },
+  "dungeon-clawler": {
+    "positive": 2319,
+    "negative": 262,
+    "total": 2581,
+    "owners": "200,000 .. 500,000"
+  },
+  "greedfall-ii-the-dying-world": {
+    "positive": 266,
+    "negative": 207,
+    "total": 473,
+    "owners": "20,000 .. 50,000"
+  },
+  "kletka": {
+    "positive": 2982,
+    "negative": 223,
+    "total": 3205,
+    "owners": "100,000 .. 200,000"
+  },
+  "mewgenics": {
+    "positive": 61437,
+    "negative": 5173,
+    "total": 66610,
+    "owners": "2,000,000 .. 5,000,000"
+  }
+}

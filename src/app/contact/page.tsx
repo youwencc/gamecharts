@@ -1,16 +1,30 @@
 import React from "react";
-import { canonicalPath } from "@/lib/canonical";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getServerLocale } from "@/lib/i18n-server";
 import { Mail, MessageCircle, Bug, Handshake, Lightbulb, Clock } from "lucide-react";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalPath("/contact") },
-  title: "联系我们 | Contact",
-  description:
-    "联系 gamecharts.cc：数据纠错、商务合作、功能建议。QQ 2591735711 / 邮箱 2591735711@qq.com / 微信 e259800。",
-};
+export const metadata: Metadata = (() => {
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  return isEn
+    ? {
+        title: "Contact Us",
+        description: "Reach gamecharts.cc for data corrections, partnerships or feature ideas: QQ 2591735711 / email 2591735711@qq.com / WeChat e259800.",
+        alternates: {
+          canonical: canonicalPath("/contact"),
+          languages: languageAlternates("/contact"),
+        },
+      }
+    : {
+        title: "联系我们",
+        description: "联系 gamecharts.cc：数据纠错、商务合作、功能建议。QQ 2591735711 / 邮箱 2591735711@qq.com / 微信 e259800。",
+        alternates: {
+          canonical: canonicalPath("/contact"),
+          languages: languageAlternates("/contact"),
+        },
+      };
+})();
 
 const CONTACT_QQ = "2591735711";
 const CONTACT_EMAIL = "2591735711@qq.com";

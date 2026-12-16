@@ -1,17 +1,31 @@
 import React from "react";
-import { canonicalPath } from "@/lib/canonical";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import type { Metadata } from "next";
 import { getServerLocale } from "@/lib/i18n-server";
 import type { Locale } from "@/lib/i18n";
 import { getBlogPosts } from "@/lib/queries";
 import { BlogListClient } from "@/components/BlogListClient";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalPath("/blog") },
-  title: "编辑专栏 | Editorial Blog",
-  description:
-    "周更原创游戏专栏：年度十大游戏数据复盘、New 100 黑马爬升趋势解读，以及理性选购的「A vs B 值不值」硬核对比。",
-};
+export const metadata: Metadata = (() => {
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  return isEn
+    ? {
+        title: "Editorial Blog",
+        description: "Weekly essays on the numbers behind the charts: year-end Top 10 retrospectives, New 100 breakout climbers and head-to-head worth-it comparisons.",
+        alternates: {
+          canonical: canonicalPath("/blog"),
+          languages: languageAlternates("/blog"),
+        },
+      }
+    : {
+        title: "编辑专栏",
+        description: "周更原创游戏专栏：年度十大游戏数据复盘、New 100 黑马爬升趋势解读，以及理性选购的「A vs B 值不值」硬核对比。",
+        alternates: {
+          canonical: canonicalPath("/blog"),
+          languages: languageAlternates("/blog"),
+        },
+      };
+})();
 
 export default async function BlogIndexPage() {
   const [locale, posts] = await Promise.all([getServerLocale(), getBlogPosts()]);

@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
+import { QueuedImage } from "./QueuedImage";
 import Link from "next/link";
 import type { Chart } from "@/db/schema";
 import type { ChartEntryWithGame, ChartWithPreview } from "@/lib/queries";
@@ -372,7 +373,7 @@ export function ChartView({
                     href={`/games/${game.slug}`}
                     className="relative block aspect-[16/10] w-full shrink-0 overflow-hidden bg-slate-100 sm:aspect-auto sm:w-52"
                   >
-                    <img
+                    <QueuedImage
                       src={game.coverImage}
                       alt={title}
                       style={{ objectPosition: game.coverPosition }}
@@ -416,7 +417,7 @@ export function ChartView({
                             </h3>
                           </Link>
                           <p className="truncate text-[11px] text-slate-500">
-                            {gameAltTitleLoc(game, locale)} · {gameGenresLoc(game, locale).join(" / ")}
+                            {[gameAltTitleLoc(game, locale), gameGenresLoc(game, locale).join(" / ")].filter(Boolean).join(" · ")}
                           </p>
                         </div>
                         <div className="text-right shrink-0 tabular-nums">
@@ -499,7 +500,7 @@ export function ChartView({
           ) : (
             <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xs">
               <div className="hidden lg:block">
-                <table className="w-full border-collapse text-left">
+                <table className="w-full table-fixed border-collapse text-left">
                   <thead>
                     <tr className="border-b border-slate-200 bg-slate-50/90 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
                       <th className="w-14 py-3 pl-4 pr-2 text-center">{isEn ? "Rank" : "名次"}</th>
@@ -530,7 +531,7 @@ export function ChartView({
                           ? "Best Price"
                           : <><span className="xl:hidden">最低价</span><span className="hidden xl:inline">当前最低价</span></>}
                       </th>
-                      <th className="w-28 py-3 pl-2 pr-4 text-right">{isEn ? "Actions" : "操作"}</th>
+                      <th className="w-32 py-3 pl-2 pr-4 text-right">{isEn ? "Actions" : "操作"}</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-sm">
@@ -558,10 +559,9 @@ export function ChartView({
                           <td className="px-3 py-3">
                             <div className="flex items-center gap-3 min-w-0">
                               <Link href={`/games/${game.slug}`} className="shrink-0">
-                                <img
+                                <QueuedImage
                                   src={game.coverImage}
                                   alt={title}
-                                  loading="lazy"
                                   style={{ objectPosition: game.coverPosition }}
                                   className="h-10 w-[72px] rounded-lg object-cover border border-slate-200/80 transition group-hover:scale-[1.03]"
                                 />
@@ -581,10 +581,14 @@ export function ChartView({
                                   )}
                                 </div>
                                 <div className="mt-0.5 flex flex-wrap items-center gap-1 text-[11px] text-slate-500">
-                                  <span className="truncate max-w-[190px]">
-                                    {gameAltTitleLoc(game, locale)}
-                                  </span>
-                                  <span className="text-slate-300">·</span>
+                                  {gameAltTitleLoc(game, locale) && (
+                                    <>
+                                      <span className="truncate max-w-[190px]">
+                                        {gameAltTitleLoc(game, locale)}
+                                      </span>
+                                      <span className="text-slate-300">·</span>
+                                    </>
+                                  )}
                                   <span>{gameGenresLoc(game, locale).slice(0, 2).join("/")}</span>
                                   <span className="hidden xl:inline text-slate-300">·</span>
                                   <span className="hidden xl:inline text-slate-400">

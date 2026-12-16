@@ -349,14 +349,14 @@ export function CompareToolClient({
 
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
         <div className="lg:col-span-7 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xs">
-          <table className="w-full border-collapse text-sm">
+          <table className="w-full table-fixed border-collapse text-sm">
             <thead>
               <tr className="border-b border-slate-200 bg-slate-50 text-xs font-bold">
                 <th className="py-3 pl-4 text-left text-slate-500 w-36">
                   {isEn ? "Metric" : "对比维度"}
                 </th>
-                <th className="px-3 py-3 text-center text-indigo-700">{titleA}</th>
-                <th className="px-3 py-3 text-center text-emerald-700">{titleB}</th>
+                <th className="px-3 py-3 text-center text-indigo-700 truncate" title={titleA}>{titleA}</th>
+                <th className="px-3 py-3 text-center text-emerald-700 truncate" title={titleB}>{titleB}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100 text-xs sm:text-sm tabular-nums">

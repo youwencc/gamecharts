@@ -17,6 +17,8 @@ import {
   dealsJson,
   gamesById,
   gamesJson,
+  gameIntrosBySlug,
+  jpgCover,
   userReviewsJson,
 } from "@/data/content";
 import { getGameSpecsBySlug } from "@/data/game-specs";
@@ -197,6 +199,7 @@ function getGameDetailBySlug(slug: string) {
     standings,
     reviews,
     similarGames,
+    intro: gameIntrosBySlug[slug] ?? null,
     specs: getGameSpecsBySlug(slug),
   };
 }
@@ -299,4 +302,5 @@ export {
   getHomePageData,
   getBlogPosts,
   getBlogPostBySlug,
+  jpgCover,
 };

@@ -1,5 +1,5 @@
 import React from "react";
-import { canonicalPath } from "@/lib/canonical";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import Link from "next/link";
 import { getHomePageData } from "@/lib/queries";
 import { getServerLocale } from "@/lib/i18n-server";
@@ -31,16 +31,28 @@ export const metadata: Metadata = (() => {
   const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
   return isEn
     ? {
-        title: "Global Game Charts Top 100 · New Releases 100 · Price Tracker | gamecharts",
+        title: {
+          absolute:
+            "Global Game Charts_Discover Best-Selling Games_Reviews & Screenshots - gamecharts",
+        },
         description:
-          "Global video game rankings built on RAWG, Metacritic and Steam data: Top 100 overall, New Releases 100 (rolling 12 months), daily multi-store all-time-low price comparison and head-to-head game comparison tools. Ranking criteria are published in full.",
-        alternates: { canonical: canonicalPath("/") },
+          "gamecharts recalculates global game charts weekly, tracking 1000+ PC/console games with critic scores, player reviews, gameplay screenshots and all-time lows from 6 stores — helping you discover the world's best-selling games.",
+        alternates: {
+          canonical: canonicalPath("/"),
+          languages: languageAlternates("/"),
+        },
       }
     : {
-        title: "全球游戏排行榜 Top 100 · 新游100 · 今日史低比价 | gamecharts",
+        title: {
+          absolute:
+            "全球游戏排行榜_发现畅销好游戏_口碑评测与实况截图 - gamecharts",
+        },
         description:
-          "聚合 RAWG、Metacritic 与 Steam 数据的全球游戏排行榜：Top 100 总榜、近 90 天新游黑马榜、每日多商店史低比价与游戏对比工具，排序口径全程公开。",
-        alternates: { canonical: canonicalPath("/") },
+          "每周重算全球游戏口碑榜单，收录上千款 PC/主机游戏的媒体评分、玩家评价、实况截图与 6 家商店史低价格，帮你发现世界畅销好游戏。",
+        alternates: {
+          canonical: canonicalPath("/"),
+          languages: languageAlternates("/"),
+        },
       };
 })();
 import { HeroTop10Carousel } from "@/components/HeroTop10Carousel";
@@ -117,7 +129,7 @@ export default async function HomePage() {
                 {isEn ? (
                   <>
                     Global Game Rankings,{" "}
-                    <span className="text-indigo-600">Data-Backed</span> · Editor-Curated
+                    <span className="text-indigo-600">Data-Backed</span> · Editor-Selected
                   </>
                 ) : (
                   <>全球游戏排行榜</>
@@ -241,7 +253,7 @@ export default async function HomePage() {
                         {isFeatured
                           ? isEn
                             ? "Featured"
-                            : "差异化重磅"
+                            : "重点榜单"
                           : cadenceLoc(chart.updateCadence, locale)}
                       </span>
                     </div>

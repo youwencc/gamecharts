@@ -34,20 +34,41 @@ const walk = (dir) => {
 const mb = (n) => (n / 1048576).toFixed(1) + "MB";
 let totalBefore = 0;
 let totalAfter = 0;
+let webpWritten = 0;
+let webpBytes = 0;
 
 // Small batches avoid libvips thread/file-handle storms on 500+ files
 const BATCH = 16;
 
 const compressOne = async (f, maxW, quality, skipUnder) => {
   const before = statSync(f).size;
-  if (before <= skipUnder) return { before, after: before, state: "skip" };
+  if (before <= skipUnder) {
+    // Already small enough — still emit the webp twin so the site can serve
+    // one uniform format (jpg stays for og:image / crawlers / fallback).
+    if (!/\.png$/i.test(f)) {
+      const webpPath = f.replace(/\.(jpe?g)$/i, ".webp");
+      if (!existsSync(webpPath)) {
+        try {
+          const buf = await sharp(readFileSync(f))
+            .webp({ quality: Math.max(60, quality - 4) })
+            .toBuffer();
+          writeFileSync(webpPath, buf);
+          webpWritten++;
+          webpBytes += buf.length;
+        } catch {
+          /* keep going: twin is best-effort */
+        }
+      }
+    }
+    return { before, after: before, state: "skip" };
+  }
   try {
     // Read fully into memory once: libvips stream decoding re-opens the file,
     // which collides with AV/snapshot scanners on freshly written images.
     const raw = readFileSync(f);
     const meta = await sharp(raw).metadata();
-    const buf = await sharp(raw)
-      .resize({ width: maxW, withoutEnlargement: true })
+    const resized = sharp(raw).resize({ width: maxW, withoutEnlargement: true });
+    const buf = await resized
       .jpeg({ quality, mozjpeg: true, chromaSubsampling: "4:2:0" })
       .toBuffer();
     // Write only when clearly smaller, or when the image is oversized
@@ -55,6 +76,19 @@ const compressOne = async (f, maxW, quality, skipUnder) => {
       const tmp = f + ".opt";
       writeFileSync(tmp, buf);
       renameSync(tmp, f); // atomic replace, never a half-written jpg
+      // WebP twin for the site pages (src/lib/data mapping prefers .webp);
+      // the .jpg stays for og:image / JSON-LD / crawler fallbacks.
+      if (!/\.png$/i.test(f)) {
+        const webpBuf = await sharp(raw)
+          .resize({ width: maxW, withoutEnlargement: true })
+          .webp({ quality: Math.max(60, quality - 4) })
+          .toBuffer();
+        if (webpBuf.length < before) {
+          writeFileSync(f.replace(/\.(jpe?g)$/i, ".webp"), webpBuf);
+          webpWritten++;
+          webpBytes += webpBuf.length;
+        }
+      }
       return { before, after: buf.length, state: "ok" };
     }
     return { before, after: before, state: "skip" };
@@ -93,5 +127,8 @@ for (const { dir, maxW, quality, skipUnder } of SPECS) {
 
 const pct = totalBefore ? Math.round((1 - totalAfter / totalBefore) * 100) : 0;
 console.log(`optimize-images TOTAL: ${mb(totalBefore)} -> ${mb(totalAfter)} (-${pct}%)`);
+console.log(
+  `webp twins: ${webpWritten} files, ${mb(webpBytes)} total`
+);
 if (totalAfter === 0 && totalBefore === 0) process.exit(0);
 

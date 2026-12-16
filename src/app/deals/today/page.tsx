@@ -1,16 +1,32 @@
 import React from "react";
 import type { Metadata } from "next";
+import { canonicalPath, languageAlternates } from "@/lib/canonical";
 import { getDealsWithGames } from "@/lib/queries";
 import { getServerLocale } from "@/lib/i18n-server";
 import { DATA_SNAPSHOT_DATE } from "@/lib/constants";
 import { DealsTableClient } from "@/components/DealsTableClient";
 import { Calendar, Flame, MousePointerClick, Percent, Tag } from "lucide-react";
 
-export const metadata: Metadata = {
-  title: `今日史低优惠（${DATA_SNAPSHOT_DATE}）| Today's All-Time Lows`,
-  description:
-    "每日自动更新全球正版游戏历史最低价清单，支持按商店、类型与人民币预算快速筛选。",
-};
+export const metadata: Metadata = (() => {
+  const isEn = process.env.NEXT_PUBLIC_LOCALE === "en";
+  return isEn
+    ? {
+        title: "Today's All-Time Lows",
+        description: "Games hitting new all-time lows today, updated daily with 30-day price context.",
+        alternates: {
+          canonical: canonicalPath("/deals/today"),
+          languages: languageAlternates("/deals/today"),
+        },
+      }
+    : {
+        title: "今日史低",
+        description: "今日刷新历史最低价的游戏清单：与近 30 天价格对照，每天更新。",
+        alternates: {
+          canonical: canonicalPath("/deals/today"),
+          languages: languageAlternates("/deals/today"),
+        },
+      };
+})();
 
 export default async function TodayDealsPage() {
   const [locale, allDeals] = await Promise.all([
