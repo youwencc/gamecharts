@@ -500,7 +500,7 @@ export function ChartView({
           ) : (
             <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xs">
               <div className="hidden lg:block">
-                <table className="w-full border-collapse text-left">
+                <table className="w-full table-fixed border-collapse text-left">
                   <thead>
                     <tr className="border-b border-slate-200 bg-slate-50/90 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
                       <th className="w-14 py-3 pl-4 pr-2 text-center">{isEn ? "Rank" : "名次"}</th>
@@ -531,7 +531,7 @@ export function ChartView({
                           ? "Best Price"
                           : <><span className="xl:hidden">最低价</span><span className="hidden xl:inline">当前最低价</span></>}
                       </th>
-                      <th className="w-28 py-3 pl-2 pr-4 text-right">{isEn ? "Actions" : "操作"}</th>
+                      <th className="w-32 py-3 pl-2 pr-4 text-right">{isEn ? "Actions" : "操作"}</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-sm">
