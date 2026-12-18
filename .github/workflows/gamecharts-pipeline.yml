@@ -104,8 +104,16 @@ jobs:
             echo "no data changes today"
           else
             git commit -m "chore(data): daily refresh $(date -u +%F)"
-            git pull --rebase origin master
-            git push
+            ok=false
+            for attempt in 1 2 3; do
+              if git pull --rebase origin master && git push; then ok=true; break; fi
+              echo "push attempt $attempt failed, retrying in 20s"
+              sleep 20
+            done
+            if [ "$ok" != true ]; then
+              echo "push failed after 3 attempts"
+              exit 1
+            fi
             echo "has_changes=true" >> "$GITHUB_OUTPUT"
             echo "commit_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           fi
