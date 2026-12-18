@@ -4,7 +4,7 @@
 // - skips files already under budget; only writes when meaningfully smaller
 // - never touches public/ originals: git source stays untouched, output shrinks
 // Wired into tools/build-all.mjs (runs on CI + local before wrangler deploy).
-import { readdirSync, statSync, existsSync, writeFileSync, readFileSync, renameSync } from "node:fs";
+import { readdirSync, statSync, existsSync, writeFileSync, readFileSync, renameSync, copyFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 const sharp = (await import("sharp")).default;
@@ -18,9 +18,8 @@ if (!existsSync(OUT)) {
 const SPECS = [
   { dir: join(OUT, "images", "covers"), maxW: 640, quality: 72, skipUnder: 60 * 1024 },
   { dir: join(OUT, "images", "screenshots"), maxW: 1280, quality: 78, skipUnder: 120 * 1024 },
-  // en mirror (build-all copies it into out/en BEFORE this script runs)
-  { dir: join(OUT, "en", "images", "covers"), maxW: 640, quality: 72, skipUnder: 60 * 1024 },
-  { dir: join(OUT, "en", "images", "screenshots"), maxW: 1280, quality: 78, skipUnder: 120 * 1024 },
+  // en mirror: NOT compressed again — after the zh pass below, every
+  // out/images file is copied to out/en/images (same bytes, no sharp run).
 ];
 
 const walk = (dir) => {
@@ -130,5 +129,24 @@ console.log(`optimize-images TOTAL: ${mb(totalBefore)} -> ${mb(totalAfter)} (-${
 console.log(
   `webp twins: ${webpWritten} files, ${mb(webpBytes)} total`
 );
+
+// Mirror the compressed zh images into the en build instead of re-running
+// sharp over the same bytes. jpg + webp twins are copied; en build pages
+// reference the same basenames so nothing else changes.
+const EN_IMG = join(OUT, "en", "images");
+if (existsSync(join(OUT, "en"))) {
+  let copied = 0;
+  for (const name of ["covers", "screenshots"]) {
+    const srcDir = join(OUT, "images", name);
+    const dstDir = join(EN_IMG, name);
+    if (!existsSync(srcDir)) continue;
+    mkdirSync(dstDir, { recursive: true });
+    for (const f of walk(srcDir)) {
+      copyFileSync(f, join(dstDir, f.slice(srcDir.length + 1)));
+      copied++;
+    }
+  }
+  console.log(`en mirror: ${copied} images copied from zh (no second compression)`);
+}
 if (totalAfter === 0 && totalBefore === 0) process.exit(0);
 

@@ -1,8 +1,13 @@
 // Refresh games.json with real RAWG data and download real cover images.
 // Usage:
-//   node tools/refresh-data.mjs --dry-run          # preview changes, write nothing
-//   RAWG_API_KEY=xxx node tools/refresh-data.mjs   # apply for all games
-//   node tools/refresh-data.mjs --only=slug1,slug2 # limit to specific slugs
+//   node tools/refresh-data.mjs --dry-run            # preview changes, write nothing
+//   RAWG_API_KEY=xxx node tools/refresh-data.mjs     # apply for all games (full fields)
+//   node tools/refresh-data.mjs --only=slug1,slug2   # limit to specific slugs
+//   node tools/refresh-data.mjs --active             # fast daily pass: recent releases /
+//                                                    # upcoming / top-rated, score fields only
+//   node tools/refresh-data.mjs --rotate=60          # cold-library rotation: 60 games per
+//                                                    # UTC day, full catalog every ~10 days
+//   node tools/refresh-data.mjs --concurrency=4      # parallel workers (default 4)
 //
 // Behavior:
 // - Search RAWG by exact English title; only exact (case-insensitive) matches
@@ -30,6 +35,14 @@ const args = process.argv.slice(2);
 const DRY_RUN = args.includes("--dry-run");
 const onlyArg = args.find((a) => a.startsWith("--only="));
 const ONLY = onlyArg ? onlyArg.slice(7).split(",") : null;
+const concArg = args.find((a) => a.startsWith("--concurrency="));
+const CONCURRENCY = Math.max(1, Math.min(8, concArg ? parseInt(concArg.slice(14), 10) || 4 : 4));
+const ACTIVE = args.includes("--active");
+const rotArg = args.find((a) => a.startsWith("--rotate="));
+const ROTATE = rotArg ? Math.max(1, parseInt(rotArg.slice(9), 10) || 0) : 0;
+// --active is the fast daily pass: refresh score/date fields only, skip all
+// image downloads (covers/shots are filled by --rotate and backfill scripts).
+const SCORES_ONLY = ACTIVE;
 const API_KEY = process.env.RAWG_API_KEY || "";
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -71,9 +84,33 @@ async function main() {
   }
 
   const games = JSON.parse(readFileSync(GAMES_JSON, "utf8"));
-  const targets = ONLY ? games.filter((g) => ONLY.includes(g.slug)) : games;
+  // Target selection: --only wins, then --rotate (deterministic UTC-day slices
+  // of the id-sorted catalog; whole library covered every N games per day),
+  // --active narrows to games worth a daily refresh, default = everything.
+  let targets;
+  if (ONLY) {
+    targets = games.filter((g) => ONLY.includes(g.slug));
+  } else if (ROTATE > 0) {
+    // Deterministic chunks: catalog split into ceil(N/ROTATE) blocks, each UTC
+    // day takes one block, so the whole library is covered in ~N/ROTATE days.
+    const sorted = [...games].sort((a, b) => a.id - b.id);
+    const dayIndex = Math.floor(Date.now() / 86400000);
+    const numChunks = Math.ceil(sorted.length / ROTATE);
+    const start = (dayIndex % numChunks) * ROTATE;
+    targets = sorted.slice(start, start + ROTATE);
+  } else if (ACTIVE) {
+    const cutoff = new Date(Date.now() - 365 * 86400000).toISOString().slice(0, 10);
+    targets = games.filter(
+      (g) => g.isNewRelease || g.isUpcoming || (g.releaseDate && g.releaseDate >= cutoff)
+    );
+  } else {
+    targets = games;
+  }
   console.log(
-    `refresh-data: ${targets.length}/${games.length} games | mode=${DRY_RUN ? "DRY-RUN" : "APPLY"}`
+    `refresh-data: ${targets.length}/${games.length} games | mode=${DRY_RUN ? "DRY-RUN" : "APPLY"}` +
+      (SCORES_ONLY ? " | scores-only" : "") +
+      (ROTATE ? ` | rotate=${ROTATE}/day` : "") +
+      ` | concurrency=${CONCURRENCY}`
   );
 
   if (!DRY_RUN) {
@@ -85,7 +122,7 @@ async function main() {
   let skipped = 0;
   let failed = 0;
 
-  for (const game of targets) {
+  const refreshOne = async (game) => {
     const label = `${game.slug} (${game.titleEn})`;
     try {
       const hit = await rawgSearch(game.titleEn);
@@ -108,12 +145,15 @@ async function main() {
           changes.push(`metacritic ${game.metacritic} -> ${mc}`);
           game.metacritic = mc;
         }
-        if (hit.background_image) {
+        if (hit.background_image && !SCORES_ONLY) {
           const coverPath = `/images/covers/${game.slug}.jpg`;
-          if (DRY_RUN) {
+          const destFile = join(COVERS_DIR, `${game.slug}.jpg`);
+          if (ROTATE > 0 && existsSync(destFile)) {
+            // Rotation keeps existing covers (no new git blobs day over day);
+            // full refresh (--only / no flag) still replaces them.
+          } else if (DRY_RUN) {
             changes.push(`cover -> ${coverPath} (download skipped in dry-run)`);
           } else {
-            const destFile = join(COVERS_DIR, `${game.slug}.jpg`);
             const bytes = await downloadCover(hit.background_image, destFile);
             game.coverImage = coverPath;
             changes.push(`cover -> ${coverPath} (${Math.round(bytes / 1024)}KB)`);
@@ -121,7 +161,7 @@ async function main() {
         }
         // Gameplay screenshots: short_screenshots[0] mirrors the cover, keep
         // [1..4]. Skip games that already have shots (idempotent refresh).
-        const shots = (hit.short_screenshots || []).slice(1, 5);
+        const shots = SCORES_ONLY ? [] : (hit.short_screenshots || []).slice(1, 5);
         if (shots.length > 0 && (game.screenshotsJson || []).length === 0) {
           const paths = [];
           for (const s of shots) {
@@ -158,8 +198,20 @@ async function main() {
       console.error(`FAIL  ${label}: ${err.message}`);
       failed++;
     }
-    await sleep(350); // stay friendly to RAWG rate limits
-  }
+  };
+
+  // Parallel workers over the target list. Shared mutable state (game rows +
+  // counters) stays single-threaded per event-loop turn, so plain ++ is safe.
+  // A small stagger between worker starts keeps RAWG burst traffic friendly.
+  let cursor = 0;
+  const workers = Array.from({ length: Math.min(CONCURRENCY, targets.length) }, async (_, w) => {
+    if (w > 0) await sleep(120 * w);
+    while (cursor < targets.length) {
+      const game = targets[cursor++];
+      await refreshOne(game);
+    }
+  });
+  await Promise.all(workers);
 
   if (!DRY_RUN) {
     writeFileSync(GAMES_JSON, JSON.stringify(games, null, 2) + "\n");

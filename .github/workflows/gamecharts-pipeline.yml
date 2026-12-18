@@ -1,47 +1,38 @@
-name: weekly-refresh
+name: data-refresh
 
-# Manual dispatch supported: expandCount / minMeta / maxMeta inputs.
+# Daily incremental pipeline: active + rotation RAWG refresh -> charts ->
+# incremental backfills -> commit -> build (zh + /en mirror) -> Cloudflare
+# Pages. Mondays add catalog expansion; manual dispatch supports full mode.
 # (Touching this comment forces GitHub to re-parse triggers.)
+
 on:
   schedule:
-    - cron: "0 3 * * 1" # Every Monday 03:00 UTC (11:00 Beijing)
+    - cron: "30 2 * * *" # daily 02:30 UTC (10:30 Beijing)
   workflow_dispatch:
     inputs:
+      mode:
+        description: "daily = active+rotation refresh | full = whole catalog + expansion"
+        default: "daily"
       expandCount:
-        description: "New games to add via expand-catalog (0 = skip expansion)"
-        default: "0"
+        description: "New games to add via expand-catalog (full mode only)"
+        default: "10"
       minMeta:
         description: "Min metacritic for expand-catalog candidates"
         default: "70"
-      maxMeta:
-        description: "Max metacritic for expand-catalog candidates (0 = no cap)"
-        default: "0"
-      order:
-        description: "RAWG ordering: -metacritic (default) | -added (popularity) | -released"
-        default: "-"
-      dates:
-        description: "Release date range, e.g. 2026-09-11,2026-12-10 (optional)"
-        default: "-"
-      genre:
-        description: "RAWG genre filter, e.g. racing, indie, strategy (optional)"
-        default: "-"
-      batch:
-        description: "Run multi-segment refill batch (years 2024/2025 + weak genres)"
-        default: "0"
-      refreshExisting:
-        description: "OPT-IN: re-fetch RAWG data for EXISTING games (replaces their covers/screenshots). Off by default — scheduled runs never modify live games."
-        default: "0"
 
 concurrency:
-  group: weekly-refresh
-  cancel-in-progress: true
+  group: data-refresh
+  cancel-in-progress: false
 
 permissions:
   contents: write
 
 jobs:
-  refresh:
+  collect:
     runs-on: ubuntu-latest
+    outputs:
+      has_changes: ${{ steps.commit.outputs.has_changes }}
+      commit_sha: ${{ steps.commit.outputs.commit_sha }}
     steps:
       - uses: actions/checkout@v4
 
@@ -55,74 +46,96 @@ jobs:
       - name: Sync latest before working (avoid rebase conflicts later)
         run: git pull --rebase --autostash origin master
 
-      - name: Refresh RAWG data for existing games (manual opt-in only; scheduled runs skip — old covers/screenshots must never be replaced)
-        if: github.event_name == 'workflow_dispatch' && github.event.inputs.refreshExisting == '1'
+      - name: Refresh active games (recent/upcoming/top, score fields, 4 workers)
         env:
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
-        run: npm run refresh-data
+        run: node tools/refresh-data.mjs --active --concurrency=4
 
-      - name: "Expand catalog (scheduled: 10 games rated ~90; manual: user inputs)"
+      - name: Refresh rotation slice (60 games/day, fills missing covers/shots only)
+        env:
+          RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
+        run: node tools/refresh-data.mjs --rotate=60 --concurrency=4
+
+      - name: Expand catalog (Mondays + manual full mode)
         env:
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
           EVT: ${{ github.event_name }}
-          IN_COUNT: ${{ github.event.inputs.expandCount }}
-          IN_MIN: ${{ github.event.inputs.minMeta }}
-          IN_MAX: ${{ github.event.inputs.maxMeta }}
-          IN_ORDER: ${{ github.event.inputs.order }}
-          IN_DATES: ${{ github.event.inputs.dates }}
-          IN_GENRE: ${{ github.event.inputs.genre }}
-          IN_BATCH: ${{ github.event.inputs.batch }}
+          MODE: ${{ inputs.mode }}
+          IN_COUNT: ${{ inputs.expandCount }}
+          IN_MIN: ${{ inputs.minMeta }}
         run: |
-          if [ "$EVT" = "schedule" ]; then
-            node tools/expand-catalog.mjs --count=10 --min-meta=88 --max-meta=94
-          elif [ "$IN_BATCH" = "1" ]; then
-            # Multi-segment refill: year pools + weak genres, until each hits 100 in pool
-            node tools/expand-catalog.mjs --count=110 --min-meta=78 --order=-metacritic --dates=2024-01-01,2024-12-31
-            node tools/expand-catalog.mjs --count=110 --min-meta=78 --order=-metacritic --dates=2025-01-01,2025-12-31
-            node tools/expand-catalog.mjs --count=110 --min-meta=75 --order=-released --dates=2026-01-01,2026-12-12
-            node tools/expand-catalog.mjs --count=130 --min-meta=55 --order=-released --dates=2025-12-12,2026-12-12
-            node tools/expand-catalog.mjs --count=100 --min-meta=70 --order=-added --genre=racing
-            node tools/expand-catalog.mjs --count=100 --min-meta=70 --order=-added --genre=roguelike
-            node tools/expand-catalog.mjs --count=100 --min-meta=70 --order=-added --genre=simulation
-            node tools/expand-catalog.mjs --count=90 --min-meta=70 --order=-added --genre=platformer
-            node tools/expand-catalog.mjs --count=90 --min-meta=70 --order=-added --genre=fighting
-            node tools/expand-catalog.mjs --count=90 --min-meta=70 --order=-added --genre=puzzle
+          IS_MON=$(date -u +%u)
+          if [ "$EVT" = "workflow_dispatch" ] && [ "$MODE" = "full" ]; then
+            node tools/expand-catalog.mjs --count="$IN_COUNT" --min-meta="$IN_MIN"
+          elif [ "$EVT" = "schedule" ] && [ "$IS_MON" = "1" ]; then
+            node tools/expand-catalog.mjs --count=10 --min-meta=70
           else
-            EXTRA=""
-            if [ -n "$IN_ORDER" ] && [ "$IN_ORDER" != "-" ]; then EXTRA="$EXTRA --order=$IN_ORDER"; fi
-            if [ -n "$IN_DATES" ] && [ "$IN_DATES" != "-" ]; then EXTRA="$EXTRA --dates=$IN_DATES"; fi
-            if [ -n "$IN_GENRE" ] && [ "$IN_GENRE" != "-" ]; then EXTRA="$EXTRA --genre=$IN_GENRE"; fi
-            node tools/expand-catalog.mjs --count="$IN_COUNT" --min-meta="$IN_MIN" --max-meta="$IN_MAX" $EXTRA
+            echo "expansion skipped (not Monday / not full mode)"
           fi
 
       - name: Rebuild top-100 & new-100 chart entries from game pool
         run: node tools/rebuild-charts.mjs
 
-      - name: Backfill real prices + PC specs (CheapShark / Steam)
+      - name: Backfill real prices + PC specs (CheapShark / Steam, incremental)
         run: node tools/backfill-prices-specs.mjs
 
-      - name: Backfill zh player reviews (Steam appreviews)
+      - name: Backfill zh player reviews (Steam appreviews, incremental state)
         run: node tools/backfill-steam-reviews.mjs
 
-      - name: Backfill gameplay screenshots (RAWG short_screenshots)
+      - name: Backfill gameplay screenshots (skips games that already have shots)
         env:
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
         run: node tools/backfill-screenshots.mjs
 
-      - name: Backfill real covers (Steam library art)
+      - name: Backfill real covers (Steam library art, skips existing)
         run: node tools/backfill-covers.mjs
 
-      - name: Image integrity guard (fail build if any referenced image is missing or any game row was lost)
+      - name: Image integrity guard (fail if any referenced image is missing or any game row was lost)
         run: node tools/verify-image-refs.mjs
 
       - name: Commit data changes (append-only; deletions are never committed)
+        id: commit
         run: |
           git config user.name "data-bot"
           git config user.email "bot@gamecharts.cc"
           git add --no-all src/data public/images/covers public/images/screenshots
-          git diff --cached --quiet || git commit -m "chore(data): weekly RAWG refresh"
-          git pull --rebase origin master
-          git push
+          if git diff --cached --quiet; then
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+            echo "no data changes today"
+          else
+            git commit -m "chore(data): daily refresh $(date -u +%F)"
+            git pull --rebase origin master
+            git push
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+            echo "commit_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          fi
+
+  publish:
+    needs: collect
+    if: needs.collect.outputs.has_changes == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.collect.outputs.commit_sha || github.sha }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Restore Next build cache
+        uses: actions/cache@v4
+        with:
+          path: .next/cache
+          key: next-cache-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          restore-keys: |
+            next-cache-${{ runner.os }}-
+
+      - name: Image integrity guard (same gate as collect)
+        run: node tools/verify-image-refs.mjs
 
       - name: Build static site (zh + /en mirror)
         run: node tools/build-all.mjs
