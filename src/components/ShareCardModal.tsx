@@ -95,15 +95,15 @@ export function ShareCardModal({
       onClick={onClose}
     >
       <div
-        className="w-full max-w-lg rounded-2xl border border-slate-200 bg-white p-5 shadow-2xl"
+        className="w-full max-w-4xl rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="mb-3 flex items-center justify-between">
+        <div className="mb-4 flex items-center justify-between">
           <div>
-            <h3 className="text-base font-bold text-slate-900">
+            <h3 className="text-lg font-bold text-slate-900">
               {isEn ? "Shareable Rank Card" : "可分享榜单排位卡片"}
             </h3>
-            <p className="text-xs text-slate-500">
+            <p className="mt-0.5 text-sm text-slate-500">
               {isEn
                 ? "Rank snapshot with a copyable citation snippet"
                 : "榜单排位快照与可复制的引用文案"}
@@ -120,48 +120,48 @@ export function ShareCardModal({
         </div>
 
         <div className="overflow-hidden rounded-xl border border-slate-200 bg-slate-950 text-white shadow-lg">
-          <div className="relative h-48 w-full">
+          <div className="relative h-80 w-full">
             <img
               src={data.coverImage}
               alt={primaryTitle}
               className="h-full w-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/35 to-slate-950/20" />
-            <div className="absolute left-3.5 top-3.5 flex items-center gap-2">
-              <span className="rounded-lg bg-indigo-600 px-2.5 py-1 text-xs font-extrabold tracking-tight shadow tabular-nums">
+            <div className="absolute left-4 top-4 flex items-center gap-2.5">
+              <span className="rounded-lg bg-indigo-600 px-3 py-1.5 text-sm font-extrabold tracking-tight shadow tabular-nums">
                 #{data.rank}
               </span>
-              <span className="rounded-lg bg-slate-900/80 px-2.5 py-1 text-[11px] font-semibold backdrop-blur">
+              <span className="rounded-lg bg-slate-900/80 px-3 py-1.5 text-xs font-semibold backdrop-blur">
                 {data.chartTitle}
               </span>
             </div>
-            <div className="absolute right-3.5 top-3.5 rounded-full bg-white/15 px-2.5 py-1 text-[11px] font-semibold backdrop-blur">
+            <div className="absolute right-4 top-4 rounded-full bg-white/15 px-3 py-1.5 text-xs font-semibold backdrop-blur">
               {deltaText}
             </div>
-            <div className="absolute bottom-3.5 left-4 right-4">
-              <div className="text-xl font-extrabold leading-tight tracking-tight">
+            <div className="absolute bottom-4 left-5 right-5">
+              <div className="text-4xl font-extrabold leading-tight tracking-tight">
                 {primaryTitle}
               </div>
-              <div className="mt-0.5 text-xs text-slate-300">{secondaryTitle}</div>
+              <div className="mt-1.5 text-base text-slate-300">{secondaryTitle}</div>
             </div>
           </div>
 
-          <div className="p-4">
-            <p className="text-xs leading-5 text-slate-300">“{data.verdict}”</p>
-            <div className="mt-3.5 flex items-center justify-between gap-2 border-t border-white/10 pt-3">
-              <div className="flex items-center gap-3 tabular-nums">
+          <div className="p-6">
+            <p className="text-base leading-7 text-slate-300">“{data.verdict}”</p>
+            <div className="mt-5 flex items-center justify-between gap-3 border-t border-white/10 pt-5">
+              <div className="flex items-center gap-6 tabular-nums">
                 <div>
                   <div className="text-[10px] uppercase tracking-wider text-slate-400">MC</div>
-                  <div className="text-base font-extrabold text-emerald-400">{data.metacritic}</div>
+                  <div className="text-lg font-extrabold text-emerald-400">{data.metacritic}</div>
                 </div>
-                <div className="h-6 w-px bg-white/10" />
+                <div className="h-7 w-px bg-white/10" />
                 <div>
                   <div className="text-[10px] uppercase tracking-wider text-slate-400">RAWG</div>
-                  <div className="text-base font-extrabold text-white">
+                  <div className="text-lg font-extrabold text-white">
                     {data.rawgRating.toFixed(2)}
                   </div>
                 </div>
-                <div className="h-6 w-px bg-white/10" />
+                <div className="h-7 w-px bg-white/10" />
                 <div>
                   <div className="text-[10px] uppercase tracking-wider text-slate-400">
                     {data.isHistoricalLow
@@ -172,22 +172,22 @@ export function ShareCardModal({
                       ? "PRICE"
                       : "参考价"}
                   </div>
-                  <div className="text-base font-extrabold text-rose-400">
+                  <div className="text-lg font-extrabold text-rose-400">
                     {formatPriceLoc(data.bestPrice, locale)}
                     {data.discountPct > 0 && (
-                      <span className="ml-1 text-[11px]">-{data.discountPct}%</span>
+                      <span className="ml-1 text-xs">-{data.discountPct}%</span>
                     )}
                   </div>
                 </div>
               </div>
-                <span className="text-[11px] font-bold tracking-tight text-indigo-300">
+              <span className="text-xs font-bold tracking-tight text-indigo-300">
                 全球游戏排行榜 gamecharts.cc
-                </span>
+              </span>
             </div>
           </div>
         </div>
 
-        <div className="mt-4 grid grid-cols-3 gap-2">
+        <div className="mt-5 grid grid-cols-2 gap-3">
           <button
             type="button"
             onClick={() =>
@@ -196,21 +196,19 @@ export function ShareCardModal({
                 isEn ? "Copied citation snippet" : "已复制可引用排行文案"
               )
             }
-            className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-indigo-600 px-3 py-2 text-xs font-semibold text-white hover:bg-indigo-700 transition"
-          >
-            <Copy className="h-3.5 w-3.5" />
-            {isEn ? "Copy Quote" : "复制引用文案"}
-          </button>
-          <button
-            type="button"
-            onClick={() =>
-              copyText(pageUrl, isEn ? "Copied game link" : "已复制详情页链接")
-            }
-            className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition"
-          >
-            <Link2 className="h-3.5 w-3.5" />
-            {isEn ? "Copy Link" : "复制链接"}
-          </button>
+            className="inline-flex items-center justify-center gap-2 rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 transition"
+            >
+              <Copy className="h-4 w-4" />
+              {isEn ? "Copy Quote" : "复制引用文案"}
+            </button>
+            <button
+              type="button"
+              onClick={() => copyText(pageUrl, isEn ? "Copied game link" : "已复制详情页链接")}
+              className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition"
+            >
+              <Link2 className="h-4 w-4" />
+              {isEn ? "Copy Link" : "复制链接"}
+            </button>
           </div>
         </div>
       </div>
