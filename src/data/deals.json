@@ -8872,5 +8872,23 @@
     "clickCount": 0,
     "expiresAt": "",
     "updatedAt": "2026-12-19T00:04:53.594Z"
+  },
+  {
+    "id": 494,
+    "gameId": 366,
+    "storeSlug": "steam",
+    "storeName": "Steam",
+    "currency": "CNY",
+    "originalPrice": 180,
+    "currentPrice": 126,
+    "discountPct": 30,
+    "isHistoricalLow": false,
+    "historicalLowPrice": 126,
+    "regionNote": "国际区参考价（USD 折算）",
+    "drm": "Steam",
+    "affiliateUrl": "https://store.steampowered.com/search/?term=Dreams",
+    "clickCount": 0,
+    "expiresAt": "",
+    "updatedAt": "2026-12-25T09:22:18.924Z"
   }
 ]
